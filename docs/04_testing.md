@@ -92,3 +92,13 @@ CR-03 actual regression: 117 browser tests passed; latest evidence is evidence/c
 Public project destination correction within CR-03: four confirmed public source repositories (Barii, Limmud, ZealRN desktop, Patch75) are primary links. Separate project website links are included only after successful local HTTP probes. SmartMotion links to the official KBTU award announcement; the demo is optional after a successful probe. Speech research uses the public information page or its verified public HTML source, never private processing code. See t7-project-link-probes.json for actual HTTP results. HTTP status is not proof of full functionality. Limmud uses the student-supplied screenshot; the third-party playback frame alone was masked, with no invented application features. Other UI elements remain from the actual capture. Full SmartMotion certificate remains unchanged. Human rights/fluency review remains outstanding.
 
 Link/image correction: all 117 browser tests passed. See evidence/t7-link-image-regression.json; external HTTP probes are separate.
+
+## T8 hosted observations
+
+The earlier no-deployment statements describe historical local runs. On 2026-12-06 the student reported all four HTTPS public versions worked; dummy private paths were denied and the public control opened. Hosted login initially failed, then the student reported successful authentication after configuration and dummy-file cleanup. See docs/06_deployment.md and docs/evidence/t8-hosted-observations.md. Further hosted checks are pending; 131 historical executed ledger records (130 PASS, 1 FAIL) are preserved without inventing extra independent test results.
+
+## Final hosted regression (supersedes earlier pending public checks)
+
+On 2026-12-06 at 22:04 UTC+5, the student ran the hosted browser check. All eight public-page cases passed: EN, KK, RU and AM at 1366×768 and 375×812. The recorded checks cover HTTPS, HTML lang, title, UTF-8, viewport, language markers, section markers, image loading and alt text, no horizontal overflow, secure assets and no browser errors. Eight screenshots and the structured result are stored in `docs/evidence/`. This does not establish independent-person testing, translation fluency or authenticated logout/security behavior.
+
+The ledger now contains 139 executed records: 138 PASS and one historical FAIL. English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers.

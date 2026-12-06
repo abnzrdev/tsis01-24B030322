@@ -99,3 +99,11 @@ Stakeholder requested removal of Minigames and Alchemist's Cauldron from public 
 ## CR-03 link and Limmud image correction
 
 Public project destination correction within CR-03: four confirmed public source repositories (Barii, Limmud, ZealRN desktop, Patch75) are primary links. Separate project website links are included only after successful local HTTP probes. SmartMotion links to the official KBTU award announcement; the demo is optional after a successful probe. Speech research uses the public information page or its verified public HTML source, never private processing code. See t7-project-link-probes.json for actual HTTP results. HTTP status is not proof of full functionality. Limmud uses the student-supplied screenshot; the third-party playback frame alone was masked, with no invented application features. Other UI elements remain from the actual capture. Full SmartMotion certificate remains unchanged. Human rights/fluency review remains outstanding.
+
+## T8 hosted boundary
+
+The student deployed the public source and configured a denied private directory on InfinityFree. Dummy-path denial was checked before real configuration was uploaded. Actual credentials and private case studies remain excluded from Git; further hosted direct-path and logout checks are pending. The student authorized full award certificate publication, but course permission for this document is unverified. Earlier no-hosting statements describe their original review stage.
+
+## Final language review — 2026-12-06
+
+English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers. This supersedes earlier pending English/Amharic review statements.

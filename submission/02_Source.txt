@@ -1,4 +1,4 @@
 Repository: https://github.com/abnzrdev/tsis01-24B030322
 Vibe platform: OpenAI Codex
-Vibe platform project URL: not available; no URL invented.
-Status: working draft, final submission pending.
+Vibe project URL: not available for the local Codex workflow; no URL invented.
+Public website: https://24b030322.freedev.app/

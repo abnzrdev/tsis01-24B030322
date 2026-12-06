@@ -8,7 +8,7 @@ Repository: https://github.com/abnzrdev/tsis01-24B030322
 
 T4–T6 implement the approved public portfolio and real PHP reviewer authentication. CR-01 adds Amharic after Checkpoint 1, preserving mandatory Kazakh/Russian/English and all original requirement IDs. Four complete locale dictionaries, semantic sections, local Ethiopic fonts, theme controls, purposeful reduced-motion-aware feedback and private case-study rendering are implemented. See docs/evidence/checkpoint-02.md for verified results and limitations.
 
-No deployment, v1.0 release or submission has occurred. Checkpoint 2 conditionally authorized T7 only. T8 requires separate approval. Teacher supervision and another-person manual testing remain pending; automated checks do not replace them. Amharic is a draft awaiting the student's review, as are human fluency checks for Kazakh/Russian. Deadline: 6 December 2026, 23:59 UTC+5; no assignment edits afterward.
+T7 is merged. The student authorized T8 and deployed the public website to InfinityFree: https://24b030322.freedev.app/. The student reports successful hosted reviewer login. The v1.0 release and final submission remain pending. Teacher supervision and another-person manual testing remain pending; automated checks do not replace them. Amharic is a draft awaiting the student's review, as are human fluency checks for Kazakh/Russian. Deadline: 6 December 2026, 23:59 UTC+5; no assignment edits afterward.
 
 ## Run locally
 
@@ -64,3 +64,15 @@ CR-02 adds a compact portrait hero, multilingual skippable introduction, nine in
 ## CR-03 - project curation
 
 Stakeholder requested removal of Minigames and Alchemist's Cauldron from public selected projects, a minimal two-column desktop project layout with one column on mobile, and SmartMotion award evidence. FR-19 and AC-17 now specify six projects; stable IDs retained. The earlier eight-project results remain historical. No authorization or production hosting logic was changed. See docs/evidence/change-03-curation.md. Earlier CR-02 project counts and results are historical.
+
+## T8 launch status
+
+Public source deployed from commit `5ad3d30`; PR #7 merged after CI 28 and 29 passed. See docs/06_deployment.md and docs/evidence/t8-hosted-observations.md. Historical no-deployment statements in earlier iteration sections refer to their original execution dates. Hosted credentials and private content are excluded from Git. Further hosted checks, independent usability, human fluency and teacher supervision remain pending.
+
+## T8 final verification
+
+On 2026-12-06 at 22:04 UTC+5, the student ran the hosted browser check. All eight public-page cases passed: EN, KK, RU and AM at 1366×768 and 375×812. The recorded checks cover HTTPS, HTML lang, title, UTF-8, viewport, language markers, section markers, image loading and alt text, no horizontal overflow, secure assets and no browser errors. Eight screenshots and the structured result are stored in `docs/evidence/`. This does not establish independent-person testing, translation fluency or authenticated logout/security behavior.
+
+English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers.
+
+See `submission/` for final artifacts, `docs/06_deployment.md` for hosting, and `docs/tests.csv` for 139 executed records (138 PASS, 1 historical FAIL). Final release and form submission remain operator steps.

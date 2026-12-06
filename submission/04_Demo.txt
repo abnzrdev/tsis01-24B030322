@@ -1,4 +1,4 @@
-URL: not deployed
-Commit: no v1.0 release created
-Test credentials: not created; never stored in the public repository
-Known limitations: T1–T3 preparation only; website implementation, authentication, hosted tests and release await required approvals.
+URL: https://24b030322.freedev.app/
+Commit: v1.0
+Test credentials: see submission form
+Known limitations: Hosted public browser checks passed in four languages at desktop and mobile sizes (8/8); student reported successful reviewer sign-in. Hosted logout, cookie attributes and post-configuration private-path denial are not independently verified. English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers. Independent-person usability testing and formal teacher supervision are not evidenced. Historical LinkedIn HTTP 999 automated denial and unverified official award article probe remain limitations. Local Codex project has no verified share URL; full raw tool/session transcripts are not archived. Genuine visible conversation exchanges are preserved. Student authorized the full SmartMotion certificate; course permission for publishing this document remains unverified.
