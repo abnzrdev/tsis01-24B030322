@@ -51,6 +51,7 @@
   --skip-offset: calc(-100% - 2rem);
   --opacity-full: 1;
   --opacity-hidden: 0;
+  --opacity-entrance: 0.75;
   --icon-note: 4rem;
   --color-bg: #f6f4ed;
   --color-surface: #ecefe5;
@@ -59,6 +60,7 @@
   --color-accent: #285943;
   --color-on-accent: #fff;
   --color-line: #a2aba1;
+  --color-control: #687666;
   --color-focus: #285943;
   --color-error: #9e231f;
   color-scheme: light;
@@ -72,6 +74,7 @@
   --color-accent: #a2d2b3;
   --color-on-accent: #17251c;
   --color-line: #758377;
+  --color-control: #8fa28f;
   --color-focus: #a2d2b3;
   --color-error: #ffb4ab;
   color-scheme: dark;
@@ -86,6 +89,7 @@
     --color-accent: #a2d2b3;
     --color-on-accent: #17251c;
     --color-line: #758377;
+    --color-control: #8fa28f;
     --color-focus: #a2d2b3;
     --color-error: #ffb4ab;
     color-scheme: dark;
@@ -96,14 +100,14 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("../fonts/noto-ethiopic-regular.ttf") format("truetype");
+  src: url("../fonts/noto-ethiopic-regular.woff2") format("woff2");
 }
 @font-face {
   font-family: "Noto Sans Ethiopic";
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("../fonts/noto-ethiopic-bold.ttf") format("truetype");
+  src: url("../fonts/noto-ethiopic-bold.woff2") format("woff2");
 }
 *,
 *::before,
@@ -269,10 +273,14 @@ button {
   font-weight: var(--weight-bold);
 }
 
+.languages a[lang=am] {
+  font-family: var(--font-am);
+}
+
 .theme-toggle {
   background: transparent;
   color: var(--color-text);
-  border: var(--border-width) solid var(--color-line);
+  border: var(--border-width) solid var(--color-control);
   min-width: var(--control-width);
   font-size: var(--text-lg);
 }
@@ -296,13 +304,22 @@ button {
   }
   .button:hover {
     color: var(--color-on-accent);
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :root:not([data-input=keyboard]) .button:hover {
     transform: translateY(var(--hover-lift));
   }
-  .button:active,
-  .theme-toggle:active {
+  :root:not([data-input=keyboard]) .button:active,
+  :root:not([data-input=keyboard]) .theme-toggle:active {
     transform: scale(var(--press-scale));
   }
 }
+:root[data-input=keyboard] .button,
+:root[data-input=keyboard] .theme-toggle {
+  transition-duration: var(--motion-none);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .button,
   .theme-toggle {
@@ -312,6 +329,25 @@ button {
   .button:active,
   .theme-toggle:active {
     transform: none;
+  }
+}
+@keyframes entrance {
+  from {
+    opacity: var(--opacity-entrance);
+    transform: translateY(var(--reveal-distance));
+  }
+  to {
+    opacity: var(--opacity-full);
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy,
+  .section[data-reveal=done] {
+    animation: entrance var(--motion-entrance) var(--ease-out);
+  }
+  :root[data-input=keyboard] .section {
+    animation: none;
   }
 }
 .site-header {

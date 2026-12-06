@@ -1,5 +1,12 @@
 const themeControl = document.querySelector('[data-theme-toggle]');
 
+document.addEventListener('keydown', () => {
+  document.documentElement.dataset.input = 'keyboard';
+});
+document.addEventListener('pointerdown', () => {
+  document.documentElement.dataset.input = 'pointer';
+});
+
 if (themeControl) {
   let theme = matchMedia('(prefers-color-scheme: dark)').matches
     ? 'dark'
@@ -38,4 +45,21 @@ for (const link of document.querySelectorAll('[data-testid^="lang-"]')) {
     destination.hash = location.hash;
     link.href = destination.href;
   });
+}
+
+if (
+  'IntersectionObserver' in window &&
+  !matchMedia('(prefers-reduced-motion: reduce)').matches
+) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.dataset.reveal = 'done';
+      observer.unobserve(entry.target);
+    }
+  });
+  for (const section of document.querySelectorAll('.section')) {
+    section.dataset.reveal = 'ready';
+    observer.observe(section);
+  }
 }

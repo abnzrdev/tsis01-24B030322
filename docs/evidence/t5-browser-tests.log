@@ -1,0 +1,674 @@
+
+> tsis01-24b030322@0.1.0 test:e2e
+> playwright test
+
+[WebServer] [Sun Dec  6 18:20:42 2026] PHP 8.3.37 Development Server (http://127.0.0.1:8094) started
+[WebServer] [Sun Dec  6 18:20:42 2026] 127.0.0.1:60484 Accepted
+[WebServer] [Sun Dec  6 18:20:42 2026] 127.0.0.1:60484 Closed without sending a request; it was probably just an unused speculative preconnection
+[WebServer] [Sun Dec  6 18:20:42 2026] 127.0.0.1:60484 Closing
+
+Running 27 tests using 2 workers
+
+(node:32980) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60576 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60576 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60576 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60577 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60578 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60577 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60578 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60577 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60578 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60579 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60579 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60579 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60580 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60580 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60580 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60581 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60581 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60581 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60582 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60582 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60582 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60583 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60584 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60583 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60583 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60584 [200]: GET /
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60584 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60585 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60585 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60585 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60586 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60586 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60586 Closing
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60587 Accepted
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60587 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:43 2026] 127.0.0.1:60587 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60588 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60588 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60588 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60589 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60589 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60589 Closing
+  ok  2 [chromium] › tests\e2e\experience.spec.js:25:3 › T-06-en AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata (583ms)
+  ok  1 [chromium] › tests\e2e\public.spec.js:15:1 › T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections (564ms)
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60590 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60591 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60590 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60590 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60591 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60591 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60592 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60593 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60592 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60593 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60592 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60593 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60594 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60595 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60594 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60595 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60594 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60595 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60596 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60596 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60597 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60596 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60597 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60597 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60598 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60598 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60598 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60599 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60599 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60599 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60600 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60600 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60600 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60601 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60602 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60601 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60602 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60601 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60602 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60603 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60603 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60603 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60604 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60604 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60604 Closing
+  ok  3 [chromium] › tests\e2e\experience.spec.js:43:3 › T-07-en AC-07: tablet and desktop fit translated content (480ms)
+  ok  4 [chromium] › tests\e2e\public.spec.js:29:3 › T-02-en AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (476ms)
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60605 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60606 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60605 [200]: GET /?lang=kk
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60605 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60606 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60606 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60607 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60607 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60608 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60608 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60607 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60608 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60609 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60609 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60610 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60609 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60610 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60610 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60611 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60611 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60611 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60612 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60612 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60612 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60613 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60613 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60613 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60614 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60614 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60614 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60615 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60615 [200]: GET /
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60615 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60616 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60617 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60616 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60617 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60616 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60617 Closing
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60618 Accepted
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60618 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:44 2026] 127.0.0.1:60618 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60619 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60619 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60619 Closing
+  ok  6 [chromium] › tests\e2e\public.spec.js:50:3 › T-03-en AC-07: responsive mobile content has no overflow (379ms)
+  ok  5 [chromium] › tests\e2e\experience.spec.js:25:3 › T-06-kk AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata (457ms)
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60620 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60620 [200]: GET /?lang=kk
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60620 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60621 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60621 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60622 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60621 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60622 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60622 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60623 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60623 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60623 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60624 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60624 [200]: GET /?lang=kk
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60624 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60625 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60625 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60625 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60626 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60626 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60626 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60627 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60627 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60627 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60628 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60628 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60628 Closing
+  ok  7 [chromium] › tests\e2e\public.spec.js:29:3 › T-02-kk AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (476ms)
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60629 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60629 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60629 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60630 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60630 [200]: GET /?lang=kk
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60630 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60631 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60631 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60631 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60632 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60632 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60632 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60633 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60633 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60633 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60634 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60634 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60634 Closing
+  ok  8 [chromium] › tests\e2e\experience.spec.js:43:3 › T-07-kk AC-07: tablet and desktop fit translated content (549ms)
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60635 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60635 [200]: GET /?lang=kk
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60635 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60636 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60636 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60636 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60637 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60637 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60637 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60638 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60638 [200]: GET /?lang=ru
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60638 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60639 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60639 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60639 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60640 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60640 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60640 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60641 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60641 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60641 Closing
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60642 Accepted
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60642 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:45 2026] 127.0.0.1:60642 Closing
+  ok  9 [chromium] › tests\e2e\public.spec.js:50:3 › T-03-kk AC-07: responsive mobile content has no overflow (470ms)
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60643 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60643 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60643 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60644 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60644 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60644 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60645 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60645 [200]: GET /
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60645 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60646 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60646 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60646 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60647 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60647 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60647 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60648 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60648 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60648 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60649 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60649 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60649 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60650 Accepted
+  ok 10 [chromium] › tests\e2e\experience.spec.js:25:3 › T-06-ru AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata (480ms)
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60650 [200]: GET /?lang=ru
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60650 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60651 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60651 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60651 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60652 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60652 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60652 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60653 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60653 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60653 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60654 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60655 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60655 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60655 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60654 [200]: GET /?lang=ru
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60654 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60656 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60656 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60656 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60657 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60657 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60657 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60658 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60658 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60658 Closing
+  ok 11 [chromium] › tests\e2e\public.spec.js:29:3 › T-02-ru AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (426ms)
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60659 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60659 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60659 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60660 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60660 [200]: GET /?lang=ru
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60660 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60661 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60661 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60662 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60662 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60661 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60662 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60663 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60663 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60663 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60664 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60664 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60664 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60665 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60665 [200]: GET /?lang=ru
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60665 Closing
+  ok 12 [chromium] › tests\e2e\experience.spec.js:43:3 › T-07-ru AC-07: tablet and desktop fit translated content (468ms)
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60666 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60666 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60666 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60667 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60667 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60667 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60668 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60668 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60668 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60669 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60669 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60669 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60670 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60670 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60670 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60671 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60671 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60671 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60672 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60672 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60672 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60673 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60673 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60673 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60674 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60674 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60674 Closing
+  ok 13 [chromium] › tests\e2e\public.spec.js:50:3 › T-03-ru AC-07: responsive mobile content has no overflow (426ms)
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60675 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60675 [200]: GET /
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60675 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60676 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60677 Accepted
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60676 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60677 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60676 Closing
+[WebServer] [Sun Dec  6 18:20:46 2026] 127.0.0.1:60677 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60678 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60678 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60679 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60679 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60678 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60679 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60680 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60680 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60680 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60681 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60681 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60681 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60682 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60682 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60682 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60683 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60683 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60683 Closing
+  ok 14 [chromium] › tests\e2e\experience.spec.js:25:3 › T-06-am AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata (426ms)
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60684 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60684 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60685 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60684 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60685 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60685 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60686 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60686 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60686 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60687 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60687 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60687 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60688 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60688 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60688 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60689 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60689 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60689 Closing
+  ok 15 [chromium] › tests\e2e\public.spec.js:29:3 › T-02-am AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (507ms)
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60690 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60690 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60692 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60690 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60692 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60692 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60693 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60693 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60693 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60694 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60694 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60694 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60695 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60695 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60695 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60697 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60697 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60697 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60698 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60698 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60698 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60699 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60699 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60699 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60700 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60700 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60700 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60701 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60701 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60701 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60702 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60702 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60703 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60702 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60703 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60703 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60704 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60704 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60704 Closing
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60705 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60705 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60705 Closing
+  ok 16 [chromium] › tests\e2e\experience.spec.js:43:3 › T-07-am AC-07: tablet and desktop fit translated content (706ms)
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60706 Accepted
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60706 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:47 2026] 127.0.0.1:60706 Closing
+  ok 17 [chromium] › tests\e2e\public.spec.js:50:3 › T-03-am AC-07: responsive mobile content has no overflow (683ms)
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60710 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60710 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60710 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60711 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60711 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60712 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60712 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60711 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60712 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60714 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60714 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60714 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60715 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60715 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60715 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60716 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60716 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60716 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60717 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60717 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60717 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60718 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60718 [200]: GET /index.php?lang=am
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60718 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60719 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60719 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60719 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60720 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60720 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60720 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60721 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60721 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60721 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60722 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60722 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60722 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60723 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60723 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60723 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60724 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60724 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60724 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60725 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60725 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60725 Closing
+  ok 18 [chromium] › tests\e2e\experience.spec.js:58:1 › T-08 AC-04 AC-13: language switch preserves the current fragment (1.1s)
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60726 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60726 [200]: GET /index.php?lang=am
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60726 Closing
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60727 Accepted
+[WebServer] [Sun Dec  6 18:20:48 2026] 127.0.0.1:60727 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60727 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60728 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60728 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60729 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60729 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60728 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60729 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60746 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60746 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60746 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60749 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60749 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60749 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60751 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60751 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60751 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60752 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60752 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60752 Closing
+  ok 19 [chromium] › tests\e2e\public.spec.js:65:1 › T-04 AC-12: content and locale links work without JavaScript (1.2s)
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60763 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60763 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60763 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60765 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60765 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60765 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60771 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60771 [200]: GET /?lang=../../etc/passwd
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60771 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60773 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60773 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60773 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60774 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60774 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60774 Closing
+  ok 20 [chromium] › tests\e2e\experience.spec.js:67:1 › T-09 AC-10: theme works with blocked storage and keyboard focus is visible (624ms)
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60775 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60775 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60775 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60776 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60776 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60776 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60780 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60780 [200]: GET /?lang[]=am
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60780 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60783 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60783 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60783 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60784 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60784 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60784 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60785 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60785 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60785 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60786 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60786 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60786 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60788 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60787 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60788 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60787 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60788 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60787 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60789 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60789 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60789 Closing
+  ok 21 [chromium] › tests\e2e\public.spec.js:78:1 › T-05: invalid and array locale input fall back safely (430ms)
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60790 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60790 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60790 Closing
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60791 Accepted
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60791 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:49 2026] 127.0.0.1:60791 Closing
+  ok 22 [chromium] › tests\e2e\experience.spec.js:93:3 › T-10-light AC-10: text and control contrast meet design thresholds (305ms)
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60793 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60793 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60793 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60795 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60795 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60795 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60796 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60796 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60796 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60797 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60797 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60797 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60798 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60798 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60798 Closing
+  ok 23 [chromium] › tests\e2e\experience.spec.js:93:3 › T-10-dark AC-10: text and control contrast meet design thresholds (276ms)
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60799 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60799 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60799 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60800 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60800 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60800 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60801 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60801 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60801 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60804 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60804 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60804 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60805 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60805 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60805 Closing
+  ok 24 [chromium] › tests\e2e\experience.spec.js:126:1 › T-11 AC-10: reduced motion removes movement without hiding content (259ms)
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60806 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60806 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60806 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60807 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60807 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60808 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60807 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60808 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60808 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60811 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60811 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60811 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60812 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60812 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60812 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60813 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60813 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60813 Closing
+  ok 25 [chromium] › tests\e2e\experience.spec.js:146:1 › T-12 AC-13: Amharic loads the local compressed Ethiopic font (239ms)
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60814 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60814 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60814 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60815 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60815 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60815 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60816 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60816 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60816 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60819 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60819 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60819 Closing
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60820 Accepted
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60820 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:50 2026] 127.0.0.1:60820 Closing
+  ok 26 [chromium] › tests\e2e\experience.spec.js:164:1 › T-13 AC-10: purposeful entrance and one-time reveals are configured (265ms)
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60821 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60821 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60821 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60822 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60822 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60822 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60823 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60823 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60823 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60824 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60824 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60824 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60825 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60825 [200]: GET /?lang=kk
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60825 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60826 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60826 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60826 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60829 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60829 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60829 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60830 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60830 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60830 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60831 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60831 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60831 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60832 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60832 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60832 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60833 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60833 [200]: GET /?lang=ru
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60833 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60834 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60834 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60834 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60835 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60835 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60835 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60836 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60836 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60836 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60837 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60837 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60837 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60838 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60838 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60838 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60839 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60839 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60840 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60839 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60840 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60840 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60841 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60841 [200]: GET /assets/fonts/noto-ethiopic-bold.woff2
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60842 Accepted
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60841 Closing
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60842 [200]: GET /assets/fonts/noto-ethiopic-regular.woff2
+[WebServer] [Sun Dec  6 18:20:51 2026] 127.0.0.1:60842 Closing
+  ok 27 [chromium] › tests\e2e\experience.spec.js:179:1 › T-14: no missing local assets or JavaScript errors (374ms)
+
+  27 passed (10.0s)

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-const LANGUAGES = ['kk' => 'ҚАЗ', 'ru' => 'РУС', 'en' => 'ENG', 'am' => 'አማ'];
+const LANGUAGES = ['kk' => 'ҚАЗ', 'ru' => 'РУС', 'en' => 'ENG', 'am' => 'አማርኛ'];
 
 function escape(string $value): string
 {
