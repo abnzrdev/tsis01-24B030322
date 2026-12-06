@@ -7,3 +7,5 @@ Preflight: T4 locale renderer feeds T5 preference/accessibility and T6 auth page
 Ruling: defer independent T7 code review until its explicit approval gate; T4–T6 still receive executed functional/security tests and visual inspection. A skill's end-of-branch review cannot override the student's stop-before-T7 instruction.
 
 CR-01 test first failed because submission.languages lacked am; baseline/documents/schema updated before website code. Translation fluency and real-person manual testing are not inferred from automated results.
+
+Task 4: public implementation complete at aab5395b961d3e4b96e9488369654c09d4ce60af. Initial browser test RED (404), then 11/11 public browser tests and 6/6 tooling/change tests GREEN. First usable screenshots inspected. Authentication intentionally remains iteration 2/T6 work under the approved plan; no cosmetic login was created. Style/token gates found real formatting and untokenized offset values; fixed in centralized tokens without weakening gates.
