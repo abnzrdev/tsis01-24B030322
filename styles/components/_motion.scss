@@ -10,6 +10,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .hero-copy,
+  .hero-portrait,
   .section[data-reveal='done'] {
     animation: entrance var(--motion-entrance) var(--ease-out);
   }

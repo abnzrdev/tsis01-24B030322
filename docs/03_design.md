@@ -133,3 +133,11 @@ The approved public renderer, four locale dictionaries, separately editable prof
 The development router returns real localized 404s and restricts paths to public entry points/assets; Apache uses .htaccess instead. A genuine Firefox diagnostic found missing characters in tiny streamed response fragments from the Windows PHP development server. Complete HTML is now buffered and the CLI-server gets a byte Content-Length; thirty fresh Firefox contexts reproduced intact links after the fix. All other hosted response/TLS behavior remains unverified until approved deployment.
 
 Private external JSON is read only after authorization. Physical outside-root storage is verified locally. Inside-root hosted fallback requires the explicit operator http_denial_verified attestation only after actual denial tests; it is not a substitute for them. Production plain HTTP is refused, while the development command HTTP exception is limited to loopback. See auth-setup.md and executed tests. No T7 independent review is claimed.
+
+## CR-02 - implemented component refinement
+
+The T3 diagrams and wireframes above remain historical design evidence. The new editable component-t7.mmd shows the added modules without overwriting original rendered diagrams. Desktop uses compact tokenized heading/spacing and portrait; mobile stacks and permits scrolling. The intro reserves full text space, uses a visual aria-hidden copy, supports skip and reduced motion. The course renderer uses native details/summary; JavaScript enhances it with a single dialog and synchronous close/focus restoration. Project metadata and image dimensions are separate from locale text. All assets remain same-origin. Authentication boundaries are unchanged.
+
+## CR-03 - project curation
+
+Stakeholder requested removal of Minigames and Alchemist's Cauldron from public selected projects, a minimal two-column desktop project layout with one column on mobile, and SmartMotion award evidence. FR-19 and AC-17 now specify six projects; stable IDs retained. The earlier eight-project results remain historical. No authorization or production hosting logic was changed. See docs/evidence/change-03-curation.md. Earlier CR-02 project counts and results are historical.

@@ -68,3 +68,20 @@ Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 
 ## Checkpoint 2 baseline status
 
 The CR-01 baseline has 52 stable records. Runtime evidence maps all thirteen ACs to actual tests in docs/tests.csv; human fluency, another-person manual tests and hosted verification remain explicitly separate outstanding release checks. has_auth=true describes the implemented locally verified feature, not a deployed site. No final release/deployment or submission approval is implied.
+
+## CR-02 - current baseline and backlog
+
+The live baseline now contains 65 records (19 FR, 12 NFR, 17 US, 17 AC). The original 52-record baseline above is historical. See evidence/change-02-portfolio.md.
+
+| Order | Iteration | Work                          | Traceability           | Status                              |
+| ----- | --------- | ----------------------------- | ---------------------- | ----------------------------------- |
+| 7a    | 2         | Compact portrait hero         | FR-16 / AC-14          | Local tests passed                  |
+| 7b    | 2         | Accessible typewriter         | FR-17 / AC-15          | Local tests passed                  |
+| 7c    | 2         | Course dialogs                | FR-18 / AC-16          | Local tests passed                  |
+| 7d    | 2         | Expanded projects             | FR-19 / AC-17          | Local tests passed                  |
+| 7e    | 2         | Final review, evidence and CI | NFR-12                 | Local regression passed; CI pending |
+| 8     | 2         | Hosted release and submission | Existing release gates | Not authorized                      |
+
+## CR-03 - project curation
+
+Stakeholder requested removal of Minigames and Alchemist's Cauldron from public selected projects, a minimal two-column desktop project layout with one column on mobile, and SmartMotion award evidence. FR-19 and AC-17 now specify six projects; stable IDs retained. The earlier eight-project results remain historical. No authorization or production hosting logic was changed. See docs/evidence/change-03-curation.md. Earlier CR-02 project counts and results are historical.

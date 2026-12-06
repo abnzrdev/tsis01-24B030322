@@ -15,3 +15,11 @@ Task 5: iteration 2 public refinements. Tests RED on control contrast, WOFF2 and
 Task 6: authentication first RED on absent endpoint, then real login/security checks passed. Direct-path test exposed PHP CLI-server soft-404 fallback (public HTML, no private disclosure); development router corrected it. Cross-engine run found 75/77 passing, with Firefox response-fragment corruption; raw HTML diagnosis reproduced the missing characters, complete response buffering then passed thirty fresh Firefox contexts. Safe account provisioning and strict test-ledger validation received failing-then-passing checks; public project/contact facts moved into independently editable data. Final full regression/CI and Checkpoint 2 report follow. No T7 agent was invoked.
 
 T6 source committed as 2b78f62763a2ba6be2645e6e46a4fdd7c0e7f4bb. Full final local regression 81/81, Node 10/10 and required branch/PR Linux CI passed, including Gitleaks. Actual external local account additionally passed login, two-case authorization and logout in each locale without saving sensitive responses. Checkpoint 2 evidence is finalized; T7/deployment remain stopped.
+
+## T7 - conditional approval and manual recovery
+
+Codex usage limit interrupted T7 after creating tests/e2e/t7.spec.js; no T7 commit had been published at that point. Student executed ChatGPT-supplied terminal patches on task/07-agentic-review. Actual test outcomes and fixes are recorded in change-02-portfolio.md and t7-browser-results.json. The final local regression passed 117/117. T7 CI, student visual acceptance and deployment approval remain separate gates.
+
+## CR-03 - project curation
+
+Stakeholder requested removal of Minigames and Alchemist's Cauldron from public selected projects, a minimal two-column desktop project layout with one column on mobile, and SmartMotion award evidence. FR-19 and AC-17 now specify six projects; stable IDs retained. The earlier eight-project results remain historical. No authorization or production hosting logic was changed. See docs/evidence/change-03-curation.md. Earlier CR-02 project counts and results are historical.

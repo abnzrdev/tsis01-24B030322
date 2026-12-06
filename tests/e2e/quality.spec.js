@@ -33,7 +33,8 @@ test('T-31 AC-03: verified project/professional destinations use HTTPS', async (
     .locator('a[href^="https://"]')
     .evaluateAll((nodes) => nodes.map((node) => node.href));
   expect(links).toContain('https://github.com/abnzrdev/barii');
-  expect(links).toContain('https://github.com/abnzrdev/minigames/tree/story-4');
+  expect(links).toContain('https://smartmotion-roan.vercel.app/');
+  expect(links).toContain('https://abnzrdev.github.io/limmud/');
   expect(links).toContain('https://github.com/abnzrdev');
   await expect(page.locator('[href^="http://"], [src^="http://"]')).toHaveCount(
     0,
@@ -107,8 +108,10 @@ test('T-35: initial HTML/CSS/JS stays below the compressed 150KB budget', async 
 }) => {
   const html = await (await request.get('/?lang=am')).body();
   const css = readFileSync('src/assets/css/main.css');
-  const js = readFileSync('src/assets/js/main.js');
-  const total = [html, css, js].reduce(
+  const js = ['main', 'intro', 'courses'].map((name) =>
+    readFileSync(`src/assets/js/${name}.js`),
+  );
+  const total = [html, css, ...js].reduce(
     (sum, file) => sum + gzipSync(file).length,
     0,
   );
@@ -125,7 +128,7 @@ test('T-36 AC-02: approved education and selected completed subjects are present
   await expect(page.locator('[data-section="education"]')).toContainText(
     'Computer Systems and Software (CSS)',
   );
-  await expect(page.locator('.subject-list li')).toHaveCount(9);
+  await expect(page.locator('.subject-list > li')).toHaveCount(9);
   await expect(page.locator('.subject-list')).toContainText(
     'Programming Principles I and II',
   );

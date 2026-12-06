@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-Executed on 2026-12-06 against the local PHP implementation. T7 independent review and deployment have not started.
+Executed on 2026-12-06 against the local PHP implementation. The T6 results below are historical; see the CR-02 regression section for the latest local execution. Deployment has not started.
 
 ## Environment and strategy
 
@@ -63,3 +63,26 @@ The local reviewer account and case studies live outside the repository; credent
 ## Remaining limitations and manual testing
 
 No other person has completed manual user testing; no teacher supervision or independent T7 review is claimed. The student must personally review Amharic, and Kazakh/Russian fluency checks remain pending. Native assistive-technology testing, real HTTPS, InfinityFree filesystem/session/.htaccess behavior and deployed private-file denial remain pending. LinkedIn needs a manual visit. AI evidence still lacks a complete raw interim chat export and all six genuine lifecycle exchanges; placeholders do not count. No release, deployment or submission was performed.
+
+## CR-02 - final local regression
+
+Actual Playwright JSON: evidence/t7-browser-results.json. 117 passed (Chromium 95, Firefox 11, WebKit 11), no failed/skipped/flaky results. Ten Node tests, eight PHP syntax checks, lint/format/token/dependency/build/schema checks passed in supplied terminal output. Local pre-staging secret scan passed for 177 tracked files; stage new files and rescan. CI and Gitleaks for T7 are pending.
+
+The 85 historical test rows remain unchanged; 36 new executed T7 rows bring tests.csv to 121 records (120 PASS, one historical LinkedIn HTTP 999 FAIL). The 117-test rerun is preserved separately, not counted as 117 additional unique tests.
+
+| Acceptance criterion | Actual T7 cases               |
+| -------------------- | ----------------------------- |
+| AC-14                | 16 T-40 cases                 |
+| AC-15                | Four T-42 and four T-43 cases |
+| AC-16                | Four T-41 and four T-44 cases |
+| AC-17                | Four T-45 cases               |
+
+The typewriter natural-completion assertion now observes the playing state; the course-count selector counts top-level courses; the compressed code budget includes intro.js and courses.js. Earlier raster-image and byte measurements refer to T6, not the new site. Current tests verify image loading, dimensions and alternatives; optimization/metadata inspection is not established.
+
+Confirmed defects and corrections: desktop overflow (778.84px bottom at 768px viewport), missing portrait, corrupted new locale strings on Windows PowerShell, and intermittent modal content/focus failures. The Unicode and dialog corrections passed subsequent tests; modal close-event timing is a supported diagnosis, not a formal causal proof. All 12 repeated dialog tests passed. Human translation, assistive-technology, real-person, live-link, visual and hosting checks remain separate.
+
+## CR-03 - project curation
+
+Stakeholder requested removal of Minigames and Alchemist's Cauldron from public selected projects, a minimal two-column desktop project layout with one column on mobile, and SmartMotion award evidence. FR-19 and AC-17 now specify six projects; stable IDs retained. The earlier eight-project results remain historical. No authorization or production hosting logic was changed. See docs/evidence/change-03-curation.md. Earlier CR-02 project counts and results are historical.
+
+CR-03 actual regression: 117 browser tests passed; latest evidence is evidence/cr03-browser-results.json.

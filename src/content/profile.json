@@ -5,16 +5,62 @@
     {
       "id": "barii",
       "label": "Barii",
-      "url": "https://github.com/abnzrdev/barii"
+      "url": "https://github.com/abnzrdev/barii",
+      "image": {
+        "file": "barii-reader.webp",
+        "width": 1000,
+        "height": 403
+      }
     },
     {
-      "id": "minigames",
-      "label": "Minigames",
-      "url": "https://github.com/abnzrdev/minigames/tree/story-4"
+      "id": "limmud",
+      "label": "Limmud",
+      "url": "https://abnzrdev.github.io/limmud/"
+    },
+    {
+      "id": "zealrn",
+      "label": "ZLearn / ZealRN",
+      "url": "https://zealrn.github.io/",
+      "image": {
+        "file": "zlearn-workspace.png",
+        "width": 1912,
+        "height": 1042
+      }
+    },
+    {
+      "id": "patch75",
+      "label": "Patch75",
+      "url": "https://abnzrdev.github.io/Patch75/",
+      "image": {
+        "file": "patch75-workspace.png",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "smartmotion",
+      "label": "SmartMotion",
+      "url": "https://smartmotion-roan.vercel.app/",
+      "image": {
+        "file": "smartmotion-award.webp",
+        "width": 1456,
+        "height": 1089
+      }
+    },
+    {
+      "id": "speech",
+      "label": "English-Kazakh Speech Research",
+      "url": "https://abnzrdev.github.io/cv/kbtu/"
     }
   ],
   "contacts": [
-    { "label": "GitHub", "url": "https://github.com/abnzrdev" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/abnzrdev/" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/abnzrdev"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/abnzrdev/"
+    }
   ]
 }
