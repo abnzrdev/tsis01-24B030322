@@ -27,7 +27,7 @@ Authoritative machine-readable requirements are in requirements.csv: 14 FR, 10 N
 | ----- | ----------------------------------------------------------------- | ------------------- | --------- | -------- |
 | 1     | Verify content and resolve missing personal facts                 | FR-01–06, NFR-04    | 1         | high     |
 | 2     | Public PHP-rendered portfolio and semantic navigation             | FR-01–09, FR-13     | 1         | high     |
-| 3     | Three locales, metadata, language persistence and theme           | FR-07–10, NFR-01–02 | 1         | high     |
+| 3     | Four locales, metadata, language persistence and theme            | FR-07–10, NFR-01–02 | 1         | high     |
 | 4     | Review first usable snapshot and preserve screenshots/SHA         | NFR-10              | 1         | high     |
 | 5     | Reviewer login and external case-study authorization              | FR-11–12, NFR-05/08 | 2         | high     |
 | 6     | Accessibility, graceful failure and purposeful motion refinements | FR-14, NFR-03/09    | 2         | high     |
@@ -55,8 +55,12 @@ No registration, password reset, CMS, database, analytics, contact-message colle
 
 ## Definition of done
 
-All official content and format requirements, the stronger initial-prompt requirements, and every AC must have direct verified evidence. Require complete kk/ru/en, responsive 375/768/1440 layouts, WCAG AA contrast and keyboard review, secure authentication if enabled, clean linters/format/build, token/dependency checks, real hooks, green CI, preserved branches/PRs, two genuine iterations, at least 12 executed tests with every AC mapped, manual testing by another person, hosted HTTPS tests, six genuine AI exchanges, truthful supervision logs and consistent final exports. Passing preparation schema checks alone does not prove final completion.
+All official content and format requirements, the stronger initial-prompt requirements, and every AC must have direct verified evidence. Require complete kk/ru/en/am, responsive 375/768/1440 layouts, WCAG AA contrast and keyboard review, secure authentication if enabled, clean linters/format/build, token/dependency checks, real hooks, green CI, preserved branches/PRs, two genuine iterations, at least 12 executed tests with every AC mapped, manual testing by another person, hosted HTTPS tests, six genuine AI exchanges, truthful supervision logs and consistent final exports. Passing preparation schema checks alone does not prove final completion.
 
 ## Baseline change control
 
 This is the initial pre-implementation baseline. Future changes retain IDs and record reason, approval and test impact. T1–T3 approval is requested only after the design, content inventory and verification evidence are ready.
+
+## CR-01 — Amharic after Checkpoint 1
+
+Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 1. Preserve every existing requirement ID and mandatory grading marker; add FR-15, NFR-11, US-13 and AC-13. The live baseline now has 15 FR, 11 NFR, 13 US and 13 AC. Include am.json, lang="am" and data-testid="lang-am" throughout public/authentication/validation/metadata; UTF-8 and locally hosted licensed Ethiopic fonts. Student will personally review Amharic; fluency review is pending. Iteration 1 adds public Amharic, iteration 2 verifies all four languages including authentication, responsiveness and font rendering. The original Checkpoint 1 report remains historical. T4–T6 are approved; stop at Checkpoint 2 before T7 or deployment.

@@ -7,9 +7,10 @@
   "release_tag": "v1.0",
   "vibe_platform": "OpenAI Codex",
   "vibe_project_url": "",
-  "languages": ["kk", "ru", "en"],
+  "languages": ["kk", "ru", "en", "am"],
   "has_auth": false,
   "known_limitations": [
-    "T1–T3 preparation; implementation, deployment and final submission pending approvals."
+    "Local implementation in progress; deployment and release are not authorized.",
+    "Amharic translation draft requires student review."
   ]
 }

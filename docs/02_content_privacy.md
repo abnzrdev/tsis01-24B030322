@@ -2,9 +2,9 @@
 
 Inspected 2026-12-06. Public facts are sourced claims by the student, not independently certified employment or qualifications. Only necessary public information is proposed for publication. No website content has been deployed.
 
-## Editable three-language inventory
+## Editable four-language inventory
 
-docs/content/en.json, kk.json and ru.json contain editable personal text drafts for the eight required sections. inventory.json records provenance and verification status. These are planning inputs, not website implementation. Translate names and major wording only after student confirmation. All Kazakh and Russian text requires human fluency review. UI labels, metadata and authentication messages will have separate complete locale dictionaries in T4–T5; they do not exist yet.
+docs/content/en.json, kk.json, ru.json and am.json contain editable personal text drafts for the eight required sections. inventory.json records provenance and verification status. These are planning inputs, not website implementation. Translate names and major wording only after student confirmation. All Kazakh and Russian text requires human fluency review. UI labels, metadata and authentication messages will have separate complete locale dictionaries in T4–T5; they do not exist yet.
 
 | Content                                                            | Source / verification                                                           | Public decision                                                                                      |
 | ------------------------------------------------------------------ | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -73,3 +73,7 @@ On 2026-12-06 the student confirmed the major as Computer Systems and Software (
 The high-school transcript is scanned: its institutional header was visually inspected. The university transcript supplied the major and completed subject names. Neither PDF, full extraction, private image, grades, GPA nor private identifiers is copied to this repository, evidence, assets or Git history. Public provenance identifies source class and inspection date only; it does not reveal private storage paths. Selected subject titles are intentionally limited and translated separately. No course syllabus or learning outcome is inferred from a title.
 
 Kazakh and Russian translations still require human review, including institutional name treatment; keep the official school name in Latin script. Research interest does not imply publications. SmartMotion placement is student-attested, without a claimed independent award record. SATvance/EnglishVance and a SmartMotion URL remain omitted absent verification. No further personal-content blocker remains for the proposed scope, but final content review is still required.
+
+## CR-01 — Amharic after Checkpoint 1
+
+Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 1. Preserve every existing requirement ID and mandatory grading marker; add FR-15, NFR-11, US-13 and AC-13. The live baseline now has 15 FR, 11 NFR, 13 US and 13 AC. Include am.json, lang="am" and data-testid="lang-am" throughout public/authentication/validation/metadata; UTF-8 and locally hosted licensed Ethiopic fonts. Student will personally review Amharic; fluency review is pending. Iteration 1 adds public Amharic, iteration 2 verifies all four languages including authentication, responsiveness and font rendering. The original Checkpoint 1 report remains historical. T4–T6 are approved; stop at Checkpoint 2 before T7 or deployment.

@@ -22,8 +22,12 @@ Use `npm ci`, `npm run dev`, `npm run build`, `npm run lint`, `npm run format:ch
 
 ## Acceptance criteria
 
-Use docs/requirements.csv stable IDs. Final site needs eight exact data-section markers and lang-kk/lang-ru/lang-en test IDs, complete kk/ru/en text and metadata, keyboard access, visible focus, reduced-motion support, no overflow at 375px and HTTPS. Authentication requires server authorization on every endpoint, CSRF, throttling, password hashing, cookie hardening, session rotation/expiry and secure logout. Fail closed without private configuration. Execute at least 12 meaningful tests, manual testing with another person, hosted checks and two genuine iterations before claiming completion.
+Use docs/requirements.csv stable IDs. Final site needs eight exact data-section markers and lang-kk/lang-ru/lang-en/lang-am test IDs, complete kk/ru/en/am text and metadata, keyboard access, visible focus, reduced-motion support, no overflow at 375px and HTTPS. Authentication requires server authorization on every endpoint, CSRF, throttling, password hashing, cookie hardening, session rotation/expiry and secure logout. Fail closed without private configuration. Execute at least 12 meaningful tests, manual testing with another person, hosted checks and two genuine iterations before claiming completion.
 
 ## Design skills
 
 Read installed ~/.agents/skills/emil-design-eng/SKILL.md and ~/.agents/skills/better-ui/SKILL.md. Apply purposeful fast motion, hover-capable media queries, readable controls, consistent surfaces and currentColor icons. Document specific applications in docs/03_design.md. UI review must state checks not run.
+
+## CR-01 — Amharic after Checkpoint 1
+
+Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 1. Preserve every existing requirement ID and mandatory grading marker; add FR-15, NFR-11, US-13 and AC-13. The live baseline now has 15 FR, 11 NFR, 13 US and 13 AC. Include am.json, lang="am" and data-testid="lang-am" throughout public/authentication/validation/metadata; UTF-8 and locally hosted licensed Ethiopic fonts. Student will personally review Amharic; fluency review is pending. Iteration 1 adds public Amharic, iteration 2 verifies all four languages including authentication, responsiveness and font rendering. The original Checkpoint 1 report remains historical. T4–T6 are approved; stop at Checkpoint 2 before T7 or deployment.

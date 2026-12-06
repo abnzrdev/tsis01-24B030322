@@ -20,7 +20,7 @@ assert.deepEqual(Object.keys(data).sort(), keys.sort());
 assert.equal(data.student_id, '24B030322');
 assert.equal(data.full_name, 'Abenezer Alemayehu Lemma');
 assert.equal(data.group, 'Thu, 14 - 17');
-assert.deepEqual(data.languages, ['kk', 'ru', 'en']);
+assert.deepEqual(data.languages, ['kk', 'ru', 'en', 'am']);
 assert.equal(typeof data.has_auth, 'boolean');
 assert.ok(Array.isArray(data.known_limitations));
 assert.equal(data.release_tag, 'v1.0');
