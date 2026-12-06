@@ -1,0 +1,15 @@
+flowchart TD
+  Home[Public portfolio] --> Intro[Intro]
+  Home --> Education[Education]
+  Home --> Subjects[Selected learning / subjects]
+  Home --> Activities[Activities]
+  Home --> Projects[Projects]
+  Home --> Plans[Plans]
+  Home --> Contact[Contact]
+  Home --> Privacy[Privacy]
+  Home --> Login[Reviewer login]
+  Login --> Reviewer[Authorized case studies]
+  Reviewer --> Logout[POST logout]
+  Language[KK / RU / EN links on every main page] -.-> Home
+  Language -.-> Login
+  Language -.-> Reviewer

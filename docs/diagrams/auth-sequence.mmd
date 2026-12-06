@@ -1,0 +1,36 @@
+sequenceDiagram
+  actor R as Reviewer
+  participant B as Browser
+  participant P as PHP endpoints
+  participant S as Private session<br/>and throttle store
+  participant C as Private config<br/>and case studies
+  R->>B: Open localized login
+  B->>P: GET login.php?lang=en
+  P->>C: Validate private config and storage boundary
+  alt Configuration unsafe or absent
+    P-->>B: Generic unavailable response, no private content
+  else Valid configuration
+    P->>S: Strict cookie session and generate CSRF
+    P-->>B: Localized form + CSRF
+    B->>P: POST bounded credentials + CSRF
+    P->>S: Check CSRF and lock/check throttle counters
+    alt Invalid token or throttled
+      P-->>B: Generic rejection without auth grant
+    else Allowed attempt
+      P->>C: password_verify against external hash
+      alt Invalid credentials
+        P->>S: Record failed attempt
+        P-->>B: Generic localized failure
+      else Valid credentials
+        P->>S: Rotate session + CSRF and set auth + timestamps
+        P-->>B: Redirect allowlisted reviewer page
+        B->>P: GET reviewer.php
+        P->>S: Authorize, verify idle/absolute expiry
+        P->>C: Read localized case studies only after guard
+        P-->>B: Escaped content, Cache-Control no-store
+        B->>P: POST logout + CSRF
+        P->>S: Clear auth, destroy state, expire cookie
+        P-->>B: Redirect public page with no-store
+      end
+    end
+  end

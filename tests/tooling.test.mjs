@@ -11,6 +11,13 @@ test('tokenized declarations and structural values are accepted', () => {
     [],
   );
 });
+
+test('structural grid fractions and repeat counts need no design tokens', () => {
+  assert.deepEqual(
+    violations('.a { display: grid; grid-template-columns: repeat(2, 1fr); }'),
+    [],
+  );
+});
 test('hardcoded visual values and breakpoints are rejected', () => {
   for (const source of [
     '.a { color: #fff; }',
@@ -31,4 +38,17 @@ test('approved tooling only; runtime packages fail closed', () => {
   assert.throws(() =>
     validateDependencies({ devDependencies: { unknown: '1' } }, []),
   );
+});
+
+test('token validator rejects named colors, raw font families and unitless visual constants', () => {
+  for (const source of [
+    '.a { background: red; }',
+    '.a { border: 0 solid blue; }',
+    '.a { font-family: Georgia, serif; }',
+    '.a { transform: scale(.97); }',
+    '.a { box-shadow: 0 0 red; }',
+    '.a { padding: var(--space, 12px); }',
+    '.a { color: var(--ink, red); }',
+  ])
+    assert.ok(violations(source).length, source);
 });
