@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: not deployed
+Commit: no v1.0 release created
+Test credentials: not created; never stored in the public repository
+Known limitations: T1–T3 preparation only; website implementation, authentication, hosted tests and release await required approvals.

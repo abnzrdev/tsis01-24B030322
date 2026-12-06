@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06",
+  "node": "24.19.0",
+  "npm": "11.17.0",
+  "php": "8.3.37",
+  "php_download_source": "https://windows.php.net/downloads/releases/releases.json",
+  "php_archive_sha256": "38808a798485e1c0938dfcce7e942131415fc6c7834f83a5a85a4c4edb5539d6",
+  "php_checksum_verified": true,
+  "mermaid_render_version": "12.4.1",
+  "diagram_browser": "Installed Google Chrome via Playwright",
+  "skill_sources": {
+    "emil-design-eng": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "better-ui": "https://github.com/jakubkrehel/skills/tree/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
+  },
+  "original_prompt_sha256": "e3c0599fe2e6ff5c70197450346cc4ac020821a5b0ead1ebbb6d074d90f3bbf9"
+}

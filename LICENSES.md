@@ -16,3 +16,5 @@ No third-party website code, photographs, certificates, project images, font fil
 | Development packages                             | package-lock.json / installed package metadata     | Respective package authors                     | Development use only; package licenses remain with authors; no packages shipped to hosting                                            |
 
 Before adding any asset, record its exact source URL, creator, license/version, permission evidence if needed and deployed path. Permission for third-party people/photos is not currently supplied.
+
+Mermaid 12.4.1 (MIT, Mermaid contributors) rendered the original diagram sources into the SVG/PNG evidence files. Mermaid is a temporary rendering tool loaded from its documented jsDelivr distribution; it is not a website runtime dependency. System fonts are referenced through platform font names; no font files are redistributed.

@@ -18,6 +18,8 @@ Evidence: preparation-check-20261206.log, quality-gates-20261206.log, wireframe 
 
 All AC-01–AC-12 runtime verification is outstanding until T4–T6. No authentication setup, successful login, secure hosting, responsive implementation, runtime contrast, browser compatibility, manual user testing or deployed checks are claimed. Language/content drafts are not a complete implemented website.
 
+`npm run test:e2e -- --list` was executed after adding the real Playwright configuration: it returned nonzero with “No tests found”, listing zero tests. This accurately records the pre-implementation state. Browser specs will live under tests/e2e after approval; tooling Node tests are kept separate. Evidence: playwright-preimplementation-20261206.log.
+
 ## Automated checks
 
 ## Manual user testing
