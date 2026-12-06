@@ -1,11 +1,71 @@
-# Content, privacy and ethics
+# Content, privacy and ethics — T2
 
-## Content inventory (kk, ru, en)
+Inspected 2026-12-06. Public facts are sourced claims by the student, not independently certified employment or qualifications. Only necessary public information is proposed for publication. No website content has been deployed.
 
-## Public / private / omitted
+## Editable three-language inventory
 
-## Permissions
+docs/content/en.json, kk.json and ru.json contain editable personal text drafts for the eight required sections. inventory.json records provenance and verification status. These are planning inputs, not website implementation. Translate names and major wording only after student confirmation. All Kazakh and Russian text requires human fluency review. UI labels, metadata and authentication messages will have separate complete locale dictionaries in T4–T5; they do not exist yet.
 
-## Risk assessment: oversharing, copyright, false claims, bias, account security
+| Content                                                            | Source / verification                                                           | Public decision                                                       |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Full name                                                          | Initial prompt and current CV                                                   | Public; student explicitly requested portfolio                        |
+| KBTU education                                                     | CV introduction and prompt                                                      | Public; do not invent dates or degree completion                      |
+| Major                                                              | Prompt: Computer Science; CV journal: Computer Systems and Software Engineering | Draft uses supplied wording, exact title pending confirmation         |
+| Previous high school                                               | Not found in current CV/site source                                             | Omitted until student supplies approved wording; required-content gap |
+| Completed subjects                                                 | Not established by current sources                                              | Omitted as completed; selected learning is labeled accurately         |
+| Learning interests                                                 | CV /now: TypeScript/backend, architecture, LLMs/LoRA                            | Public, as interests rather than completed qualifications             |
+| Achievements / hobbies / extracurriculars                          | No substantiated detail beyond learning/projects                                | Missing; student input requested, no invented awards                  |
+| Teaching and mentoring                                             | Not found in inspected current CV sources                                       | Omitted until supplied and verified                                   |
+| Future plans                                                       | Current learning direction verified in journal                                  | Public current focus; career promises not invented                    |
+| Contact                                                            | CV links to GitHub and LinkedIn                                                 | Public profile links only; no phone/address or unnecessary email      |
+| Student ID / group                                                 | User request, required submission metadata                                      | Repository/report metadata only; omit from website                    |
+| Grades, documents, private photos, home address, phone             | Unnecessary / prohibited by guide                                               | Omitted, never copied into inventory or history                       |
+| Reviewer account/hash, sessions, throttle state, protected content | Future external configuration                                                   | Private, outside Git and web root; no actual credentials created      |
 
-## Contact method
+## Project verification and disposition
+
+| Project                | Verified description/link                                                                                                 | Decision                                                                                                                                                  |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Barii                  | https://github.com/abnzrdev/barii and https://abnzrdev.github.io/barii/; offline EPUB/TXT reading workspace, Flutter/Dart | Include concise sourced paraphrase and HTTPS source link; no copied implementation/assets                                                                 |
+| Minigames              | https://github.com/abnzrdev/minigames/tree/story-4; TypeScript/Firebase discovery app with tests and hooks                | Include as learning/engineering project; distinguish branch implementation from sparse main                                                               |
+| ZealRN                 | CV points to https://zealrn.github.io/; https://github.com/zealrn/zealrn.github.io identifies official product site       | Candidate only: retrieve site source for product scope and student contribution before detailed claims; verify destination in real browser before release |
+| SATvance               | No verified description/link in inspected CV and account repository list                                                  | Omit pending evidence                                                                                                                                     |
+| EnglishVance           | No verified description/link in inspected CV and account repository list                                                  | Omit pending evidence                                                                                                                                     |
+| SmartMotion            | Not verified; do not equate to differently named rehabilitation work                                                      | Omit pending evidence                                                                                                                                     |
+| English–Kazakh utility | CV /kbtu describes a prototype; public page explicitly says app source is private                                         | Optional candidate, describe as prototype only; never publish private source or recordings                                                                |
+
+Repository names alone are not proof of authorship or project outcomes. Do not turn product marketing or employer names into unsupported claims about personal contributions, users, revenue or impact.
+
+## Sources and source revisions
+
+- https://abnzrdev.github.io/cv/ and /now/; source https://github.com/abnzrdev/cv/tree/gh-pages at 314ff1622723efab136ca3f3df76130940abe0cf.
+- https://github.com/abnzrdev/minigames/tree/story-4 at 6cb8bc0b41453bee747e5d1c760b8150ac45faf6. Inspected package.json and .husky hooks: Conventional Commits, lint/format pre-commit and build/test pre-push patterns. No code copied.
+- https://github.com/abnzrdev/barii README and repository metadata; public description and licensing inspected. No reader source reused.
+- GitHub public account repository list inspected for requested project names. Absence from that list does not prove a project does not exist.
+- Supplied initial prompt and official PDFs/ZIP. The exact initial prompt is preserved locally and in docs/evidence/initial-prompt.md; the course PDFs are references, not redistributed assets.
+
+## Asset ownership, permissions and licenses
+
+No photos, certificates, project screenshots, external fonts or icons are copied into this project. The design will start with system serif/sans fonts, text links and original simple icons if needed. Their labels and meaning must not depend on an icon alone. No private photo becomes safe merely because authentication exists; use non-sensitive demonstration content only.
+
+Any later asset requires an entry in LICENSES.md with source, owner, license, purpose and permission evidence. Public availability is not permission to republish. Obtain explicit consent before publishing another person's image, name or story. No such consent is currently supplied. Original wireframes/diagrams will be generated for this assignment; external design skills provide guidance, not copied components.
+
+## Ethical and privacy risks
+
+| Risk                  | Control                                                                                    | Residual / review                                                     |
+| --------------------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
+| Oversharing           | Professional links only; exclude identifiers from website and private information from Git | Public repository student metadata is required by assessment          |
+| Copyright             | No borrowed visual assets or code; attribution register before additions                   | Recheck any later project preview rights                              |
+| False claims          | Provenance/status fields and conservative paraphrases; student review                      | High school, subjects and achievements remain missing                 |
+| AI bias               | Neutral first-person text; no inferred nationality, traits or exaggerated expertise        | Student owns final content and should edit tone                       |
+| Translation error     | Separate locale drafts and side-by-side inventory                                          | Human Kazakh/Russian review pending; do not claim native verification |
+| Account compromise    | External hash/config/state, least privilege, no credentials in history or evidence         | Hosting compatibility and live security checks pending                |
+| External destinations | HTTPS source links, label purpose, avoid embedding tracking media                          | Third-party policies and availability can change                      |
+
+## Contact and data policy
+
+Use https://github.com/abnzrdev and https://www.linkedin.com/in/abnzrdev/ as professional contact methods. No contact form, analytics or tracking embeds. Planned storage: optional language/theme preference, essential PHP session cookie only for reviewer authentication, short-lived rate-limit records outside web root. Do not log submitted passwords, raw session IDs or CSRF tokens. Document actual retention after implementation, not guessed retention claims.
+
+## Outstanding personal review
+
+Student input requested in Codex for high school, completed subjects, achievements/hobbies/extracurriculars, teaching/mentoring, plans and exact major wording. These remain gaps until answered. Required content must be completed truthfully before final release; omission here is a transparent drafting choice, not a claim that the assignment is satisfied.
