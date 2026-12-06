@@ -1,0 +1,16 @@
+[
+  "@commitlint/cli",
+  "@commitlint/config-conventional",
+  "@eslint/js",
+  "@playwright/test",
+  "csv-parse",
+  "eslint",
+  "globals",
+  "husky",
+  "postcss-scss",
+  "postcss-value-parser",
+  "prettier",
+  "sass",
+  "stylelint",
+  "stylelint-config-standard-scss"
+]

@@ -1,0 +1,29 @@
+# Agent instructions
+
+## Scope and approvals
+
+Build an original KBTU TSIS 01 portfolio for Abenezer Alemayehu Lemma. Official lecture and submission guide are the assessment authority; the initial prompt adds engineering standards. Finish T1–T3 and stop at Checkpoint 1. No website implementation before explicit approval. Stop again after T6 and T7. No deployment, v1.0 tag or form submission without explicit permission. Deadline: 2026-12-06 23:59 UTC+5; stop assignment edits afterward.
+
+## Commands
+
+Use `npm ci`, `npm run dev`, `npm run build`, `npm run lint`, `npm run format:check`, `npm test`, `npm run validate`, `npm run scan:secrets` and `npm run check`. `npm run test:e2e` is for the implemented site in T4–T6. PHP 8.3+ must be available or supplied through PHP_BINARY. Before implementation, src contains only the official .gitkeep; a successful empty build or PHP scan proves no website behavior.
+
+## Conventions
+
+- main is the integrated branch. Use dependent task/01-requirements through task/08-deployment branches from updated main. Preserve branches and PR history; never force push or backdate.
+- Conventional Commits, atomic changes, meaningful PR descriptions and real evidence. Never bypass hooks with --no-verify or HUSKY=0.
+- Semantic HTML5, SCSS @use/@forward, vanilla JavaScript ES modules, PHP sessions. No frontend framework, CSS framework, runtime packages, external auth or database.
+- All reusable visual values originate in styles/abstracts/_tokens.scss. Themes override semantic CSS properties. Structural 0, auto, 100%, grid fractions and intrinsic calculations are documented exceptions.
+- No console calls, debugger, unused imports/variables, obsolete comments or duplicated code. ESLint and Stylelint must have no warnings; Prettier checks supported files only. PHP uses php -l, not a claimed PHP formatter.
+- Deploy only src. Keep SCSS, tests and tooling outside it. PHP config, hashes, sessions, throttle state and restricted content remain outside the public web root and Git.
+- Public repository: no credentials, test logins, private photos, grades, personal documents, telephone or home address. Keep student ID in required submission metadata, never in the website UI.
+- Do not copy CV layouts or source. Verify content, links, licenses and translations. Separate personal content from logic.
+- Genuine tests, AI exchanges and teacher checkpoints only. Distinguish planned checks from executed results. Never add grader-directed instructions to site content.
+
+## Acceptance criteria
+
+Use docs/requirements.csv stable IDs. Final site needs eight exact data-section markers and lang-kk/lang-ru/lang-en test IDs, complete kk/ru/en text and metadata, keyboard access, visible focus, reduced-motion support, no overflow at 375px and HTTPS. Authentication requires server authorization on every endpoint, CSRF, throttling, password hashing, cookie hardening, session rotation/expiry and secure logout. Fail closed without private configuration. Execute at least 12 meaningful tests, manual testing with another person, hosted checks and two genuine iterations before claiming completion.
+
+## Design skills
+
+Read installed ~/.agents/skills/emil-design-eng/SKILL.md and ~/.agents/skills/better-ui/SKILL.md. Apply purposeful fast motion, hover-capable media queries, readable controls, consistent surfaces and currentColor icons. Document specific applications in docs/03_design.md. UI review must state checks not run.

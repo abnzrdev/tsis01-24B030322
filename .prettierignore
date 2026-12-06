@@ -1,0 +1,7 @@
+package-lock.json
+src/assets/css/
+docs/evidence/initial-prompt.md
+docs/evidence/*.log
+ai/
+*.csv
+*.php
