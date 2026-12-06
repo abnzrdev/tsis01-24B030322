@@ -1,4 +1,18 @@
-# Sources and licenses
+# Sources, ownership and licenses
 
-| Item | Source | Owner | License |
-| ---- | ------ | ----- | ------- |
+No third-party website code, photographs, certificates, project images, font files or icon packages have been reused. Project source licensing is not yet assigned by the student; do not imply a broad license grant for personal content or third-party references.
+
+| Item                                             | Source                                             | Owner                                          | License / permission and use                                                                                                          |
+| ------------------------------------------------ | -------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Course structural baseline                       | Supplied tsis01-template 1.zip                     | Course author / KBTU                           | No license supplied; used as the course-provided structural template for this assignment only                                         |
+| Assignment constraints                           | Supplied lecture and submission guide PDFs         | Course author / KBTU                           | Reference only; PDFs not redistributed                                                                                                |
+| Personal fact references                         | https://abnzrdev.github.io/cv/                     | Abenezer Alemayehu Lemma                       | Student explicitly authorized inspection and personal portfolio content preparation; facts paraphrased, layout/code/assets not copied |
+| Barii reference                                  | https://github.com/abnzrdev/barii                  | Repository authors                             | Repository reports AGPL-3.0; no code/assets reused, only factual description and link                                                 |
+| Minigames conventions                            | https://github.com/abnzrdev/minigames/tree/story-4 | Repository contributors                        | No license established in inspected branch; workflow patterns studied, no project implementation copied                               |
+| ZealRN candidate reference                       | https://github.com/zealrn/zealrn.github.io         | ZealRN contributors                            | Reference link only; contribution/asset permissions unresolved                                                                        |
+| emil-design-eng guidance                         | https://github.com/emilkowalski/skills             | Emil Kowalski and contributors                 | MIT repository; installed as development guidance outside project, no bundled UI code                                                 |
+| better-ui guidance                               | https://github.com/jakubkrehel/skills              | Jakub Krehel and contributors                  | Verify repository license before redistribution; guidance installed outside project, no bundled UI code                               |
+| New assignment documentation and future diagrams | This repository                                    | Student-directed work assisted by OpenAI Codex | Original assignment material; student must review and explain it                                                                      |
+| Development packages                             | package-lock.json / installed package metadata     | Respective package authors                     | Development use only; package licenses remain with authors; no packages shipped to hosting                                            |
+
+Before adding any asset, record its exact source URL, creator, license/version, permission evidence if needed and deployed path. Permission for third-party people/photos is not currently supplied.

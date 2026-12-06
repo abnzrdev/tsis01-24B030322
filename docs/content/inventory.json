@@ -1,0 +1,58 @@
+{
+  "intro": {
+    "status": "verified from user and public CV; translations need human review",
+    "source": "https://abnzrdev.github.io/cv/",
+    "en": "I am Abenezer Alemayehu Lemma, a KBTU student interested in software engineering, machine learning and speech technology.",
+    "kk": "Мен Абенезер Алемайеху Лемма, бағдарламалық инженерияға, машиналық оқытуға және сөйлеу технологияларына қызығатын ҚБТУ студентімін.",
+    "ru": "Я Абенезер Алемайеху Лемма, студент КБТУ. Мне интересны программная инженерия, машинное обучение и речевые технологии."
+  },
+  "education": {
+    "status": "KBTU verified; major display wording requires confirmation; previous high school unknown",
+    "source": "User initial prompt; https://abnzrdev.github.io/cv/now/",
+    "en": "Kazakh-British Technical University. Major supplied by student: Computer Science.",
+    "kk": "Қазақстан-Британ техникалық университеті. Студент көрсеткен мамандық: Computer Science.",
+    "ru": "Казахстанско-Британский технический университет. Указанная студентом специальность: Computer Science."
+  },
+  "subjects": {
+    "status": "verified interests; not evidence of completed courses",
+    "source": "https://abnzrdev.github.io/cv/now/",
+    "en": "Selected learning: TypeScript and backend engineering, computer architecture, LLM adaptation and LoRA. Completed subjects await confirmation.",
+    "kk": "Оқу бағыттары: TypeScript және бэкенд әзірлеу, компьютер архитектурасы, үлкен тілдік модельдерді бейімдеу және LoRA. Аяқталған пәндер туралы мәлімет растауды қажет етеді.",
+    "ru": "Направления обучения: TypeScript и бэкенд, архитектура компьютеров, адаптация больших языковых моделей и LoRA. Пройденные дисциплины требуют подтверждения."
+  },
+  "activities": {
+    "status": "Kazakh learning verified; achievements/hobbies/extracurricular/teaching facts pending",
+    "source": "https://abnzrdev.github.io/cv/",
+    "en": "I am learning Kazakh through vocabulary, conversation and speaking practice.",
+    "kk": "Мен сөздік қорымды кеңейту, әңгімелесу және сөйлеу жаттығулары арқылы қазақ тілін үйреніп жүрмін.",
+    "ru": "Я изучаю казахский язык: расширяю словарный запас, общаюсь и практикую устную речь."
+  },
+  "projects": {
+    "status": "Barii and Minigames verified; project descriptions are paraphrases; no copied code/assets",
+    "source": "https://github.com/abnzrdev/barii; https://github.com/abnzrdev/minigames/tree/story-4",
+    "en": "Barii: an offline-first EPUB and TXT reading workspace built with Flutter and Dart. Minigames: an RS School game-discovery project using TypeScript, Firebase and automated tests.",
+    "kk": "Barii — Flutter және Dart арқылы жасалған, EPUB және TXT кітаптарын офлайн оқуға арналған орта. Minigames — TypeScript, Firebase және автоматтандырылған тесттер қолданылған RS School ойын іздеу жобасы.",
+    "ru": "Barii — среда для офлайн-чтения EPUB и TXT на Flutter и Dart. Minigames — учебный проект RS School для поиска игр с TypeScript, Firebase и автоматизированными тестами."
+  },
+  "plans": {
+    "status": "verified current learning direction only; longer-term career claims pending",
+    "source": "https://abnzrdev.github.io/cv/now/",
+    "en": "My current focus is deepening backend and TypeScript skills while exploring machine learning and English–Kazakh speech technology.",
+    "kk": "Қазір бэкенд пен TypeScript дағдыларымды тереңдетіп, машиналық оқыту мен ағылшын-қазақ сөйлеу технологияларын зерттеп жүрмін.",
+    "ru": "Сейчас я углубляю навыки бэкенд-разработки и TypeScript, изучая машинное обучение и англо-казахские речевые технологии."
+  },
+  "contact": {
+    "status": "verified professional profile links; no phone/address/email copied",
+    "source": "https://abnzrdev.github.io/cv/",
+    "en": "Connect through GitHub or LinkedIn.",
+    "kk": "GitHub немесе LinkedIn арқылы байланысыңыз.",
+    "ru": "Свяжитесь со мной через GitHub или LinkedIn."
+  },
+  "privacy": {
+    "status": "proposed product policy; must match actual implementation",
+    "source": "Project requirements FR-13; no implementation yet",
+    "en": "This portfolio will use no analytics or contact collection form. Language and theme preferences may be stored locally; reviewer login will use an essential session cookie. External links have their own privacy policies.",
+    "kk": "Бұл портфолиода аналитика және байланыс деректерін жинау формасы қолданылмайды. Тіл мен тақырып баптаулары құрылғыда сақталуы мүмкін; рецензент жүйеге кіргенде қажетті сеанс cookie файлы қолданылады. Сыртқы сілтемелердің өз құпиялық саясаттары бар.",
+    "ru": "В портфолио не будет аналитики и формы сбора контактов. Язык и тема могут сохраняться на устройстве; для входа рецензента потребуется сеансовый cookie. У внешних сайтов свои политики конфиденциальности."
+  }
+}
