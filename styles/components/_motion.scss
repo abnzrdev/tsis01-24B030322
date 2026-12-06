@@ -1,0 +1,22 @@
+@keyframes entrance {
+  from {
+    opacity: var(--opacity-entrance);
+    transform: translateY(var(--reveal-distance));
+  }
+
+  to {
+    opacity: var(--opacity-full);
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy,
+  .section[data-reveal='done'] {
+    animation: entrance var(--motion-entrance) var(--ease-out);
+  }
+
+  :root[data-input='keyboard'] .section {
+    animation: none;
+  }
+}

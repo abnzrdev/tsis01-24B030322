@@ -6,6 +6,12 @@ export default defineConfig({
   reporter: [['list'], ['json', { outputFile: 'test-results/results.json' }]],
   use: { baseURL: 'http://127.0.0.1:8094' },
   projects: [
-    { name: 'chromium', use: { browserName: 'chromium', channel: 'chrome' } },
+    {
+      name: 'chromium',
+      use: {
+        browserName: 'chromium',
+        channel: process.env.CI ? undefined : 'chrome',
+      },
+    },
   ],
 });

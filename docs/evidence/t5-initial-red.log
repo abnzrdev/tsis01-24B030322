@@ -1,0 +1,122 @@
+
+> tsis01-24b030322@0.1.0 test:e2e
+> playwright test --grep T-10-light|T-12|T-13
+
+[WebServer] [Sun Dec  6 18:18:06 2026] PHP 8.3.37 Development Server (http://127.0.0.1:8094) started
+[WebServer] [Sun Dec  6 18:18:06 2026] 127.0.0.1:56591 Accepted
+[WebServer] [Sun Dec  6 18:18:06 2026] 127.0.0.1:56591 Closed without sending a request; it was probably just an unused speculative preconnection
+[WebServer] [Sun Dec  6 18:18:06 2026] 127.0.0.1:56591 Closing
+
+Running 3 tests using 1 worker
+
+(node:36452) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56594 Accepted
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56594 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56594 Closing
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56595 Accepted
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56595 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56596 Accepted
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56596 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56595 Closing
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56596 Closing
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56597 Accepted
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56597 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:18:07 2026] 127.0.0.1:56597 Closing
+  x  1 [chromium] › tests\e2e\experience.spec.js:51:3 › T-10-light AC-10: text and control contrast meet design thresholds (366ms)
+(node:31032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56599 Accepted
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56599 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56599 Closing
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56600 Accepted
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56600 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56600 Closing
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56601 Accepted
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56601 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56601 Closing
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56602 Accepted
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56602 [200]: GET /assets/fonts/noto-ethiopic-bold.ttf
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56603 Accepted
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56603 [200]: GET /assets/fonts/noto-ethiopic-regular.ttf
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56602 Closing
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56603 Closing
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56604 Accepted
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56604 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:18:08 2026] 127.0.0.1:56604 Closing
+  x  2 [chromium] › tests\e2e\experience.spec.js:75:1 › T-12 AC-13: Amharic loads the local compressed Ethiopic font (357ms)
+(node:23884) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56606 Accepted
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56606 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56606 Closing
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56607 Accepted
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56607 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56607 Closing
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56608 Accepted
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56608 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56608 Closing
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56609 Accepted
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56609 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:18:09 2026] 127.0.0.1:56609 Closing
+  x  3 [chromium] › tests\e2e\experience.spec.js:85:1 › T-13 AC-10: purposeful entrance and one-time reveals are configured (367ms)
+
+
+  1) [chromium] › tests\e2e\experience.spec.js:51:3 › T-10-light AC-10: text and control contrast meet design thresholds 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 3
+    Received:    2.1497913099550003
+
+      58 |     });
+      59 |     for (const key of ['text', 'muted', 'accent']) expect(contrast(colors[key], colors.bg), key).toBeGreaterThanOrEqual(4.5);
+    > 60 |     expect(contrast(colors.border, colors.bg)).toBeGreaterThanOrEqual(3);
+         |                                                ^
+      61 |   });
+      62 | }
+      63 |
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\experience.spec.js:60:48
+
+    Error Context: test-results\experience-T-10-light-AC-1-d756c-rast-meet-design-thresholds-chromium\error-context.md
+
+  2) [chromium] › tests\e2e\experience.spec.js:75:1 › T-12 AC-13: Amharic loads the local compressed Ethiopic font 
+
+    Error: expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+      79 |   await page.evaluate(() => document.fonts.ready);
+      80 |   expect(await page.evaluate(() => document.fonts.check('16px "Noto Sans Ethiopic"', 'አማርኛ'))).toBe(true);
+    > 81 |   expect(fonts.length).toBeGreaterThan(0);
+         |                        ^
+      82 |   expect(fonts.every(status => status === 200)).toBe(true);
+      83 | });
+      84 |
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\experience.spec.js:81:24
+
+    Error Context: test-results\experience-T-12-AC-13-Amha-fe3c0-al-compressed-Ethiopic-font-chromium\error-context.md
+
+  3) [chromium] › tests\e2e\experience.spec.js:85:1 › T-13 AC-10: purposeful entrance and one-time reveals are configured 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "entrance"
+    Received: "none"
+
+      85 | test('T-13 AC-10: purposeful entrance and one-time reveals are configured', async ({ page }) => {
+      86 |   await page.goto('/?lang=en');
+    > 87 |   expect(await page.locator('.hero-copy').evaluate(el => getComputedStyle(el).animationName)).toBe('entrance');
+         |                                                                                               ^
+      88 |   await expect(page.locator('#education')).toHaveAttribute('data-reveal', /ready|done/);
+      89 | });
+      90 |
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\experience.spec.js:87:95
+
+    Error Context: test-results\experience-T-13-AC-10-purp-4c2d4-time-reveals-are-configured-chromium\error-context.md
+
+  3 failed
+    [chromium] › tests\e2e\experience.spec.js:51:3 › T-10-light AC-10: text and control contrast meet design thresholds 
+    [chromium] › tests\e2e\experience.spec.js:75:1 › T-12 AC-13: Amharic loads the local compressed Ethiopic font 
+    [chromium] › tests\e2e\experience.spec.js:85:1 › T-13 AC-10: purposeful entrance and one-time reveals are configured 

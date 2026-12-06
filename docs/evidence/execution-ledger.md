@@ -9,3 +9,5 @@ Ruling: defer independent T7 code review until its explicit approval gate; T4–
 CR-01 test first failed because submission.languages lacked am; baseline/documents/schema updated before website code. Translation fluency and real-person manual testing are not inferred from automated results.
 
 Task 4: public implementation complete at aab5395b961d3e4b96e9488369654c09d4ce60af. Initial browser test RED (404), then 11/11 public browser tests and 6/6 tooling/change tests GREEN. First usable screenshots inspected. Authentication intentionally remains iteration 2/T6 work under the approved plan; no cosmetic login was created. Style/token gates found real formatting and untokenized offset values; fixed in centralized tokens without weakening gates.
+
+Task 5: iteration 2 public refinements. Tests RED on control contrast, WOFF2 and missing entrance/reveal; then 27/27 browser tests GREEN. Same four locale dictionaries and semantic HTML feed the upcoming auth pages. Fonts converted with temporary work/ tooling, no new project dependencies. Human Amharic review remains explicitly pending.

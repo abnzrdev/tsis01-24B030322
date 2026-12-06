@@ -69,6 +69,7 @@ $tokens: (
   skip-offset: calc(-100% - 2rem),
   opacity-full: 1,
   opacity-hidden: 0,
+  opacity-entrance: 0.75,
   icon-note: 4rem,
 );
 $light: (
@@ -79,6 +80,7 @@ $light: (
   color-accent: #285943,
   color-on-accent: #fff,
   color-line: #a2aba1,
+  color-control: #687666,
   color-focus: #285943,
   color-error: #9e231f,
 );
@@ -90,6 +92,7 @@ $dark: (
   color-accent: #a2d2b3,
   color-on-accent: #17251c,
   color-line: #758377,
+  color-control: #8fa28f,
   color-focus: #a2d2b3,
   color-error: #ffb4ab,
 );

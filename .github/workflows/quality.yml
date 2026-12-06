@@ -22,6 +22,9 @@ jobs:
           coverage: none
       - run: npm ci
       - run: npm run check
+      - run: git diff --exit-code -- src/assets/css
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
       - run: npm run scan:secrets
       - name: Scan full Git history with Gitleaks
         run: |

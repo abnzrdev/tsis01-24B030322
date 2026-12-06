@@ -43,10 +43,14 @@ button {
   font-weight: var(--weight-bold);
 }
 
+.languages a[lang='am'] {
+  font-family: var(--font-am);
+}
+
 .theme-toggle {
   background: transparent;
   color: var(--color-text);
-  border: var(--border-width) solid var(--color-line);
+  border: var(--border-width) solid var(--color-control);
   min-width: var(--control-width);
   font-size: var(--text-lg);
 }
@@ -71,13 +75,23 @@ button {
 
   .button:hover {
     color: var(--color-on-accent);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :root:not([data-input='keyboard']) .button:hover {
     transform: translateY(var(--hover-lift));
   }
 
-  .button:active,
-  .theme-toggle:active {
+  :root:not([data-input='keyboard']) .button:active,
+  :root:not([data-input='keyboard']) .theme-toggle:active {
     transform: scale(var(--press-scale));
   }
+}
+
+:root[data-input='keyboard'] .button,
+:root[data-input='keyboard'] .theme-toggle {
+  transition-duration: var(--motion-none);
 }
 
 @media (prefers-reduced-motion: reduce) {
