@@ -48,3 +48,11 @@ No hosting was configured or uploaded. Production code refuses plain HTTP; local
 Only after approved hosted checks may an operator set http_denial_verified=true in private config for an inside-root directory. This flag is an operator attestation, not an automatic security test; without verified server denial it must remain absent/false and auth stays unavailable. Never upload reviewer-access.txt, transcripts or private photographs. If environment variables are unavailable, a manually supplied ignored src/config.local.php may return only the private directory path; the hash/account data remains in private config.json behind the verified boundary. Do not commit that local file.
 
 The setup helper intentionally provisions only physical outside-repository local storage. It does not enable the hosted fallback or deploy anything. If the host cannot meet the boundary, HTTPS/session/state requirements, disable optional authentication and record an approved requirements change. No production compatibility success is claimed before T8.
+
+## T8 deployment update
+
+Hosted private setup was attempted after dummy-file denial checks; the student reported successful reviewer login. The host-only config.local.php returns the private directory path. The earlier gated section describes the predeployment state. Verify actual private-path denial, logout, cookie behavior and mobile before final release. Never upload or commit reviewer-access.txt.
+
+## T8 review update
+
+The student reported successful hosted reviewer login. Public browser checks passed 8/8. Hosted logout and post-configuration private-path checks remain unverified. English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers.

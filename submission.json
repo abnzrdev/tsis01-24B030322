@@ -2,7 +2,7 @@
   "student_id": "24B030322",
   "full_name": "Abenezer Alemayehu Lemma",
   "group": "Thu, 14 - 17",
-  "site_url": "",
+  "site_url": "https://24b030322.freedev.app/",
   "repo_url": "https://github.com/abnzrdev/tsis01-24B030322",
   "release_tag": "v1.0",
   "vibe_platform": "OpenAI Codex",
@@ -10,11 +10,11 @@
   "languages": ["kk", "ru", "en", "am"],
   "has_auth": true,
   "known_limitations": [
-    "Not deployed; public HTTPS and InfinityFree private-directory behavior await deployment approval.",
-    "Amharic is a draft awaiting the student’s personal review; Kazakh and Russian fluency review is also pending.",
-    "Manual user testing with another person and teacher supervision have not occurred.",
-    "LinkedIn returned HTTP 999 to the automated probe; manual verification remains pending.",
-    "T7 local regression passed; CI, final genuine AI exports, visual acceptance and release remain pending.",
-    "CR-02 asset rights, metadata and new external link verification remain pending."
+    "Hosted public browser checks passed in four languages at desktop and mobile sizes (8/8); student reported successful reviewer sign-in. Hosted logout, cookie attributes and post-configuration private-path denial are not independently verified.",
+    "English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers.",
+    "Formal teacher supervision is not evidenced. Independent peer usability testing was completed; device/browser details were not supplied.",
+    "Historical LinkedIn HTTP 999 automated denial and unverified official award article probe remain limitations.",
+    "Local Codex project has no verified share URL; full raw tool/session transcripts are not archived. Genuine visible conversation exchanges are preserved.",
+    "Student authorized the full SmartMotion certificate; course permission for publishing this document remains unverified."
   ]
 }

@@ -1,1 +1,3 @@
-Add here: 01_Report.pdf, 03_AI_Evidence.pdf, 05_presentation.pptx
+# Final submission
+
+The five required artifacts are included here. The final `v1.0` tag and submission form are operator steps. Test credentials belong only in the submission form.

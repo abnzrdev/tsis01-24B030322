@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-06T17:04:13.988Z",
+  "url": "https://24b030322.freedev.app/",
+  "scope": "Hosted public pages, automated desktop/mobile viewport checks; not independent person testing or authenticated testing.",
+  "results": [
+    {
+      "language": "en",
+      "width": 1366,
+      "height": 768,
+      "status": "PASS",
+      "checks": {
+        "https": true,
+        "lang": "en",
+        "title": true,
+        "utf8": true,
+        "viewport": true,
+        "markers": true,
+        "sections": true,
+        "images": true,
+        "noOverflow": true,
+        "secureAssets": true
+      },
+      "errors": [],
+      "screenshot": "hosted-en-1366.png"
+    },
+    {
+      "language": "kk",
+      "width": 1366,
+      "height": 768,
+      "status": "PASS",
+      "checks": {
+        "https": true,
+        "lang": "kk",
+        "title": true,
+        "utf8": true,
+        "viewport": true,
+        "markers": true,
+        "sections": true,
+        "images": true,
+        "noOverflow": true,
+        "secureAssets": true
+      },
+      "errors": [],
+      "screenshot": "hosted-kk-1366.png"
+    },
+    {
+      "language": "ru",
+      "width": 1366,
+      "height": 768,
+      "status": "PASS",
+      "checks": {
+        "https": true,
+        "lang": "ru",
+        "title": true,
+        "utf8": true,
+        "viewport": true,
+        "markers": true,
+        "sections": true,
+        "images": true,
+        "noOverflow": true,
+        "secureAssets": true
+      },
+      "errors": [],
+      "screenshot": "hosted-ru-1366.png"
+    },
+    {
+      "language": "am",
+      "width": 1366,
+      "height": 768,
+      "status": "PASS",
+      "checks": {
+        "https": true,
+        "lang": "am",
+        "title": true,
+        "utf8": true,
+        "viewport": true,
+        "markers": true,
+        "sections": true,
+        "images": true,
+        "noOverflow": true,
+        "secureAssets": true
+      },
+      "errors": [],
+      "screenshot": "hosted-am-1366.png"
+    },
+    {
+      "language": "en",
+      "width": 375,
+      "height": 812,
+      "status": "PASS",
+      "checks": {
+        "https": true,
+        "lang": "en",
+        "title": true,
+        "utf8": true,
+        "viewport": true,
+        "markers": true,
+        "sections": true,
+        "images": true,
+        "noOverflow": true,
+        "secureAssets": true
+      },
+      "errors": [],
+      "screenshot": "hosted-en-375.png"
+    },
+    {
+      "language": "kk",
+      "width": 375,
+      "height": 812,
+      "status": "PASS",
+      "checks": {
+        "https": true,
+        "lang": "kk",
+        "title": true,
+        "utf8": true,
+        "viewport": true,
+        "markers": true,
+        "sections": true,
+        "images": true,
+        "noOverflow": true,
+        "secureAssets": true
+      },
+      "errors": [],
+      "screenshot": "hosted-kk-375.png"
+    },
+    {
+      "language": "ru",
+      "width": 375,
+      "height": 812,
+      "status": "PASS",
+      "checks": {
+        "https": true,
+        "lang": "ru",
+        "title": true,
+        "utf8": true,
+        "viewport": true,
+        "markers": true,
+        "sections": true,
+        "images": true,
+        "noOverflow": true,
+        "secureAssets": true
+      },
+      "errors": [],
+      "screenshot": "hosted-ru-375.png"
+    },
+    {
+      "language": "am",
+      "width": 375,
+      "height": 812,
+      "status": "PASS",
+      "checks": {
+        "https": true,
+        "lang": "am",
+        "title": true,
+        "utf8": true,
+        "viewport": true,
+        "markers": true,
+        "sections": true,
+        "images": true,
+        "noOverflow": true,
+        "secureAssets": true
+      },
+      "errors": [],
+      "screenshot": "hosted-am-375.png"
+    }
+  ]
+}
