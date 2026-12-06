@@ -78,5 +78,6 @@ test('project and contact facts are independently editable data with HTTPS desti
   for (const item of [...profile.projects, ...profile.contacts]) {
     assert.ok(item.label.trim());
     assert.equal(new URL(item.url).protocol, 'https:');
+    if (item.website) assert.equal(new URL(item.website).protocol, 'https:');
   }
 });

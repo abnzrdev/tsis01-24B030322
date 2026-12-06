@@ -33,8 +33,17 @@ test('T-31 AC-03: verified project/professional destinations use HTTPS', async (
     .locator('a[href^="https://"]')
     .evaluateAll((nodes) => nodes.map((node) => node.href));
   expect(links).toContain('https://github.com/abnzrdev/barii');
-  expect(links).toContain('https://smartmotion-roan.vercel.app/');
-  expect(links).toContain('https://abnzrdev.github.io/limmud/');
+  const profile = JSON.parse(readFileSync('src/content/profile.json', 'utf8'));
+  for (const project of profile.projects) {
+    expect(links).toContain(project.url);
+    if (project.website) expect(links).toContain(project.website);
+  }
+  expect(links).toContain('https://github.com/abnzrdev/limmud');
+  expect(links).toContain('https://github.com/zealrn/zealrn-desktop');
+  expect(links).toContain('https://github.com/abnzrdev/Patch75');
+  expect(links).toContain(
+    'https://www.kbtu.kz/en/news/5377-kbtu-hosts-annual-inter-university-sdg-impact-hackathon-2026',
+  );
   expect(links).toContain('https://github.com/abnzrdev');
   await expect(page.locator('[href^="http://"], [src^="http://"]')).toHaveCount(
     0,

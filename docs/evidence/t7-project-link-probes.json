@@ -1,0 +1,109 @@
+{
+  "checked_at_utc": "2026-12-06T16:07:35.029Z",
+  "method": "HTTP GET with redirect following; a successful status is not a functional browser review",
+  "checks": [
+    {
+      "url": "https://github.com/abnzrdev/barii",
+      "status": 200,
+      "final_url": "https://github.com/abnzrdev/barii",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/abnzrdev/limmud",
+      "status": 200,
+      "final_url": "https://github.com/abnzrdev/limmud",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/zealrn/zealrn-desktop",
+      "status": 200,
+      "final_url": "https://github.com/zealrn/zealrn-desktop",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/abnzrdev/Patch75",
+      "status": 200,
+      "final_url": "https://github.com/abnzrdev/Patch75",
+      "ok": true
+    },
+    {
+      "url": "https://abnzrdev.github.io/barii/",
+      "status": 200,
+      "final_url": "https://abnzrdev.github.io/barii/",
+      "ok": true
+    },
+    {
+      "url": "https://abnzrdev.github.io/limmud/",
+      "status": 200,
+      "final_url": "https://abnzrdev.github.io/limmud/",
+      "ok": true
+    },
+    {
+      "url": "https://zealrn.github.io/",
+      "status": 200,
+      "final_url": "https://zealrn.github.io/",
+      "ok": true
+    },
+    {
+      "url": "https://abnzrdev.github.io/Patch75/",
+      "status": 200,
+      "final_url": "https://abnzrdev.github.io/Patch75/",
+      "ok": true
+    },
+    {
+      "url": "https://smartmotion-roan.vercel.app/",
+      "status": 200,
+      "final_url": "https://smartmotion-roan.vercel.app/",
+      "ok": true
+    },
+    {
+      "url": "https://abnzrdev.github.io/cv/kbtu/",
+      "status": 200,
+      "final_url": "https://abnzrdev.github.io/cv/kbtu/",
+      "ok": true
+    },
+    {
+      "url": "https://www.kbtu.kz/en/news/5377-kbtu-hosts-annual-inter-university-sdg-impact-hackathon-2026",
+      "status": null,
+      "ok": false,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://github.com/abnzrdev/cv/blob/gh-pages/kbtu/index.html",
+      "status": 200,
+      "final_url": "https://github.com/abnzrdev/cv/blob/gh-pages/kbtu/index.html",
+      "ok": true
+    }
+  ],
+  "selected": [
+    {
+      "id": "barii",
+      "url": "https://github.com/abnzrdev/barii",
+      "website": "https://abnzrdev.github.io/barii/"
+    },
+    {
+      "id": "limmud",
+      "url": "https://github.com/abnzrdev/limmud",
+      "website": "https://abnzrdev.github.io/limmud/"
+    },
+    {
+      "id": "zealrn",
+      "url": "https://github.com/zealrn/zealrn-desktop",
+      "website": "https://zealrn.github.io/"
+    },
+    {
+      "id": "patch75",
+      "url": "https://github.com/abnzrdev/Patch75",
+      "website": "https://abnzrdev.github.io/Patch75/"
+    },
+    {
+      "id": "smartmotion",
+      "url": "https://www.kbtu.kz/en/news/5377-kbtu-hosts-annual-inter-university-sdg-impact-hackathon-2026",
+      "website": "https://smartmotion-roan.vercel.app/"
+    },
+    {
+      "id": "speech",
+      "url": "https://abnzrdev.github.io/cv/kbtu/"
+    }
+  ]
+}

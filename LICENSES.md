@@ -41,3 +41,7 @@ No license grant is invented. Review image content, metadata and permissions bef
 ## CR-03 - additional asset provenance
 
 Full SmartMotion certificate: supplied by the student, who explicitly requested publication of the complete image, including the issuer signature and logos. No cropping or alteration. The date is November 29, 2026, as printed on the original. No claim about SmartMotion functionality beyond the supplied evidence. Optional Limmud/speech images are student-reviewed captures; use neutral sample data, no third-party course footage or private recordings. Added: smartmotion-award.webp. Original artwork remains the issuer's property; the student requested publication of the full certificate. Review rights before release.
+
+## Limmud screenshot and project destination correction
+
+src/assets/images/limmud-workspace.webp: student-supplied actual Limmud capture; third-party playback content masked before publication. UI capture used at student request; no third-party video redistributed. Limmud source is MIT, see https://github.com/abnzrdev/limmud. SmartMotion award also corroborated by https://www.kbtu.kz/en/news/5377-kbtu-hosts-annual-inter-university-sdg-impact-hackathon-2026. No permission to redistribute other course materials is inferred.

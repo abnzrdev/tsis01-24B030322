@@ -160,6 +160,9 @@ for (const language of languages) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto(`/?lang=${language}`);
       await expect(page.locator('.project-row')).toHaveCount(6);
+      await expect(
+        page.locator('#projects img[src$="limmud-workspace.webp"]'),
+      ).toHaveCount(1);
       await expect(page.locator('#projects')).not.toContainText('Minigames');
       await expect(page.locator('#projects')).not.toContainText('Alchemist');
       await expect(

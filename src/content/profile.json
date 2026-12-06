@@ -10,42 +10,52 @@
         "file": "barii-reader.webp",
         "width": 1000,
         "height": 403
-      }
+      },
+      "website": "https://abnzrdev.github.io/barii/"
     },
     {
       "id": "limmud",
       "label": "Limmud",
-      "url": "https://abnzrdev.github.io/limmud/"
+      "url": "https://github.com/abnzrdev/limmud",
+      "website": "https://abnzrdev.github.io/limmud/",
+      "image": {
+        "file": "limmud-workspace.webp",
+        "width": 1917,
+        "height": 1078
+      }
     },
     {
       "id": "zealrn",
       "label": "ZLearn / ZealRN",
-      "url": "https://zealrn.github.io/",
+      "url": "https://github.com/zealrn/zealrn-desktop",
       "image": {
         "file": "zlearn-workspace.png",
         "width": 1912,
         "height": 1042
-      }
+      },
+      "website": "https://zealrn.github.io/"
     },
     {
       "id": "patch75",
       "label": "Patch75",
-      "url": "https://abnzrdev.github.io/Patch75/",
+      "url": "https://github.com/abnzrdev/Patch75",
       "image": {
         "file": "patch75-workspace.png",
         "width": 1280,
         "height": 720
-      }
+      },
+      "website": "https://abnzrdev.github.io/Patch75/"
     },
     {
       "id": "smartmotion",
       "label": "SmartMotion",
-      "url": "https://smartmotion-roan.vercel.app/",
+      "url": "https://www.kbtu.kz/en/news/5377-kbtu-hosts-annual-inter-university-sdg-impact-hackathon-2026",
       "image": {
         "file": "smartmotion-award.webp",
         "width": 1456,
         "height": 1089
-      }
+      },
+      "website": "https://smartmotion-roan.vercel.app/"
     },
     {
       "id": "speech",

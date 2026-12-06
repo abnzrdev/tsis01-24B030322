@@ -139,6 +139,9 @@
   "speech_description": "An early-stage English–Kazakh speech research prototype exploring pauses and language switching. The linked page is informational, not a public processing service.",
   "speech_context": "Speech research / Prototype",
   "smartmotion_alt": "Full certificate of achievement: third place bronze winner, SDG Impact Hackathon 2026",
-  "limmud_alt": "Limmud workspace with a sample lesson and study tools",
-  "speech_alt": "English–Kazakh speech research public information page"
+  "limmud_alt": "Limmud course outline, video player and focus timer; third-party video content withheld",
+  "speech_alt": "English–Kazakh speech research public information page",
+  "project_website": "Project website",
+  "project_code": "View source code",
+  "project_award": "Award announcement"
 }
