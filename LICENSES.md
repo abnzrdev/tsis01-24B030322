@@ -1,5 +1,9 @@
 # Sources, ownership and licenses
 
+## Noto Sans Ethiopic — added for CR-01
+
+Owner: The Noto Project Authors / Google. Source: https://github.com/google/fonts/tree/main/ofl/notosansethiopic and the official Google Fonts CSS at https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap. Font files are served locally from src/assets/fonts; no visitor request is sent to Google Fonts. License: SIL Open Font License 1.1, complete text retained in src/assets/fonts/OFL.txt. Original favicon and monogram are text/SVG created for this project; they are not borrowed assets.
+
 No third-party website code, photographs, certificates, project images, font files or icon packages have been reused. Project source licensing is not yet assigned by the student; do not imply a broad license grant for personal content or third-party references.
 
 | Item                                             | Source                                             | Owner                                          | License / permission and use                                                                                                          |

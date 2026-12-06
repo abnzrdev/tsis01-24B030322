@@ -1,0 +1,139 @@
+@use '../abstracts' as *;
+
+@font-face {
+  font-family: $font-ethiopic;
+  font-style: normal;
+  font-weight: $font-regular;
+  font-display: swap;
+  src: url('../fonts/noto-ethiopic-regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: $font-ethiopic;
+  font-style: normal;
+  font-weight: $font-bold;
+  font-display: swap;
+  src: url('../fonts/noto-ethiopic-bold.ttf') format('truetype');
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--line-body);
+}
+
+html:lang(am) {
+  --font-body: var(--font-am);
+  --font-display: var(--font-am);
+  --tracking-heading: var(--tracking-am);
+}
+
+body,
+input,
+button {
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  line-height: var(--line-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+h1 {
+  font-size: var(--text-hero);
+  overflow-wrap: anywhere;
+}
+
+h2 {
+  font-size: var(--text-xl);
+}
+
+h3 {
+  font-size: var(--text-xl);
+}
+
+p {
+  max-width: var(--width-reading);
+}
+
+a {
+  color: inherit;
+  text-underline-offset: var(--space-1);
+}
+
+button,
+input {
+  font-size: inherit;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: var(--focus-width) solid var(--color-focus);
+  outline-offset: var(--focus-offset);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.page-width {
+  width: min(
+    var(--width-page),
+    calc(100% - var(--space-page) - var(--space-page))
+  );
+  margin-inline: auto;
+}
+
+.eyebrow {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-label);
+}
+
+.accent-dot {
+  color: var(--color-accent);
+}
+
+.skip-link {
+  position: fixed;
+  top: var(--space-3);
+  left: var(--space-3);
+  z-index: var(--layer-focus);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  transform: translateY(var(--skip-offset));
+}
+
+.skip-link:focus {
+  transform: none;
+}

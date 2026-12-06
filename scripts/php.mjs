@@ -12,7 +12,10 @@ if (version.error || version.status !== 0) {
 process.stdout.write(version.stdout);
 const mode = process.argv[2];
 if (mode === 'serve') {
-  const result = spawnSync(binary, ['-S', '127.0.0.1:8080', '-t', 'src'], {
+  const port = process.argv[3] || '8080';
+  if (!/^\d{4,5}$/.test(port) || Number(port) > 65535)
+    throw new Error('Invalid port');
+  const result = spawnSync(binary, ['-S', `127.0.0.1:${port}`, '-t', 'src'], {
     stdio: 'inherit',
   });
   process.exit(result.status ?? 1);

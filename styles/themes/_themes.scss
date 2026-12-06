@@ -1,0 +1,31 @@
+@use '../abstracts' as *;
+
+:root {
+  @each $name, $value in $tokens {
+    --#{$name}: #{$value};
+  }
+
+  @each $name, $value in $light {
+    --#{$name}: #{$value};
+  }
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  @each $name, $value in $dark {
+    --#{$name}: #{$value};
+  }
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    @each $name, $value in $dark {
+      --#{$name}: #{$value};
+    }
+
+    color-scheme: dark;
+  }
+}

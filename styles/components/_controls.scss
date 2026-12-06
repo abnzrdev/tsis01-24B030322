@@ -1,0 +1,94 @@
+.button,
+.theme-toggle,
+.languages a {
+  min-height: var(--control-height);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button,
+button {
+  border-radius: var(--radius-control);
+  cursor: pointer;
+}
+
+.button {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  padding: var(--space-3) var(--space-5);
+  gap: var(--space-5);
+  text-decoration: none;
+  font-weight: var(--weight-bold);
+  line-height: var(--line-control);
+}
+
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.languages a {
+  min-width: var(--control-width);
+  font-size: var(--text-xs);
+  text-decoration: none;
+  padding-inline: var(--space-2);
+  border-bottom: var(--border-width) solid transparent;
+}
+
+.languages a[aria-current] {
+  color: var(--color-accent);
+  border-color: currentcolor;
+  font-weight: var(--weight-bold);
+}
+
+.theme-toggle {
+  background: transparent;
+  color: var(--color-text);
+  border: var(--border-width) solid var(--color-line);
+  min-width: var(--control-width);
+  font-size: var(--text-lg);
+}
+
+.text-link,
+.project-source {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-height);
+  gap: var(--space-3);
+}
+
+.button,
+.theme-toggle {
+  transition: transform var(--motion-standard) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  a:hover {
+    color: var(--color-accent);
+  }
+
+  .button:hover {
+    color: var(--color-on-accent);
+    transform: translateY(var(--hover-lift));
+  }
+
+  .button:active,
+  .theme-toggle:active {
+    transform: scale(var(--press-scale));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .theme-toggle {
+    transition-duration: var(--motion-none);
+  }
+
+  .button:hover,
+  .button:active,
+  .theme-toggle:active {
+    transform: none;
+  }
+}
