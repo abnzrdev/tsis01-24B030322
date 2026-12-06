@@ -1,15 +1,62 @@
-# Requirements baseline
+# Requirements baseline — T1
 
-## Target audience
+Baseline date: 2026-12-06 (UTC+5), before website implementation. Authority: supplied Lesson 14 lecture, Submission Guide and ZIP template. The pasted initial prompt raises minimum counts and adds engineering conventions; it does not replace official requirements. No teacher approval is claimed.
 
-## User goals
+## Target audience and goals
 
-## Scope
+Recruiters and collaborators need a concise professional identity and verifiable projects; KBTU teachers need traceable engineering evidence; Kazakh-, Russian- and English-speaking visitors need equivalent information on mobile and desktop. The student needs separately editable personal text and an explainable, original implementation.
 
-## Constraints
+## Objectives and scope
 
-## Risks
+Create a truthful multilingual personal portfolio with eight required content sections, accessible navigation, theme controls and, only when secure hosting is verified, a reviewer-only technical case-study area. Follow requirements through design, two development iterations, tests, critical review and approved InfinityFree launch. Public content must be independently editable without changing rendering or authentication code.
+
+Authoritative machine-readable requirements are in requirements.csv: 14 FR, 10 NFR, 12 US and 12 AC. IDs are stable; every story has a Given/When/Then acceptance criterion. Parent links connect AC → US → FR. Non-functional requirements are cross-cutting release gates, not optional labels.
+
+## Constraints and official differences
+
+- Deadline: Sunday 6 December 2026, 23:59 UTC+5 (guide); lecture says 23:59:59. Use the earlier time conservatively. No assignment edits after it.
+- Public repository from the start, exact repository names, CSV columns, submission keys and browser markers. Final artifacts must be generated from consistent working sources.
+- Assignment permits frameworks and optional auth; this project deliberately uses HTML5, SCSS, vanilla ES modules and PHP sessions without runtime packages. Development tooling stays outside src.
+- The guide forbids protected-area files in the public repository. Store actual case-study data externally, including non-sensitive demonstration content intended to remain access-controlled. Commit only generic authorization/rendering code and safe configuration documentation.
+- The official requirements and design teacher checkpoints are distinct from the user's three-task review checkpoints. All remain recorded as pending until actual review occurs.
+- No paid services; InfinityFree free subdomain and HTTPS after explicit deployment approval. No v1.0 or Microsoft Forms submission before permission.
+
+## Prioritized backlog and actual iterations
+
+| Order | Work                                                              | Requirements        | Iteration | Priority |
+| ----- | ----------------------------------------------------------------- | ------------------- | --------- | -------- |
+| 1     | Verify content and resolve missing personal facts                 | FR-01–06, NFR-04    | 1         | high     |
+| 2     | Public PHP-rendered portfolio and semantic navigation             | FR-01–09, FR-13     | 1         | high     |
+| 3     | Three locales, metadata, language persistence and theme           | FR-07–10, NFR-01–02 | 1         | high     |
+| 4     | Review first usable snapshot and preserve screenshots/SHA         | NFR-10              | 1         | high     |
+| 5     | Reviewer login and external case-study authorization              | FR-11–12, NFR-05/08 | 2         | high     |
+| 6     | Accessibility, graceful failure and purposeful motion refinements | FR-14, NFR-03/09    | 2         | high     |
+| 7     | Security, regression tests, independent review and fixes          | all AC, NFR-10      | 2         | high     |
+| 8     | Approved deployment and hosted checks, exports and reflection     | NFR-08/10           | 2         | high     |
+
+Both development iterations are planned, not executed. No implementation snapshots or iteration results exist yet. After each actual iteration record date, branch/commit SHA, changed requirement IDs, reason and affected tests in docs/evidence/iteration-NN.md. Do not equate planning branches with completed development iterations.
+
+## Risks and mitigation
+
+| Risk                                                                  | Effect                                | Mitigation / release condition                                                                                          |
+| --------------------------------------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Deadline and approval windows                                         | Incomplete submission                 | Prepare reviewable T1–T3 now; stop at user gates and deadline; never fabricate completion                               |
+| Missing high school, completed subjects, activities or teaching facts | Required content incomplete           | Ask student; distinguish selected learning from completed courses; block false claims                                   |
+| CV major wording differs                                              | Misleading education claim            | Prompt says Computer Science; current journal says Computer Systems and Software Engineering; ask exact display wording |
+| Generated translations                                                | Inaccurate personal claims            | Side-by-side locale inventory and human Kazakh/Russian review before release                                            |
+| Public Git history                                                    | Permanent data/secret exposure        | Omit private source documents; external config/content/state, ignore rules and history secret scanning                  |
+| Free-host constraints                                                 | Auth state inaccessible or unsafe     | Verify PHP, writable private paths, sessions, HTTPS cookies and flock; disable auth and revise requirements if insecure |
+| Unknown project ownership/licenses                                    | Copyright or exaggerated contribution | Use sourced paraphrases and links, no copied layouts/assets; request permissions for third-party material               |
+| Storage, JS or animation failure                                      | Lost language or invisible text       | Server-rendered locale links; guarded preference access; progressive enhancement                                        |
 
 ## Exclusions
 
-## Backlog and iterations
+No registration, password reset, CMS, database, analytics, contact-message collection, extra languages, skill percentages, invented statistics, private photos or personal identifiers in website content. No copied website implementation. No deployment in T1–T3.
+
+## Definition of done
+
+All official content and format requirements, the stronger initial-prompt requirements, and every AC must have direct verified evidence. Require complete kk/ru/en, responsive 375/768/1440 layouts, WCAG AA contrast and keyboard review, secure authentication if enabled, clean linters/format/build, token/dependency checks, real hooks, green CI, preserved branches/PRs, two genuine iterations, at least 12 executed tests with every AC mapped, manual testing by another person, hosted HTTPS tests, six genuine AI exchanges, truthful supervision logs and consistent final exports. Passing preparation schema checks alone does not prove final completion.
+
+## Baseline change control
+
+This is the initial pre-implementation baseline. Future changes retain IDs and record reason, approval and test impact. T1–T3 approval is requested only after the design, content inventory and verification evidence are ready.

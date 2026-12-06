@@ -1,11 +1,19 @@
-# Supervision checkpoints
+# Supervision and review checkpoints
 
-## 01 Requirements
+No teacher supervision, teacher approval or independent student verification has been supplied. Do not substitute AI review for teacher supervision.
 
-## 02 Design
+| Official checkpoint      | Status                 | Evidence                                                      |
+| ------------------------ | ---------------------- | ------------------------------------------------------------- |
+| 01 Requirements approval | Pending teacher review | T1 baseline available; no teacher attendance/approval claimed |
+| 02 Design approval       | Pending teacher review | T3 draft to be prepared                                       |
+| 03 Prototype review      | Not started            | Requires approved implementation                              |
+| 04 Quality review        | Not started            | Requires executed site tests and review                       |
+| 05 Launch review         | Not started            | Requires approved deployment                                  |
 
-## 03 Prototype
+## User review gates
 
-## 04 Quality
+- Checkpoint 1 after T1–T3: pending; no website code before approval.
+- Checkpoint 2 after T4–T6: not reached.
+- T7 completion review before T8: not reached.
 
-## 05 Launch
+For each actual supervision event add date/time, teacher or reviewer, reviewed files/SHA, feedback, decisions, changed requirement IDs and follow-up tests. Record missing evidence explicitly; never backfill invented meetings.
