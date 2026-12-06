@@ -1,0 +1,11 @@
+flowchart LR
+  Visitor[Visitor] --> Read([Read eight public sections])
+  Visitor --> Language([Select language])
+  Visitor --> Theme([Choose theme])
+  Visitor --> Links([Follow professional links])
+  Visitor --> Login([Request reviewer login])
+  Reviewer[Authorized reviewer] --> Cases([Read protected case studies])
+  Reviewer --> Logout([Log out])
+  Owner[Portfolio owner] --> Edit([Edit locale content files])
+  Owner --> Configure([Provision private reviewer config])
+  Guard[Server authorization] -. required .-> Cases

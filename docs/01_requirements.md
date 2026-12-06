@@ -38,16 +38,16 @@ Both development iterations are planned, not executed. No implementation snapsho
 
 ## Risks and mitigation
 
-| Risk                                                                  | Effect                                | Mitigation / release condition                                                                                          |
-| --------------------------------------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Deadline and approval windows                                         | Incomplete submission                 | Prepare reviewable T1–T3 now; stop at user gates and deadline; never fabricate completion                               |
-| Missing high school, completed subjects, activities or teaching facts | Required content incomplete           | Ask student; distinguish selected learning from completed courses; block false claims                                   |
-| CV major wording differs                                              | Misleading education claim            | Prompt says Computer Science; current journal says Computer Systems and Software Engineering; ask exact display wording |
-| Generated translations                                                | Inaccurate personal claims            | Side-by-side locale inventory and human Kazakh/Russian review before release                                            |
-| Public Git history                                                    | Permanent data/secret exposure        | Omit private source documents; external config/content/state, ignore rules and history secret scanning                  |
-| Free-host constraints                                                 | Auth state inaccessible or unsafe     | Verify PHP, writable private paths, sessions, HTTPS cookies and flock; disable auth and revise requirements if insecure |
-| Unknown project ownership/licenses                                    | Copyright or exaggerated contribution | Use sourced paraphrases and links, no copied layouts/assets; request permissions for third-party material               |
-| Storage, JS or animation failure                                      | Lost language or invisible text       | Server-rendered locale links; guarded preference access; progressive enhancement                                        |
+| Risk                                          | Effect                                | Mitigation / release condition                                                                                                                |
+| --------------------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Deadline and approval windows                 | Incomplete submission                 | Prepare reviewable T1–T3 now; stop at user gates and deadline; never fabricate completion                                                     |
+| Content verification / publication permission | Required content incomplete           | Student supplied scope; school/subject names checked privately. Exclude teaching/mentoring, grades and identifiers; no event details inferred |
+| Major wording (resolved by student)           | Misleading education claim            | Student confirmed Computer Systems and Software (CSS); private university transcript agrees. This supersedes prompt shorthand                 |
+| Generated translations                        | Inaccurate personal claims            | Side-by-side locale inventory and human Kazakh/Russian review before release                                                                  |
+| Public Git history                            | Permanent data/secret exposure        | Omit private source documents; external config/content/state, ignore rules and history secret scanning                                        |
+| Free-host constraints                         | Auth state inaccessible or unsafe     | Verify PHP, writable private paths, sessions, HTTPS cookies and flock; disable auth and revise requirements if insecure                       |
+| Unknown project ownership/licenses            | Copyright or exaggerated contribution | Use sourced paraphrases and links, no copied layouts/assets; request permissions for third-party material                                     |
+| Storage, JS or animation failure              | Lost language or invisible text       | Server-rendered locale links; guarded preference access; progressive enhancement                                                              |
 
 ## Exclusions
 

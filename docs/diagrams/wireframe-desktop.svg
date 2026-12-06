@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1520" viewBox="0 0 1440 1520" role="img" aria-labelledby="title desc"><title id="title">Portfolio desktop wireframe</title><desc id="desc">Low fidelity proposed layout, not implemented website.</desc><rect width="100%" height="100%" fill="#f6f4ed"/>
+<text x="120" y="58" fill="#202521" font-family="Arial, sans-serif" font-size="24">abnzrdev</text>
+<text x="450" y="58" fill="#202521" font-family="Arial, sans-serif" font-size="16">Education   Learning   Projects   Contact</text>
+<text x="1050" y="58" fill="#202521" font-family="Arial, sans-serif" font-size="16">KK  RU  EN     Theme</text>
+<path d="M 120 86 H 1320" stroke="#909990"/>
+<text x="120" y="160" fill="#202521" font-family="Arial, sans-serif" font-size="13">SOFTWARE ENGINEERING / LANGUAGE / LEARNING</text>
+<text x="120" y="245" fill="#202521" font-family="Georgia, serif" font-size="76">Abenezer</text>
+<text x="120" y="330" fill="#202521" font-family="Georgia, serif" font-size="76">Alemayehu Lemma</text>
+<text x="935" y="238" fill="#202521" font-family="Arial, sans-serif" font-size="12">CURRENT FOCUS</text>
+<text x="935" y="278" fill="#202521" font-family="Arial, sans-serif" font-size="18">Backend, machine learning</text>
+<text x="935" y="312" fill="#202521" font-family="Arial, sans-serif" font-size="18">and speech technology.</text>
+<text x="120" y="390" fill="#202521" font-family="Arial, sans-serif" font-size="21">KBTU student building useful software and exploring how people learn.</text>
+<text x="120" y="455" fill="#202521" font-family="Arial, sans-serif" font-size="18">View projects →     GitHub ↗</text>
+<path d="M 120 505 H 1320" stroke="#909990"/>
+<text x="120" y="570" fill="#202521" font-family="Georgia, serif" font-size="31">01 / Education</text>
+<text x="760" y="570" fill="#202521" font-family="Georgia, serif" font-size="31">02 / Selected learning</text>
+<text x="120" y="612" fill="#202521" font-family="Arial, sans-serif" font-size="17">KBTU / confirmed major / school after verification</text>
+<text x="760" y="612" fill="#202521" font-family="Arial, sans-serif" font-size="17">TypeScript, backend, architecture, LLMs</text>
+<path d="M 120 666 H 1320" stroke="#909990"/>
+<text x="120" y="730" fill="#202521" font-family="Georgia, serif" font-size="31">03 / Activities</text>
+<text x="760" y="730" fill="#202521" font-family="Georgia, serif" font-size="31">04 / Projects</text>
+<text x="120" y="774" fill="#202521" font-family="Arial, sans-serif" font-size="17">Learning Kazakh and verified activities</text>
+<text x="760" y="774" fill="#202521" font-family="Arial, sans-serif" font-size="20">Barii →  Offline-first reading</text>
+<text x="760" y="820" fill="#202521" font-family="Arial, sans-serif" font-size="20">Minigames →  Engineering practice</text>
+<path d="M 120 866 H 1320" stroke="#909990"/>
+<text x="120" y="940" fill="#202521" font-family="Georgia, serif" font-size="31">05 / Plans</text>
+<text x="760" y="940" fill="#202521" font-family="Georgia, serif" font-size="31">06 / Contact</text>
+<text x="120" y="984" fill="#202521" font-family="Arial, sans-serif" font-size="17">Current learning direction, no invented claims</text>
+<text x="760" y="984" fill="#202521" font-family="Arial, sans-serif" font-size="18">GitHub ↗     LinkedIn ↗</text>
+<path d="M 120 1040 H 1320" stroke="#909990"/>
+<text x="120" y="1120" fill="#202521" font-family="Georgia, serif" font-size="31">07 / Privacy</text>
+<text x="120" y="1168" fill="#202521" font-family="Arial, sans-serif" font-size="18">Explain preferences, essential reviewer sessions and external links.</text>
+<text x="120" y="1240" fill="#202521" font-family="Arial, sans-serif" font-size="18">Reviewer login →</text>
+<path d="M 120 1290 H 1320" stroke="#909990"/>
+<text x="120" y="1350" fill="#202521" font-family="Arial, sans-serif" font-size="14">Original editorial composition / low-fidelity desktop wireframe</text>
+<text x="120" y="1390" fill="#202521" font-family="Arial, sans-serif" font-size="14">Intro is section 00; all eight required sections remain explicit.</text>
+</svg>

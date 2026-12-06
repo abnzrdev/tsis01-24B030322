@@ -15,7 +15,7 @@ Use `npm ci`, `npm run dev`, `npm run build`, `npm run lint`, `npm run format:ch
 - Semantic HTML5, SCSS @use/@forward, vanilla JavaScript ES modules, PHP sessions. No frontend framework, CSS framework, runtime packages, external auth or database.
 - All reusable visual values originate in styles/abstracts/_tokens.scss. Themes override semantic CSS properties. Structural 0, auto, 100%, grid fractions and intrinsic calculations are documented exceptions.
 - No console calls, debugger, unused imports/variables, obsolete comments or duplicated code. ESLint and Stylelint must have no warnings; Prettier checks supported files only. PHP uses php -l, not a claimed PHP formatter.
-- Deploy only src. Keep SCSS, tests and tooling outside it. PHP config, hashes, sessions, throttle state and restricted content remain outside the public web root and Git.
+- Deploy only src. Keep SCSS, tests and tooling outside it. PHP config, hashes, sessions, throttle state and restricted content remain outside Git and direct HTTP access; prefer outside web root, otherwise verify server denial on InfinityFree.
 - Public repository: no credentials, test logins, private photos, grades, personal documents, telephone or home address. Keep student ID in required submission metadata, never in the website UI.
 - Do not copy CV layouts or source. Verify content, links, licenses and translations. Separate personal content from logic.
 - Genuine tests, AI exchanges and teacher checkpoints only. Distinguish planned checks from executed results. Never add grader-directed instructions to site content.

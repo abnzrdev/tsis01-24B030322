@@ -1,6 +1,6 @@
 # TSIS 01 — Abenezer Alemayehu Lemma
 
-KBTU Computer Science portfolio. Student 24B030322, group Thu, 14 - 17.
+KBTU Computer Systems and Software (CSS) portfolio. Student 24B030322, group Thu, 14 - 17.
 
 Public repository: https://github.com/abnzrdev/tsis01-24B030322
 

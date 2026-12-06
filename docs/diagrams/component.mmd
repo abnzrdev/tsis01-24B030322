@@ -1,0 +1,13 @@
+flowchart TB
+  Browser[Browser: semantic HTML + compiled CSS] --> Public[PHP public renderer]
+  Browser --> Auth[PHP login / logout / reviewer endpoints]
+  Public --> Locale[Allowlisted locale loader + escaping]
+  Auth --> Locale
+  Auth --> Guard[Session / CSRF / throttle / authorization]
+  Locale --> JSON[Public locale JSON]
+  Guard --> Private[Private config + case studies + state]
+  JS[Vanilla ES module: theme and motion] -. progressive enhancement .-> Browser
+  Sass[SCSS tokens + modules] --> CSS[Compiled CSS in src]
+  CSS --> Browser
+  Tools[Node checks + Playwright + CI] -. verify .-> Public
+  Tools -. verify .-> Guard

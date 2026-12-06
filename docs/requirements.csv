@@ -1,12 +1,12 @@
 id,type,parent,text,priority,iteration
 FR-01,FR,,Present a truthful introduction with name and professional focus in the intro section.,high,1
-FR-02,FR,,"Present KBTU education, Computer Science major and verified previous high school; flag absent facts for student confirmation before release.",high,1
+FR-02,FR,,"Present KBTU education, Computer Systems and Software (CSS) major and the previous high school verified from the private transcript; publish no transcript files or private identifiers.",high,1
 FR-03,FR,,Present verified completed subjects or selected learning portfolio with accurate descriptions.,high,1
-FR-04,FR,,"Present verified hobbies, achievements, extracurricular activities and teaching experience where evidence exists; do not fabricate missing details.",high,1
+FR-04,FR,,"Present student-approved SmartMotion hackathon third place, NLP research, competitive programming, software development, philosophy and language learning; exclude teaching and mentoring.",high,1
 FR-05,FR,,Present verified projects with safe HTTPS professional links and clear contribution/status descriptions.,high,1
 FR-06,FR,,Present truthful future study/career plans and professional contact links without unnecessary personal data.,high,1
 FR-07,FR,,"Provide all essential content, navigation, controls, titles and metadata in kk, ru and en on every main page.",high,1
-FR-08,FR,,"Language links use lang-kk/lang-ru/lang-en test IDs, update html lang, preserve section and persist preference with graceful storage failure.",high,1
+FR-08,FR,,"Language links use lang-kk/lang-ru/lang-en test IDs, update html lang and persist preference with graceful storage failure. JavaScript preserves the current section; without JavaScript, preserve the page and language query with a return-to-sections link.",high,1
 FR-09,FR,,Provide semantic navigation to all eight exact data-section markers and accessible mobile navigation when needed.,high,1
 FR-10,FR,,Provide light/dark themes with semantic token overrides and a resilient preference control.,high,1
 FR-11,FR,,"Provide PHP reviewer login, authorized case-study page and POST logout using external private configuration and content.",high,2
@@ -17,7 +17,7 @@ NFR-01,NFR,,"No horizontal overflow at 375px; coherent layouts at 375, 768 and 1
 NFR-02,NFR,,"Use semantic landmarks/headings, visible focus, skip navigation, keyboard-operable controls, descriptive image alternatives and accessible form errors.",high,1
 NFR-03,NFR,,"Meet WCAG 2.2 AA text contrast of 4.5:1 (3:1 large text), control/focus contrast of 3:1 and minimum 44px control hit-area design target.",high,2
 NFR-04,NFR,,"Keep identifiers, phone, address, grades, private documents/photos and credentials out of website and public history; student ID is limited to submission metadata.",high,1
-NFR-05,NFR,,"Deny protected access by default, keep content/config/state outside Git and web root, validate all input, escape output and enforce HTTPS in production.",high,2
+NFR-05,NFR,,"Deny protected access by default; keep content/config/state outside Git and direct HTTP access, outside web root where supported or in a verified server-denied directory; validate input, escape output and enforce HTTPS in production.",high,2
 NFR-06,NFR,,Target at most 150 KB compressed initial HTML/CSS/JS excluding optional project images; avoid runtime dependencies and render readable content without JavaScript.,medium,1
 NFR-07,NFR,,"Keep all public personal text in separate UTF-8 locale files, use centralized SCSS tokens with @use/@forward, and run real quality gates without warnings.",high,1
 NFR-08,NFR,,Run on InfinityFree PHP without Node or build server; upload only src and verify HTTPS plus private-path/session/throttle compatibility before enabling auth.,high,2
@@ -30,7 +30,7 @@ AC-02,AC,US-02,"Given confirmed education and learning content, When I inspect e
 US-03,US,FR-05,As a collaborator I want project descriptions and links so I can inspect relevant work.,high,1
 AC-03,AC,US-03,"Given the projects section, When I follow a project link, Then it opens a verified HTTPS destination and its description matches the cited source.",high,1
 US-04,US,FR-07,As a Kazakh-speaking visitor I want complete Kazakh content so I can read the portfolio.,high,1
-AC-04,AC,US-04,"Given any main page, When I activate lang-kk, Then essential text, controls, title, description and html lang are Kazakh with the current section preserved.",high,1
+AC-04,AC,US-04,"Given any main page with JavaScript enabled, When I activate lang-kk, Then essential text, controls, title, description and html lang are Kazakh with the current section preserved.",high,1
 US-05,US,FR-08,As a Russian-speaking visitor I want my language choice remembered so I can continue reading.,high,1
 AC-05,AC,US-05,"Given any main page, When I select lang-ru and reload, Then Russian essential content and html lang persist; blocked preference storage still permits language selection.",high,1
 US-06,US,FR-07,As an English-speaking visitor I want complete English content so I can understand every main page.,high,1
