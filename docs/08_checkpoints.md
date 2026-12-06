@@ -2,13 +2,13 @@
 
 No teacher supervision, teacher approval or independent student verification has been supplied. Do not substitute AI review for teacher supervision.
 
-| Official checkpoint      | Status                 | Evidence                                                       |
-| ------------------------ | ---------------------- | -------------------------------------------------------------- |
-| 01 Requirements approval | Pending teacher review | T1 baseline available; no teacher attendance/approval claimed  |
-| 02 Design approval       | Pending teacher review | T3 design/UML/wireframes prepared; no teacher approval claimed |
-| 03 Prototype review      | Not started            | Requires approved implementation                               |
-| 04 Quality review        | Not started            | Requires executed site tests and review                        |
-| 05 Launch review         | Not started            | Requires approved deployment                                   |
+| Official checkpoint      | Status                 | Evidence                                                         |
+| ------------------------ | ---------------------- | ---------------------------------------------------------------- |
+| 01 Requirements approval | Pending teacher review | T1 baseline available; no teacher attendance/approval claimed    |
+| 02 Design approval       | Pending teacher review | T3 design/UML/wireframes prepared; no teacher approval claimed   |
+| 03 Prototype review      | Pending teacher review | T4–T6 implementation available; no teacher approval claimed      |
+| 04 Quality review        | Pending teacher review | Executed site tests available; independent T7 review not started |
+| 05 Launch review         | Not started            | Requires approved deployment                                     |
 
 ## User review gates
 

@@ -33,12 +33,12 @@ Files: src/index.php, src/includes/content.php, src/content/{en,kk,ru,am}.json, 
 
 Interfaces: the locale loader accepts only kk/ru/en/am and returns a dictionary; the renderer escapes all text and attributes. The JS module consumes existing semantic controls and never controls authorization. CSS is built to src/assets/css/main.css.
 
-- [ ] Write failing Playwright tests for eight sections, meaningful title, UTF-8/viewport, locale link IDs and readable public content with JS disabled. Assert invalid ?lang falls back safely.
-- [ ] Run `npm run test:e2e`; preserve the initial failure caused by absent website files, not missing test tooling.
-- [ ] Implement the approved PHP public page and complete four-language dictionaries from reviewed content; include exact data-section values and semantic landmarks.
-- [ ] Implement centralized token maps, theme overrides and modular SCSS @use/@forward. No copied layout/assets or raw reusable constants outside _tokens.scss.
-- [ ] Run `npm run check` and relevant browser tests. Save actual first usable source SHA and desktop/mobile screenshots; record iteration 1 scope and remaining defects.
-- [ ] Commit atomically on task/04-implementation, push, open a meaningful PR, verify checks and merge without deleting the branch.
+- [x] Write failing Playwright tests for eight sections, meaningful title, UTF-8/viewport, locale link IDs and readable public content with JS disabled. Assert invalid ?lang falls back safely.
+- [x] Run `npm run test:e2e`; preserve the initial failure caused by absent website files, not missing test tooling.
+- [x] Implement the approved PHP public page and complete four-language dictionaries from reviewed content; include exact data-section values and semantic landmarks.
+- [x] Implement centralized token maps, theme overrides and modular SCSS @use/@forward. No copied layout/assets or raw reusable constants outside _tokens.scss.
+- [x] Run `npm run check` and relevant browser tests. Save actual first usable source SHA and desktop/mobile screenshots; record iteration 1 scope and remaining defects.
+- [x] Commit atomically on task/04-implementation, push, open a meaningful PR, verify checks and merge without deleting the branch.
 
 ## Task 5 — Iteration 2 multilingual and accessible refinements
 
@@ -46,11 +46,11 @@ Files: public locale dictionaries, public rendering/enhancement module, styles/c
 
 Interfaces: language controls are server links; JS preserves location.hash and allowed page on switch. Language preference may use a safe cookie; theme storage errors are caught. Same dictionary keys apply to every locale/page.
 
-- [ ] Write failing tests for complete translated metadata/controls, reload persistence, blocked preference storage, JS-disabled query links, current-section preservation with JS and invalid locale fallback.
-- [ ] Write tests for 375/768/1440 widths, long labels, 200% zoom, visible focus/keyboard paths, reduced motion and no horizontal overflow.
-- [ ] Implement preference/motion/accessibility refinements and complete reviewed translation dictionaries. Record human translation checks separately from automated completeness checks.
-- [ ] Run all quality gates and affected browser tests, measure text/control contrast in both themes and inspect actual UI states with both design skills.
-- [ ] Preserve real changes from iteration 1, screenshots, SHA and defect/fix evidence; commit and PR task/05-multilingual-accessibility from updated main, check and merge with branch preserved.
+- [x] Write failing tests for complete translated metadata/controls, reload persistence, blocked preference storage, JS-disabled query links, current-section preservation with JS and invalid locale fallback.
+- [x] Write tests for 375/768/1440 widths, long labels, 200% zoom, visible focus/keyboard paths, reduced motion and no horizontal overflow.
+- [x] Implement preference/motion/accessibility refinements and complete reviewed translation dictionaries. Record human translation checks separately from automated completeness checks.
+- [x] Run all quality gates and affected browser tests, measure text/control contrast in both themes and inspect actual UI states with both design skills.
+- [x] Preserve real changes from iteration 1, screenshots, SHA and defect/fix evidence; commit and PR task/05-multilingual-accessibility from updated main, check and merge with branch preserved.
 
 ## Task 6 — Authentication, integration and security verification
 
@@ -58,13 +58,13 @@ Files: src/login.php, reviewer.php, logout.php, includes/auth.php, private setup
 
 Interfaces: authorization guard runs before any protected read; config is external, scalar and path validated. Login uses password_verify against a private password_hash result; every state-changing POST validates CSRF. No real account/hash/case-study data is committed.
 
-- [ ] Write failing integration tests for unauthorized/direct-resource denial, missing config, invalid CSRF, failed/successful login, ID rotation, expiry, logout and cross-session/concurrent throttling.
-- [ ] Provision ephemeral private test config/data outside the repository; implement the guard, strict cookie sessions, bounded validation, escaping, 15-minute idle/1-hour absolute expiry, no-store and file-lock counters (5 attempts/15 minutes).
-- [ ] Test absent/unwritable state, forged cookie, path injection and HTML injection. Test external private files directly; production fallback requires approved hosted denial proof and remains disabled until then.
-- [ ] Execute the full site suite (target 30+ meaningful tests, minimum 12), map every AC to an executed T-ID or explicit outstanding item using the exact CSV schema. Record actual PASS/FAIL only, with logs and redacted screenshots.
-- [ ] Conduct manual testing with one other person when available; otherwise record pending. Confirm PHP syntax, lint/format/token/dependency and hook negative probes. No browser/host checks are inferred from unit tests.
-- [ ] Fix confirmed defects and rerun affected tests, update documentation and commit/PR task/06-testing-security. Verify CI and merge preserving branch.
-- [ ] Save checkpoint-02.md and stop for explicit approval before T7.
+- [x] Write failing integration tests for unauthorized/direct-resource denial, missing config, invalid CSRF, failed/successful login, ID rotation, expiry, logout and cross-session/concurrent throttling.
+- [x] Provision ephemeral private test config/data outside the repository; implement the guard, strict cookie sessions, bounded validation, escaping, 15-minute idle/1-hour absolute expiry, no-store and file-lock counters (5 attempts/15 minutes).
+- [x] Test absent/unwritable state, forged cookie, path injection and HTML injection. Test external private files directly; production fallback requires approved hosted denial proof and remains disabled until then.
+- [x] Execute the full site suite (target 30+ meaningful tests, minimum 12), map every AC to an executed T-ID or explicit outstanding item using the exact CSV schema. Record actual PASS/FAIL only, with logs and redacted screenshots.
+- [x] Conduct manual testing with one other person when available; otherwise record pending. Confirm PHP syntax, lint/format/token/dependency and hook negative probes. No browser/host checks are inferred from unit tests.
+- [x] Fix confirmed defects and rerun affected tests, update documentation and commit/PR task/06-testing-security. Verify CI and merge preserving branch.
+- [x] Save checkpoint-02.md and stop for explicit approval before T7.
 
 ## Task 7 — Independent review and refactoring
 
@@ -87,7 +87,7 @@ Files: docs/06_deployment.md, 07_reflection.md, submission.json, submission/ fin
 
 ## Plan review
 
-Checkpoint 1 and T4–T6 execution approved by student; CR-01 adds Amharic. T1–T3 preparation and tooling do not count as development iterations or website tests. The independent builder's fragment issue has been incorporated into FR-08/AC-04. Remaining human reviews: Checkpoint 1 design and hosting fallback, Kazakh/Russian translations, later manual user test and final hosted compatibility.
+Checkpoint 1 and T4–T6 execution approved by student; CR-01 adds Amharic. T1–T3 preparation and tooling do not count as development iterations or website tests. The independent builder's fragment issue has been incorporated into FR-08/AC-04. Remaining human reviews: teacher supervision, hosting fallback, Amharic/Kazakh/Russian fluency, manual user testing and final hosted compatibility. Student Checkpoint 1 design approval is recorded.
 
 ## CR-01 — Amharic after Checkpoint 1
 
