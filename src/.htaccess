@@ -1,0 +1,8 @@
+Options -Indexes
+ErrorDocument 404 /404.php
+RewriteEngine On
+RewriteRule ^(?:includes|private)(?:/|$) - [F,L]
+RewriteRule (^|/)\. - [F,L]
+<FilesMatch "(?:\.local\.php|\.bak|\.log)$">
+  Require all denied
+</FilesMatch>

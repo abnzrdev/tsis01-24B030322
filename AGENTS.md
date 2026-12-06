@@ -2,11 +2,11 @@
 
 ## Scope and approvals
 
-Build an original KBTU TSIS 01 portfolio for Abenezer Alemayehu Lemma. Official lecture and submission guide are the assessment authority; the initial prompt adds engineering standards. Finish T1–T3 and stop at Checkpoint 1. No website implementation before explicit approval. Stop again after T6 and T7. No deployment, v1.0 tag or form submission without explicit permission. Deadline: 2026-12-06 23:59 UTC+5; stop assignment edits afterward.
+Build an original KBTU TSIS 01 portfolio for Abenezer Alemayehu Lemma. Official lecture and submission guide are the assessment authority; the initial prompt adds engineering standards. Checkpoint 1 was explicitly approved on 2026-12-06. T4–T6 with four-language CR-01 are authorized. Stop at Checkpoint 2 after T6; do not begin T7 or deployment without new approval. No deployment, v1.0 tag or form submission without explicit permission. Deadline: 2026-12-06 23:59 UTC+5; stop assignment edits afterward.
 
 ## Commands
 
-Use `npm ci`, `npm run dev`, `npm run build`, `npm run lint`, `npm run format:check`, `npm test`, `npm run validate`, `npm run scan:secrets` and `npm run check`. `npm run test:e2e` is for the implemented site in T4–T6. PHP 8.3+ must be available or supplied through PHP_BINARY. Before implementation, src contains only the official .gitkeep; a successful empty build or PHP scan proves no website behavior.
+Use `npm ci`, `npm run dev`, `npm run build`, `npm run lint`, `npm run format:check`, `npm test`, `npm run validate`, `npm run scan:secrets` and `npm run check`. `npm run test:e2e` is for the implemented site in T4–T6. PHP 8.3+ must be available or supplied through PHP_BINARY. Use port 8094 for local preview. Browser tests provision their own servers on 8094/8095 and private ephemeral data outside the repository; stop preview before those tests. PHP application and development sources are all syntax checked.
 
 ## Conventions
 
@@ -31,3 +31,7 @@ Read installed ~/.agents/skills/emil-design-eng/SKILL.md and ~/.agents/skills/be
 ## CR-01 — Amharic after Checkpoint 1
 
 Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 1. Preserve every existing requirement ID and mandatory grading marker; add FR-15, NFR-11, US-13 and AC-13. The live baseline now has 15 FR, 11 NFR, 13 US and 13 AC. Include am.json, lang="am" and data-testid="lang-am" throughout public/authentication/validation/metadata; UTF-8 and locally hosted licensed Ethiopic fonts. Student will personally review Amharic; fluency review is pending. Iteration 1 adds public Amharic, iteration 2 verifies all four languages including authentication, responsiveness and font rendering. The original Checkpoint 1 report remains historical. T4–T6 are approved; stop at Checkpoint 2 before T7 or deployment.
+
+## Implemented content and authentication boundaries
+
+Edit src/content/{en,kk,ru,am}.json for actual translated text and src/content/profile.json for project/contact facts. docs/content is provenance/planning material. Keep real case-studies.json and config/session/throttle/account files outside Git; read docs/auth-setup.md. Tests must generate disposable credentials rather than commit fixed logins. Preserve actual FAIL evidence and record resolved defects; do not disguise LinkedIn automated blocking, human translation review, manual testing or hosted checks as passed.

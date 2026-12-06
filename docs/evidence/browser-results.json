@@ -1,0 +1,743 @@
+{
+  "date": "2026-12-06",
+  "start_time_utc": "2026-12-06T14:11:27.928Z",
+  "counts": {
+    "chromium": 59,
+    "firefox": 11,
+    "webkit": 11
+  },
+  "passed": 81,
+  "failed": 0,
+  "skipped": 0,
+  "records": [
+    {
+      "test_id": "T-15-chromium",
+      "title": "T-15 AC-09: direct unauthenticated access is denied before content is read",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 41,
+      "status": "passed",
+      "duration_ms": 48
+    },
+    {
+      "test_id": "T-16-en-chromium",
+      "title": "T-16-en AC-08 AC-13: localized reviewer login and protected content",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 56,
+      "status": "passed",
+      "duration_ms": 701
+    },
+    {
+      "test_id": "T-17-en-chromium",
+      "title": "T-17-en AC-09 AC-13: failed login and validation are localized",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 78,
+      "status": "passed",
+      "duration_ms": 275
+    },
+    {
+      "test_id": "T-16-kk-chromium",
+      "title": "T-16-kk AC-08 AC-13: localized reviewer login and protected content",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 56,
+      "status": "passed",
+      "duration_ms": 497
+    },
+    {
+      "test_id": "T-17-kk-chromium",
+      "title": "T-17-kk AC-09 AC-13: failed login and validation are localized",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 78,
+      "status": "passed",
+      "duration_ms": 294
+    },
+    {
+      "test_id": "T-16-ru-chromium",
+      "title": "T-16-ru AC-08 AC-13: localized reviewer login and protected content",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 56,
+      "status": "passed",
+      "duration_ms": 458
+    },
+    {
+      "test_id": "T-17-ru-chromium",
+      "title": "T-17-ru AC-09 AC-13: failed login and validation are localized",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 78,
+      "status": "passed",
+      "duration_ms": 307
+    },
+    {
+      "test_id": "T-16-am-chromium",
+      "title": "T-16-am AC-08 AC-13: localized reviewer login and protected content",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 56,
+      "status": "passed",
+      "duration_ms": 434
+    },
+    {
+      "test_id": "T-17-am-chromium",
+      "title": "T-17-am AC-09 AC-13: failed login and validation are localized",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 78,
+      "status": "passed",
+      "duration_ms": 319
+    },
+    {
+      "test_id": "T-18-chromium",
+      "title": "T-18 AC-08 AC-09: login rotates the session and rejects replay of the old ID",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 108,
+      "status": "passed",
+      "duration_ms": 462
+    },
+    {
+      "test_id": "T-19-chromium",
+      "title": "T-19 AC-09: missing or invalid CSRF never grants access",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 133,
+      "status": "passed",
+      "duration_ms": 229
+    },
+    {
+      "test_id": "T-20-chromium",
+      "title": "T-20 AC-09: brute-force limits survive new sessions and recover after the window",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 152,
+      "status": "passed",
+      "duration_ms": 658
+    },
+    {
+      "test_id": "T-21-idle-chromium",
+      "title": "T-21-idle AC-09: expired session is rejected server-side",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 197,
+      "status": "passed",
+      "duration_ms": 496
+    },
+    {
+      "test_id": "T-21-absolute-chromium",
+      "title": "T-21-absolute AC-09: expired session is rejected server-side",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 197,
+      "status": "passed",
+      "duration_ms": 476
+    },
+    {
+      "test_id": "T-22-chromium",
+      "title": "T-22 AC-08 AC-09: logout is CSRF-protected POST and removes access",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 227,
+      "status": "passed",
+      "duration_ms": 456
+    },
+    {
+      "test_id": "T-23-chromium",
+      "title": "T-23 AC-09: missing/corrupt configuration and failed state writes fail closed",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 264,
+      "status": "passed",
+      "duration_ms": 252
+    },
+    {
+      "test_id": "T-24-chromium",
+      "title": "T-24 AC-09: private files and credential configuration are not web resources",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 294,
+      "status": "passed",
+      "duration_ms": 35
+    },
+    {
+      "test_id": "T-25-chromium",
+      "title": "T-25 AC-09: protected text is escaped rather than executed as HTML",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 312,
+      "status": "passed",
+      "duration_ms": 410
+    },
+    {
+      "test_id": "T-26-chromium",
+      "title": "T-26: scalar and size validation rejects malformed input without PHP errors",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 332,
+      "status": "passed",
+      "duration_ms": 237
+    },
+    {
+      "test_id": "T-27-chromium",
+      "title": "T-27 AC-13: authorized language switching preserves the reviewer page at 375px",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 350,
+      "status": "passed",
+      "duration_ms": 796
+    },
+    {
+      "test_id": "T-28-chromium",
+      "title": "T-28 AC-09: production cookie policy is secure and plain HTTP is refused",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 372,
+      "status": "passed",
+      "duration_ms": 110
+    },
+    {
+      "test_id": "T-29-chromium",
+      "title": "T-29 AC-09: parallel PHP processes enforce the shared file-lock rate limit",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 402,
+      "status": "passed",
+      "duration_ms": 108
+    },
+    {
+      "test_id": "T-30-chromium",
+      "title": "T-30 AC-09: corrupt throttling state is never silently reset",
+      "browser": "chromium",
+      "source": "tests/e2e/auth.spec.js",
+      "line": 422,
+      "status": "passed",
+      "duration_ms": 244
+    },
+    {
+      "test_id": "T-06-en-chromium",
+      "title": "T-06-en AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 25,
+      "status": "passed",
+      "duration_ms": 292
+    },
+    {
+      "test_id": "T-07-en-chromium",
+      "title": "T-07-en AC-07: tablet and desktop fit translated content",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 43,
+      "status": "passed",
+      "duration_ms": 266
+    },
+    {
+      "test_id": "T-06-kk-chromium",
+      "title": "T-06-kk AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 25,
+      "status": "passed",
+      "duration_ms": 297
+    },
+    {
+      "test_id": "T-07-kk-chromium",
+      "title": "T-07-kk AC-07: tablet and desktop fit translated content",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 43,
+      "status": "passed",
+      "duration_ms": 305
+    },
+    {
+      "test_id": "T-06-ru-chromium",
+      "title": "T-06-ru AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 25,
+      "status": "passed",
+      "duration_ms": 304
+    },
+    {
+      "test_id": "T-07-ru-chromium",
+      "title": "T-07-ru AC-07: tablet and desktop fit translated content",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 43,
+      "status": "passed",
+      "duration_ms": 350
+    },
+    {
+      "test_id": "T-06-am-chromium",
+      "title": "T-06-am AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 25,
+      "status": "passed",
+      "duration_ms": 314
+    },
+    {
+      "test_id": "T-07-am-chromium",
+      "title": "T-07-am AC-07: tablet and desktop fit translated content",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 43,
+      "status": "passed",
+      "duration_ms": 317
+    },
+    {
+      "test_id": "T-08-chromium",
+      "title": "T-08 AC-04 AC-13: language switch preserves the current fragment",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 58,
+      "status": "passed",
+      "duration_ms": 682
+    },
+    {
+      "test_id": "T-09-chromium",
+      "title": "T-09 AC-10: theme works with blocked storage and keyboard focus is visible",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 69,
+      "status": "passed",
+      "duration_ms": 309
+    },
+    {
+      "test_id": "T-10-light-chromium",
+      "title": "T-10-light AC-10: text and control contrast meet design thresholds",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 95,
+      "status": "passed",
+      "duration_ms": 235
+    },
+    {
+      "test_id": "T-10-dark-chromium",
+      "title": "T-10-dark AC-10: text and control contrast meet design thresholds",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 95,
+      "status": "passed",
+      "duration_ms": 265
+    },
+    {
+      "test_id": "T-11-chromium",
+      "title": "T-11 AC-10: reduced motion removes movement without hiding content",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 128,
+      "status": "passed",
+      "duration_ms": 367
+    },
+    {
+      "test_id": "T-12-chromium",
+      "title": "T-12 AC-13: Amharic loads the local compressed Ethiopic font",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 148,
+      "status": "passed",
+      "duration_ms": 356
+    },
+    {
+      "test_id": "T-13-chromium",
+      "title": "T-13 AC-10: purposeful entrance and one-time reveals are configured",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 166,
+      "status": "passed",
+      "duration_ms": 744
+    },
+    {
+      "test_id": "T-14-chromium",
+      "title": "T-14: no missing local assets or JavaScript errors",
+      "browser": "chromium",
+      "source": "tests/e2e/experience.spec.js",
+      "line": 181,
+      "status": "passed",
+      "duration_ms": 608
+    },
+    {
+      "test_id": "T-01-chromium",
+      "title": "T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 15,
+      "status": "passed",
+      "duration_ms": 337
+    },
+    {
+      "test_id": "T-01-firefox",
+      "title": "T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 15,
+      "status": "passed",
+      "duration_ms": 1679
+    },
+    {
+      "test_id": "T-01-webkit",
+      "title": "T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 15,
+      "status": "passed",
+      "duration_ms": 437
+    },
+    {
+      "test_id": "T-02-en-chromium",
+      "title": "T-02-en AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 298
+    },
+    {
+      "test_id": "T-02-en-firefox",
+      "title": "T-02-en AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 930
+    },
+    {
+      "test_id": "T-02-en-webkit",
+      "title": "T-02-en AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 316
+    },
+    {
+      "test_id": "T-03-en-chromium",
+      "title": "T-03-en AC-07: responsive mobile content has no overflow",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 283
+    },
+    {
+      "test_id": "T-03-en-firefox",
+      "title": "T-03-en AC-07: responsive mobile content has no overflow",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 574
+    },
+    {
+      "test_id": "T-03-en-webkit",
+      "title": "T-03-en AC-07: responsive mobile content has no overflow",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 253
+    },
+    {
+      "test_id": "T-02-kk-chromium",
+      "title": "T-02-kk AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 312
+    },
+    {
+      "test_id": "T-02-kk-firefox",
+      "title": "T-02-kk AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 645
+    },
+    {
+      "test_id": "T-02-kk-webkit",
+      "title": "T-02-kk AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 277
+    },
+    {
+      "test_id": "T-03-kk-chromium",
+      "title": "T-03-kk AC-07: responsive mobile content has no overflow",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 298
+    },
+    {
+      "test_id": "T-03-kk-firefox",
+      "title": "T-03-kk AC-07: responsive mobile content has no overflow",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 707
+    },
+    {
+      "test_id": "T-03-kk-webkit",
+      "title": "T-03-kk AC-07: responsive mobile content has no overflow",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 293
+    },
+    {
+      "test_id": "T-02-ru-chromium",
+      "title": "T-02-ru AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 285
+    },
+    {
+      "test_id": "T-02-ru-firefox",
+      "title": "T-02-ru AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 568
+    },
+    {
+      "test_id": "T-02-ru-webkit",
+      "title": "T-02-ru AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 299
+    },
+    {
+      "test_id": "T-03-ru-chromium",
+      "title": "T-03-ru AC-07: responsive mobile content has no overflow",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 271
+    },
+    {
+      "test_id": "T-03-ru-firefox",
+      "title": "T-03-ru AC-07: responsive mobile content has no overflow",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 436
+    },
+    {
+      "test_id": "T-03-ru-webkit",
+      "title": "T-03-ru AC-07: responsive mobile content has no overflow",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 295
+    },
+    {
+      "test_id": "T-02-am-chromium",
+      "title": "T-02-am AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 311
+    },
+    {
+      "test_id": "T-02-am-firefox",
+      "title": "T-02-am AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 494
+    },
+    {
+      "test_id": "T-02-am-webkit",
+      "title": "T-02-am AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 29,
+      "status": "passed",
+      "duration_ms": 334
+    },
+    {
+      "test_id": "T-03-am-chromium",
+      "title": "T-03-am AC-07: responsive mobile content has no overflow",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 291
+    },
+    {
+      "test_id": "T-03-am-firefox",
+      "title": "T-03-am AC-07: responsive mobile content has no overflow",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 418
+    },
+    {
+      "test_id": "T-03-am-webkit",
+      "title": "T-03-am AC-07: responsive mobile content has no overflow",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 55,
+      "status": "passed",
+      "duration_ms": 299
+    },
+    {
+      "test_id": "T-04-chromium",
+      "title": "T-04 AC-12: content and locale links work without JavaScript",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 70,
+      "status": "passed",
+      "duration_ms": 435
+    },
+    {
+      "test_id": "T-04-firefox",
+      "title": "T-04 AC-12: content and locale links work without JavaScript",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 70,
+      "status": "passed",
+      "duration_ms": 1668
+    },
+    {
+      "test_id": "T-04-webkit",
+      "title": "T-04 AC-12: content and locale links work without JavaScript",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 70,
+      "status": "passed",
+      "duration_ms": 380
+    },
+    {
+      "test_id": "T-05-chromium",
+      "title": "T-05: invalid and array locale input fall back safely",
+      "browser": "chromium",
+      "source": "tests/e2e/public.spec.js",
+      "line": 83,
+      "status": "passed",
+      "duration_ms": 315
+    },
+    {
+      "test_id": "T-05-firefox",
+      "title": "T-05: invalid and array locale input fall back safely",
+      "browser": "firefox",
+      "source": "tests/e2e/public.spec.js",
+      "line": 83,
+      "status": "passed",
+      "duration_ms": 538
+    },
+    {
+      "test_id": "T-05-webkit",
+      "title": "T-05: invalid and array locale input fall back safely",
+      "browser": "webkit",
+      "source": "tests/e2e/public.spec.js",
+      "line": 83,
+      "status": "passed",
+      "duration_ms": 319
+    },
+    {
+      "test_id": "T-39-chromium",
+      "title": "T-39 AC-07: semantic section navigation links to every required content block",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 5,
+      "status": "passed",
+      "duration_ms": 491
+    },
+    {
+      "test_id": "T-31-chromium",
+      "title": "T-31 AC-03: verified project/professional destinations use HTTPS",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 28,
+      "status": "passed",
+      "duration_ms": 251
+    },
+    {
+      "test_id": "T-32-chromium",
+      "title": "T-32 AC-11: privacy statement matches policy and no third-party assets load",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 43,
+      "status": "passed",
+      "duration_ms": 546
+    },
+    {
+      "test_id": "T-33-chromium",
+      "title": "T-33 AC-07: 200 percent zoom and forced-colors retain usable navigation",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 70,
+      "status": "passed",
+      "duration_ms": 407
+    },
+    {
+      "test_id": "T-34-chromium",
+      "title": "T-34: localized missing pages return real 404 responses",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 91,
+      "status": "passed",
+      "duration_ms": 457
+    },
+    {
+      "test_id": "T-35-chromium",
+      "title": "T-35: initial HTML/CSS/JS stays below the compressed 150KB budget",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 105,
+      "status": "passed",
+      "duration_ms": 10
+    },
+    {
+      "test_id": "T-36-chromium",
+      "title": "T-36 AC-02: approved education and selected completed subjects are present",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 118,
+      "status": "passed",
+      "duration_ms": 265
+    },
+    {
+      "test_id": "T-37-chromium",
+      "title": "T-37 AC-05: explicit language remains usable without preference cookies",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 137,
+      "status": "passed",
+      "duration_ms": 429
+    },
+    {
+      "test_id": "T-38-chromium",
+      "title": "T-38: personal project facts are editable without logic changes and unsafe URLs are rejected",
+      "browser": "chromium",
+      "source": "tests/e2e/quality.spec.js",
+      "line": 148,
+      "status": "passed",
+      "duration_ms": 320
+    }
+  ]
+}

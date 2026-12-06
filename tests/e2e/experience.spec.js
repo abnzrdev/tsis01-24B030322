@@ -59,9 +59,11 @@ test('T-08 AC-04 AC-13: language switch preserves the current fragment', async (
   page,
 }) => {
   await page.goto('/?lang=en#projects');
-  await page.getByTestId('lang-am').click();
-  await expect(page).toHaveURL(/lang=am#projects$/);
-  await expect(page.locator('html')).toHaveAttribute('lang', 'am');
+  for (const language of ['kk', 'ru', 'am', 'en']) {
+    await page.getByTestId(`lang-${language}`).click();
+    await expect(page).toHaveURL(new RegExp(`lang=${language}#projects$`));
+    await expect(page.locator('html')).toHaveAttribute('lang', language);
+  }
 });
 
 test('T-09 AC-10: theme works with blocked storage and keyboard focus is visible', async ({

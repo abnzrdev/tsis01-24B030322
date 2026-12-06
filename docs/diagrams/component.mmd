@@ -4,7 +4,7 @@ flowchart TB
   Public --> Locale[Allowlisted locale loader + escaping]
   Auth --> Locale
   Auth --> Guard[Session / CSRF / throttle / authorization]
-  Locale --> JSON[Public locale JSON: kk, ru, en, am]
+  Locale --> JSON[Locale JSON: kk, ru, en, am + profile facts]
   Guard --> Private[Private config + case studies + state]
   JS[Vanilla ES module: theme and motion] -. progressive enhancement .-> Browser
   Sass[SCSS tokens + modules] --> CSS[Compiled CSS in src]

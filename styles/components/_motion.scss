@@ -1,11 +1,9 @@
 @keyframes entrance {
   from {
-    opacity: var(--opacity-entrance);
     transform: translateY(var(--reveal-distance));
   }
 
   to {
-    opacity: var(--opacity-full);
     transform: none;
   }
 }

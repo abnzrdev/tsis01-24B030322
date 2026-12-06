@@ -1,0 +1,80 @@
+
+> tsis01-24b030322@0.1.0 check
+> npm run lint && npm run format:check && npm run build && npm test && npm run validate
+
+
+> tsis01-24b030322@0.1.0 lint
+> npm run lint:js && npm run lint:scss && npm run lint:php && npm run lint:tokens && npm run lint:dependencies
+
+
+> tsis01-24b030322@0.1.0 lint:js
+> eslint . --max-warnings 0
+
+
+> tsis01-24b030322@0.1.0 lint:scss
+> stylelint "styles/**/*.scss" --allow-empty-input --max-warnings 0
+
+
+> tsis01-24b030322@0.1.0 lint:php
+> node scripts/php.mjs lint
+
+PHP 8.3.37 (cli) (built: Nov 18 2026 01:04:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.37, Copyright (c) Zend Technologies
+No syntax errors detected in src/404.php
+No syntax errors detected in src/includes/auth.php
+No syntax errors detected in src/includes/content.php
+No syntax errors detected in src/index.php
+No syntax errors detected in src/login.php
+No syntax errors detected in src/logout.php
+No syntax errors detected in src/reviewer.php
+No syntax errors detected in scripts/server-router.php
+PHP syntax: 8 files checked.
+
+> tsis01-24b030322@0.1.0 lint:tokens
+> node scripts/tokens.mjs
+
+SCSS token validation passed.
+
+> tsis01-24b030322@0.1.0 lint:dependencies
+> node scripts/dependencies.mjs
+
+Dependency policy passed.
+
+> tsis01-24b030322@0.1.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> tsis01-24b030322@0.1.0 build
+> sass --no-source-map styles:src/assets/css
+
+
+> tsis01-24b030322@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ CR-01 adds Amharic without deleting baseline IDs or mandatory languages (13.4202ms)
+✔ four production dictionaries have identical complete nonempty typed keys (5.6888ms)
+✔ project and contact facts are independently editable data with HTTPS destinations (0.5568ms)
+✔ reviewer provisioning creates private hashed config and refuses public or overwrite targets (126.7933ms)
+✔ test ledger requires real results, evidence, unique IDs and every acceptance criterion (3.0218ms)
+✔ tokenized declarations and structural values are accepted (5.3959ms)
+✔ structural grid fractions and repeat counts need no design tokens (0.4252ms)
+✔ hardcoded visual values and breakpoints are rejected (1.2571ms)
+✔ approved tooling only; runtime packages fail closed (0.456ms)
+✔ token validator rejects named colors, raw font families and unitless visual constants (0.6932ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 247.4362
+
+> tsis01-24b030322@0.1.0 validate
+> node scripts/submission.mjs
+
+Test ledger: 85 executed records, 1 FAIL results (see limitations).
+Submission baseline validated: 52 requirement records. Final artifacts and executed website tests remain T4–T8 gates.

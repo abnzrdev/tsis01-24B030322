@@ -8,9 +8,12 @@
   "vibe_platform": "OpenAI Codex",
   "vibe_project_url": "",
   "languages": ["kk", "ru", "en", "am"],
-  "has_auth": false,
+  "has_auth": true,
   "known_limitations": [
-    "Local implementation in progress; deployment and release are not authorized.",
-    "Amharic translation draft requires student review."
+    "Not deployed; public HTTPS and InfinityFree private-directory behavior await deployment approval.",
+    "Amharic is a draft awaiting the student’s personal review; Kazakh and Russian fluency review is also pending.",
+    "Manual user testing with another person and teacher supervision have not occurred.",
+    "LinkedIn returned HTTP 999 to the automated probe; manual verification remains pending.",
+    "T7 independent review, final AI evidence exports and submission/release remain approval-gated."
   ]
 }

@@ -1,5 +1,3 @@
-@use 'sass:map';
-
 $font-ethiopic: 'Noto Sans Ethiopic';
 $font-regular: 400;
 $font-bold: 700;
@@ -51,6 +49,7 @@ $tokens: (
   width-reading: 65ch,
   width-intro: 48ch,
   width-auth: 36rem,
+  viewport-height: 100vh,
   control-height: 2.75rem,
   control-width: 2.75rem,
   border-width: 1px,
@@ -67,9 +66,6 @@ $tokens: (
   reveal-distance: 0.5rem,
   hover-lift: -0.25rem,
   skip-offset: calc(-100% - 2rem),
-  opacity-full: 1,
-  opacity-hidden: 0,
-  opacity-entrance: 0.75,
   icon-note: 4rem,
 );
 $light: (
@@ -96,7 +92,3 @@ $dark: (
   color-focus: #a2d2b3,
   color-error: #ffb4ab,
 );
-
-@function token($name) {
-  @return map.get($tokens, $name);
-}

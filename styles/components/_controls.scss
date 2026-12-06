@@ -14,6 +14,7 @@ button {
 }
 
 .button {
+  border: var(--border-width) solid transparent;
   background: var(--color-accent);
   color: var(--color-on-accent);
   padding: var(--space-3) var(--space-5);

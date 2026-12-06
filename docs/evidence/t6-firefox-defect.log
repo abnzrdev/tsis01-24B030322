@@ -1,0 +1,150 @@
+
+> tsis01-24b030322@0.1.0 test:e2e
+> playwright test
+
+
+Running 77 tests using 1 worker
+
+(node:19100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\e2e\auth.spec.js:41:1 › T-15 AC-09: direct unauthenticated access is denied before content is read (43ms)
+  ok  2 [chromium] › tests\e2e\auth.spec.js:56:3 › T-16-en AC-08 AC-13: localized reviewer login and protected content (749ms)
+  ok  3 [chromium] › tests\e2e\auth.spec.js:78:3 › T-17-en AC-09 AC-13: failed login and validation are localized (299ms)
+  ok  4 [chromium] › tests\e2e\auth.spec.js:56:3 › T-16-kk AC-08 AC-13: localized reviewer login and protected content (684ms)
+  ok  5 [chromium] › tests\e2e\auth.spec.js:78:3 › T-17-kk AC-09 AC-13: failed login and validation are localized (347ms)
+  ok  6 [chromium] › tests\e2e\auth.spec.js:56:3 › T-16-ru AC-08 AC-13: localized reviewer login and protected content (508ms)
+  ok  7 [chromium] › tests\e2e\auth.spec.js:78:3 › T-17-ru AC-09 AC-13: failed login and validation are localized (357ms)
+  ok  8 [chromium] › tests\e2e\auth.spec.js:56:3 › T-16-am AC-08 AC-13: localized reviewer login and protected content (543ms)
+  ok  9 [chromium] › tests\e2e\auth.spec.js:78:3 › T-17-am AC-09 AC-13: failed login and validation are localized (365ms)
+  ok 10 [chromium] › tests\e2e\auth.spec.js:108:1 › T-18 AC-08 AC-09: login rotates the session and rejects replay of the old ID (511ms)
+  ok 11 [chromium] › tests\e2e\auth.spec.js:133:1 › T-19 AC-09: missing or invalid CSRF never grants access (237ms)
+  ok 12 [chromium] › tests\e2e\auth.spec.js:152:1 › T-20 AC-09: brute-force limits survive new sessions and recover after the window (677ms)
+  ok 13 [chromium] › tests\e2e\auth.spec.js:197:3 › T-21-idle AC-09: expired session is rejected server-side (430ms)
+  ok 14 [chromium] › tests\e2e\auth.spec.js:197:3 › T-21-absolute AC-09: expired session is rejected server-side (425ms)
+  ok 15 [chromium] › tests\e2e\auth.spec.js:227:1 › T-22 AC-08 AC-09: logout is CSRF-protected POST and removes access (455ms)
+  ok 16 [chromium] › tests\e2e\auth.spec.js:264:1 › T-23 AC-09: missing/corrupt configuration and failed state writes fail closed (248ms)
+  ok 17 [chromium] › tests\e2e\auth.spec.js:294:1 › T-24 AC-09: private files and credential configuration are not web resources (36ms)
+  ok 18 [chromium] › tests\e2e\auth.spec.js:312:1 › T-25 AC-09: protected text is escaped rather than executed as HTML (422ms)
+  ok 19 [chromium] › tests\e2e\auth.spec.js:332:1 › T-26: scalar and size validation rejects malformed input without PHP errors (230ms)
+  ok 20 [chromium] › tests\e2e\auth.spec.js:350:1 › T-27 AC-13: authorized language switching preserves the reviewer page at 375px (750ms)
+  ok 21 [chromium] › tests\e2e\auth.spec.js:372:1 › T-28 AC-09: production cookie policy is secure and plain HTTP is refused (105ms)
+  ok 22 [chromium] › tests\e2e\auth.spec.js:402:1 › T-29 AC-09: parallel PHP processes enforce the shared file-lock rate limit (115ms)
+  ok 23 [chromium] › tests\e2e\auth.spec.js:422:1 › T-30 AC-09: corrupt throttling state is never silently reset (248ms)
+  ok 24 [chromium] › tests\e2e\experience.spec.js:25:3 › T-06-en AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata (309ms)
+  ok 25 [chromium] › tests\e2e\experience.spec.js:43:3 › T-07-en AC-07: tablet and desktop fit translated content (293ms)
+  ok 26 [chromium] › tests\e2e\experience.spec.js:25:3 › T-06-kk AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata (308ms)
+  ok 27 [chromium] › tests\e2e\experience.spec.js:43:3 › T-07-kk AC-07: tablet and desktop fit translated content (306ms)
+  ok 28 [chromium] › tests\e2e\experience.spec.js:25:3 › T-06-ru AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata (303ms)
+  ok 29 [chromium] › tests\e2e\experience.spec.js:43:3 › T-07-ru AC-07: tablet and desktop fit translated content (320ms)
+  ok 30 [chromium] › tests\e2e\experience.spec.js:25:3 › T-06-am AC-04 AC-05 AC-06 AC-13: locale persistence and complete metadata (320ms)
+  ok 31 [chromium] › tests\e2e\experience.spec.js:43:3 › T-07-am AC-07: tablet and desktop fit translated content (334ms)
+  ok 32 [chromium] › tests\e2e\experience.spec.js:58:1 › T-08 AC-04 AC-13: language switch preserves the current fragment (383ms)
+  ok 33 [chromium] › tests\e2e\experience.spec.js:67:1 › T-09 AC-10: theme works with blocked storage and keyboard focus is visible (291ms)
+  ok 34 [chromium] › tests\e2e\experience.spec.js:93:3 › T-10-light AC-10: text and control contrast meet design thresholds (237ms)
+  ok 35 [chromium] › tests\e2e\experience.spec.js:93:3 › T-10-dark AC-10: text and control contrast meet design thresholds (240ms)
+  ok 36 [chromium] › tests\e2e\experience.spec.js:126:1 › T-11 AC-10: reduced motion removes movement without hiding content (273ms)
+  ok 37 [chromium] › tests\e2e\experience.spec.js:146:1 › T-12 AC-13: Amharic loads the local compressed Ethiopic font (263ms)
+  ok 38 [chromium] › tests\e2e\experience.spec.js:164:1 › T-13 AC-10: purposeful entrance and one-time reveals are configured (260ms)
+  ok 39 [chromium] › tests\e2e\experience.spec.js:179:1 › T-14: no missing local assets or JavaScript errors (389ms)
+  ok 40 [chromium] › tests\e2e\public.spec.js:15:1 › T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections (259ms)
+  ok 41 [chromium] › tests\e2e\public.spec.js:29:3 › T-02-en AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (266ms)
+  ok 42 [chromium] › tests\e2e\public.spec.js:50:3 › T-03-en AC-07: responsive mobile content has no overflow (298ms)
+  ok 43 [chromium] › tests\e2e\public.spec.js:29:3 › T-02-kk AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (293ms)
+  ok 44 [chromium] › tests\e2e\public.spec.js:50:3 › T-03-kk AC-07: responsive mobile content has no overflow (285ms)
+  ok 45 [chromium] › tests\e2e\public.spec.js:29:3 › T-02-ru AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (306ms)
+  ok 46 [chromium] › tests\e2e\public.spec.js:50:3 › T-03-ru AC-07: responsive mobile content has no overflow (302ms)
+  ok 47 [chromium] › tests\e2e\public.spec.js:29:3 › T-02-am AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (324ms)
+  ok 48 [chromium] › tests\e2e\public.spec.js:50:3 › T-03-am AC-07: responsive mobile content has no overflow (291ms)
+  ok 49 [chromium] › tests\e2e\public.spec.js:65:1 › T-04 AC-12: content and locale links work without JavaScript (390ms)
+  ok 50 [chromium] › tests\e2e\public.spec.js:78:1 › T-05: invalid and array locale input fall back safely (306ms)
+  ok 51 [chromium] › tests\e2e\quality.spec.js:5:1 › T-31 AC-03: verified project/professional destinations use HTTPS (248ms)
+  ok 52 [chromium] › tests\e2e\quality.spec.js:20:1 › T-32 AC-11: privacy statement matches policy and no third-party assets load (475ms)
+  ok 53 [chromium] › tests\e2e\quality.spec.js:47:1 › T-33 AC-07: 200 percent zoom and forced-colors retain usable navigation (359ms)
+  ok 54 [chromium] › tests\e2e\quality.spec.js:68:1 › T-34: localized missing pages return real 404 responses (430ms)
+  ok 55 [chromium] › tests\e2e\quality.spec.js:82:1 › T-35: initial HTML/CSS/JS stays below the compressed 150KB budget (13ms)
+(node:23320) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 56 [firefox] › tests\e2e\public.spec.js:15:1 › T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections (1.7s)
+  ok 57 [firefox] › tests\e2e\public.spec.js:29:3 › T-02-en AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (1.2s)
+  ok 58 [firefox] › tests\e2e\public.spec.js:50:3 › T-03-en AC-07: responsive mobile content has no overflow (863ms)
+  ok 59 [firefox] › tests\e2e\public.spec.js:29:3 › T-02-kk AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (790ms)
+  ok 60 [firefox] › tests\e2e\public.spec.js:50:3 › T-03-kk AC-07: responsive mobile content has no overflow (598ms)
+  ok 61 [firefox] › tests\e2e\public.spec.js:29:3 › T-02-ru AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (736ms)
+  x  62 [firefox] › tests\e2e\public.spec.js:50:3 › T-03-ru AC-07: responsive mobile content has no overflow (5.5s)
+(node:26764) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 63 [firefox] › tests\e2e\public.spec.js:29:3 › T-02-am AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (1.5s)
+  x  64 [firefox] › tests\e2e\public.spec.js:50:3 › T-03-am AC-07: responsive mobile content has no overflow (5.6s)
+(node:25800) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 65 [firefox] › tests\e2e\public.spec.js:65:1 › T-04 AC-12: content and locale links work without JavaScript (1.9s)
+  ok 66 [firefox] › tests\e2e\public.spec.js:78:1 › T-05: invalid and array locale input fall back safely (770ms)
+(node:15748) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 67 [webkit] › tests\e2e\public.spec.js:15:1 › T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections (735ms)
+  ok 68 [webkit] › tests\e2e\public.spec.js:29:3 › T-02-en AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (310ms)
+  ok 69 [webkit] › tests\e2e\public.spec.js:50:3 › T-03-en AC-07: responsive mobile content has no overflow (275ms)
+  ok 70 [webkit] › tests\e2e\public.spec.js:29:3 › T-02-kk AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (310ms)
+  ok 71 [webkit] › tests\e2e\public.spec.js:50:3 › T-03-kk AC-07: responsive mobile content has no overflow (282ms)
+  ok 72 [webkit] › tests\e2e\public.spec.js:29:3 › T-02-ru AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (293ms)
+  ok 73 [webkit] › tests\e2e\public.spec.js:50:3 › T-03-ru AC-07: responsive mobile content has no overflow (272ms)
+  ok 74 [webkit] › tests\e2e\public.spec.js:29:3 › T-02-am AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (469ms)
+  ok 75 [webkit] › tests\e2e\public.spec.js:50:3 › T-03-am AC-07: responsive mobile content has no overflow (413ms)
+  ok 76 [webkit] › tests\e2e\public.spec.js:65:1 › T-04 AC-12: content and locale links work without JavaScript (489ms)
+  ok 77 [webkit] › tests\e2e\public.spec.js:78:1 › T-05: invalid and array locale input fall back safely (418ms)
+
+
+  1) [firefox] › tests\e2e\public.spec.js:50:3 › T-03-ru AC-07: responsive mobile content has no overflow 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('lang-kk')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('lang-kk') with timeout 5000ms
+      - waiting for getByTestId('lang-kk')
+
+
+      59 |     ).toBe(true);
+      60 |     for (const code of languages)
+    > 61 |       await expect(page.getByTestId(`lang-${code}`)).toBeVisible();
+         |                                                      ^
+      62 |   });
+      63 | }
+      64 |
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\public.spec.js:61:54
+
+    Error Context: test-results\public-T-03-ru-AC-07-respo-2650c-ile-content-has-no-overflow-firefox\error-context.md
+
+  2) [firefox] › tests\e2e\public.spec.js:50:3 › T-03-am AC-07: responsive mobile content has no overflow 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('lang-en')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('lang-en') with timeout 5000ms
+      - waiting for getByTestId('lang-en')
+
+
+      59 |     ).toBe(true);
+      60 |     for (const code of languages)
+    > 61 |       await expect(page.getByTestId(`lang-${code}`)).toBeVisible();
+         |                                                      ^
+      62 |   });
+      63 | }
+      64 |
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\public.spec.js:61:54
+
+    Error Context: test-results\public-T-03-am-AC-07-respo-0cac0-ile-content-has-no-overflow-firefox\error-context.md
+
+  2 failed
+    [firefox] › tests\e2e\public.spec.js:50:3 › T-03-ru AC-07: responsive mobile content has no overflow 
+    [firefox] › tests\e2e\public.spec.js:50:3 › T-03-am AC-07: responsive mobile content has no overflow 
+  75 passed (54.0s)

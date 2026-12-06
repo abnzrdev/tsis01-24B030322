@@ -1,29 +1,61 @@
 # Testing, security and quality
 
-T6 website testing has not started. No executed website test rows exist in tests.csv. Preparation tooling results below do not count toward the assignment's minimum site tests.
+Executed on 2026-12-06 against the local PHP implementation. T7 independent review and deployment have not started.
 
-## Preparation verification — 2026-12-06
+## Executed checks
 
-- `npm run check` passes: ESLint zero warnings, Stylelint configuration, PHP CLI availability, AST token gate, exact dependency allowlist, Prettier, empty pre-implementation Sass build, five Node tooling tests and requirements/submission baseline schemas.
-- PHP 8.3.37 is available; zero PHP application files exist, so no website PHP behavior is validated.
-- Twelve isolated quality-gate probes met expected results, including actual Husky pre-commit, commit-msg and pre-push rejections. Fixtures are removed in finally cleanup. See evidence/quality-gates-20261206.log and scripts/verify-gates.mjs.
-- Tests exposed missing token enforcement for named colors/unitless values and a structural grid false positive. Regression fixtures failed before fixes and pass afterward. These are tooling defects, not website defects.
-- Four Mermaid sources parsed/rendered with Mermaid 12.4.1. A semicolon in a sequence message caused a real parse failure and was corrected. Desktop/mobile SVGs rendered using installed Chrome through Playwright and were visually inspected. A downloaded headless browser screenshot timed out; installed Chrome rendered successfully.
-- T1 and T2 CI passed before merge. main requires the quality status. Final T3 CI status is recorded in checkpoint-01.md after its checks complete.
-- Local secret scanning uses limited patterns; CI additionally scans full history with Gitleaks. Neither guarantees absence of every conceivable secret.
+- 81 browser tests passed: Chromium 59, Firefox 11 and WebKit 11. Chromium exercises all four languages throughout public and authentication flows; Firefox/WebKit exercise the four-language public suite. Actual browser versions and measurements: evidence/visual-metrics.json. Source assertions and portable results: tests/e2e and evidence/browser-results.json.
+- 10 Node tests cover tooling, dictionary parity, CR-01, editable content, safe reviewer provisioning and strict executed-test ledger validation. Eight PHP files pass syntax validation.
+- Twelve actual positive/negative hook probes met their expected outcomes, including Husky pre-commit, commit-msg and pre-push rejection. Evidence: evidence/t6-hook-enforcement.log.
+- ESLint and Stylelint require zero warnings; Prettier, SCSS token enforcement, approved dependency policy, compiled CSS consistency, submission schema and secret checks are required. CI also scans full Git history with Gitleaks.
+- npm audit reports zero known vulnerabilities at execution time; this is not a guarantee against unknown vulnerabilities.
+- tests.csv contains 85 executed records: 84 PASS and one FAIL. The latter is LinkedIn HTTP 999 automated-access denial, not proof of a broken profile. Three other live HTTPS destinations returned 200. Manual LinkedIn verification remains pending.
 
-Evidence: preparation-check-20261206.log, quality-gates-20261206.log, wireframe images and diagram sources/renderings under docs/evidence/.
+## Acceptance traceability
 
-## Pending website checks
+Every criterion has executed evidence; passing assertions do not replace human translation, usability or hosting review.
 
-All AC-01–AC-12 runtime verification is outstanding until T4–T6. No authentication setup, successful login, secure hosting, responsive implementation, runtime contrast, browser compatibility, manual user testing or deployed checks are claimed. Language/content drafts are not a complete implemented website.
+| Criterion | Executed records                                                                                                                                                                                                                                                                                                 |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| AC-01     | T-01-chromium, T-01-firefox, T-01-webkit                                                                                                                                                                                                                                                                         |
+| AC-02     | T-36-chromium                                                                                                                                                                                                                                                                                                    |
+| AC-03     | T-31-chromium, T-LIVE-01, T-LIVE-02                                                                                                                                                                                                                                                                              |
+| AC-04     | T-06-kk-chromium, T-08-chromium                                                                                                                                                                                                                                                                                  |
+| AC-05     | T-06-ru-chromium, T-37-chromium                                                                                                                                                                                                                                                                                  |
+| AC-06     | T-06-en-chromium                                                                                                                                                                                                                                                                                                 |
+| AC-07     | T-07-en-chromium, T-07-kk-chromium, T-07-ru-chromium, T-07-am-chromium, T-03-en-chromium, T-03-en-firefox, T-03-en-webkit, T-03-kk-chromium, T-03-kk-firefox, T-03-kk-webkit, T-03-ru-chromium, T-03-ru-firefox, T-03-ru-webkit, T-03-am-chromium, T-03-am-firefox, T-03-am-webkit, T-39-chromium, T-33-chromium |
+| AC-08     | T-16-en-chromium, T-16-kk-chromium, T-16-ru-chromium, T-16-am-chromium, T-18-chromium, T-22-chromium                                                                                                                                                                                                             |
+| AC-09     | T-15-chromium, T-17-en-chromium, T-17-kk-chromium, T-17-ru-chromium, T-17-am-chromium, T-19-chromium, T-20-chromium, T-21-idle-chromium, T-21-absolute-chromium, T-23-chromium, T-24-chromium, T-25-chromium, T-26-chromium, T-27-chromium, T-28-chromium, T-29-chromium, T-30-chromium                          |
+| AC-10     | T-09-chromium, T-10-light-chromium, T-10-dark-chromium, T-11-chromium, T-13-chromium                                                                                                                                                                                                                             |
+| AC-11     | T-32-chromium                                                                                                                                                                                                                                                                                                    |
+| AC-12     | T-04-chromium, T-04-firefox, T-04-webkit                                                                                                                                                                                                                                                                         |
+| AC-13     | T-06-am-chromium, T-12-chromium                                                                                                                                                                                                                                                                                  |
 
-`npm run test:e2e -- --list` was executed after adding the real Playwright configuration: it returned nonzero with “No tests found”, listing zero tests. This accurately records the pre-implementation state. Browser specs will live under tests/e2e after approval; tooling Node tests are kept separate. Evidence: playwright-preimplementation-20261206.log.
+## Browser and accessibility scope
 
-## Automated checks
+Actual viewport coverage is 375, 768 and 1440 CSS pixels, with keyboard focus/skip navigation, all eight section links, 200% zoom, forced colors, JavaScript disabled, unavailable storage, malformed locale input, language persistence/context, translated metadata and errors, local Ethiopic font loading, asset/error checks, reduced motion and light/dark contrast. Fourteen actual screenshots were visually inspected, including four empty login forms; screenshots use the reduced-motion preference for a stable final state. Animation behavior is tested separately.
 
-## Manual user testing
+Measured light-theme text/muted/accent ratios are 14.16/6.16/7.34; control border 4.36 and button text 8.08. Dark equivalents are 15.42/9.27/10.20, 6.36 and 9.41. These sampled computed colors do not establish complete WCAG conformance. HTML/CSS/JS gzip total is 6,550 bytes; two complete Ethiopic WOFF2 fonts add 181,640 uncompressed bytes. No public font CDN dependency exists.
 
-## Defects and corrections
+## Actual defects and corrections
 
-## HTTPS, input validation, secrets, authentication, failure handling, backup
+| Before                                                            | After                                                                   | Why                                                                         |
+| ----------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Control border failed 3:1                                         | Semantic control token measures 4.36 light / 6.36 dark                  | Visible boundaries in both themes                                           |
+| TTF fonts unnecessarily large                                     | Complete licensed WOFF2 fonts, about 75% smaller                        | Faster Ethiopic delivery without glyph removal                              |
+| Development server returned public soft-404 HTML for denied paths | Exact development router denies private paths and returns localized 404 | Accurate denial behavior; no private disclosure was observed                |
+| Firefox mobile occasionally received truncated HTML fragments     | Complete buffered CLI-server response with byte Content-Length          | Raw-response reproduction and thirty fresh-context checks supported the fix |
+| Eight sections lacked a complete direct-link index                | Localized eight-link section navigation                                 | FR-09 and keyboard reachability                                             |
+| Entrance opacity could temporarily weaken text contrast           | Transform-only motion, disabled under reduced motion                    | Readable text throughout the entrance                                       |
+
+Initial failing logs are preserved beside final passing results; no historical iteration screenshots were replaced.
+
+## Authentication and private-data checks
+
+Real PHP password hashing/verification, external private data, session regeneration, CSRF, generic failures, input bounds, five-attempt throttling, simultaneous-process file locking, forged/old sessions, idle/absolute expiry, POST logout, fail-closed corrupt or unwritable state, private-path denial and protected-output escaping are exercised. Tests inspect actual server state rather than simulating authentication in JavaScript. Production cookie attributes and HTTP refusal are checked in PHP; real hosted TLS remains untested.
+
+The local reviewer account and case studies live outside the repository; credentials and restricted content are not in screenshots or Git. Private transcripts remain in their original external locations. Setup and recovery: auth-setup.md. Keep private configuration/content backed up separately; Git backs up public source only. Missing private configuration yields a localized unavailable response. Hosting must prove HTTP denial before permitting any private directory inside a hosted document root.
+
+## Remaining limitations and manual testing
+
+No other person has completed manual user testing; no teacher supervision or independent T7 review is claimed. The student must personally review Amharic, and Kazakh/Russian fluency checks remain pending. Native assistive-technology testing, real HTTPS, InfinityFree filesystem/session/.htaccess behavior and deployed private-file denial remain pending. LinkedIn needs a manual visit. AI evidence still lacks a complete raw interim chat export and all six genuine lifecycle exchanges; placeholders do not count. No release, deployment or submission was performed.

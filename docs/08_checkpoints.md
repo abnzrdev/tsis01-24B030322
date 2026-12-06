@@ -12,8 +12,8 @@ No teacher supervision, teacher approval or independent student verification has
 
 ## User review gates
 
-- Checkpoint 1 after T1–T3: pending; no website code before approval.
-- Checkpoint 2 after T4–T6: not reached.
+- Checkpoint 1 after T1–T3: explicitly approved by student on 2026-12-06, with CR-01 Amharic scope change; T4–T6 authorized.
+- Checkpoint 2 after T4–T6: prepared for student review; no T7/deployment until approval.
 - T7 completion review before T8: not reached.
 
 For each actual supervision event add date/time, teacher or reviewer, reviewed files/SHA, feedback, decisions, changed requirement IDs and follow-up tests. Record missing evidence explicitly; never backfill invented meetings.

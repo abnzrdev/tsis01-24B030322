@@ -92,3 +92,7 @@ Checkpoint 1 and T4–T6 execution approved by student; CR-01 adds Amharic. T1�
 ## CR-01 — Amharic after Checkpoint 1
 
 Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 1. Preserve every existing requirement ID and mandatory grading marker; add FR-15, NFR-11, US-13 and AC-13. The live baseline now has 15 FR, 11 NFR, 13 US and 13 AC. Include am.json, lang="am" and data-testid="lang-am" throughout public/authentication/validation/metadata; UTF-8 and locally hosted licensed Ethiopic fonts. Student will personally review Amharic; fluency review is pending. Iteration 1 adds public Amharic, iteration 2 verifies all four languages including authentication, responsiveness and font rendering. The original Checkpoint 1 report remains historical. T4–T6 are approved; stop at Checkpoint 2 before T7 or deployment.
+
+## Execution status after T4–T6
+
+T4 and T5 are merged through PR #4/#5 with preserved branches, genuine iteration 1 source/screenshots and iteration 2 changes. T6 supplies actual auth/security tests, compatibility tests, traceability and Checkpoint 2 evidence; see its PR/report for final source SHA and verified results. Remaining unchecked release steps are human translation review, manual testing with another person, hosted checks, T7 and final artifacts. User-facing review gate is Checkpoint 2, not an additional implementation permission question.

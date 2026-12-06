@@ -1,9 +1,7 @@
 {
   "intro": "I am Abenezer Alemayehu Lemma, a KBTU student interested in software engineering, machine learning and speech technology.",
   "education": "I study Computer Systems and Software (CSS) at Kazakh-British Technical University. My previous school was Kotebe University of Education Menelik I Science Shared Campus.",
-  "subjects": "Selected completed subjects include Programming Principles I and II, Algorithms and Data Structures, Databases, Discrete Structures, Object-Oriented Programming and Design, Operating Systems and System Programming, Web Development, Statistics and Philosophy.",
   "activities": "My interests include NLP research, competitive programming, software development, philosophy and language learning. My SmartMotion project achieved third place at a hackathon.",
-  "projects": "Barii: an offline-first EPUB and TXT reading workspace built with Flutter and Dart. Minigames: an RS School game-discovery project using TypeScript, Firebase and automated tests.",
   "plans": "I want to deepen my work in backend engineering, artificial intelligence and speech technology.",
   "contact": "Connect through GitHub or LinkedIn.",
   "privacy": "No analytics, tracking embeds or contact forms. Your language preference uses a cookie; theme preference stays in your browser. Reviewer access uses an essential session cookie and short-lived login rate limits. External websites have their own privacy policies.",
@@ -63,5 +61,7 @@
     "Web Development",
     "Statistics",
     "Philosophy"
-  ]
+  ],
+  "intro_nav": "About",
+  "sections_navigation": "On this page"
 }
