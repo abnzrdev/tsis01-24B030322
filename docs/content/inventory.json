@@ -5,25 +5,25 @@
     "en": "I am Abenezer Alemayehu Lemma, a KBTU student interested in software engineering, machine learning and speech technology.",
     "kk": "Мен Абенезер Алемайеху Лемма, бағдарламалық инженерияға, машиналық оқытуға және сөйлеу технологияларына қызығатын ҚБТУ студентімін.",
     "ru": "Я Абенезер Алемайеху Лемма, студент КБТУ. Мне интересны программная инженерия, машинное обучение и речевые технологии.",
-    "am": "እኔ አቤኔዘር አለማየሁ ለማ ነኝ። በKBTU የምማር ተማሪ ስሆን የሶፍትዌር ምህንድስና፣ የማሽን መማር እና የንግግር ቴክኖሎጂ ያስደስቱኛል።",
+    "am": "እኔ አቤኔዘር አለማየሁ ለማ ነኝ። በKBTU የምማር ተማሪ ስሆን፣ ለሶፍትዌር ምህንድስና፣ ለማሽን መማር እና ለንግግር ቴክኖሎጂ ፍላጎት አለኝ።",
     "am_review": "Draft; personal Amharic review by student pending (CR-01)"
   },
   "education": {
     "status": "Approved by student 2026-12-06; translations require human review",
     "source": "Student clarification in Codex; school and completed subject names checked against private transcripts, which are not stored in this repository",
     "en": "I study Computer Systems and Software (CSS) at Kazakh-British Technical University. My previous school was Kotebe University of Education Menelik I Science Shared Campus.",
-    "kk": "Мен Қазақстан-Британ техникалық университетінде Computer Systems and Software (CSS) мамандығы бойынша оқимын. Бұған дейін Kotebe University of Education Menelik I Science Shared Campus мектебінде білім алдым.",
-    "ru": "Я учусь в Казахстанско-Британском техническом университете по специальности Computer Systems and Software (CSS). Ранее я учился в Kotebe University of Education Menelik I Science Shared Campus.",
+    "kk": "Мен Қазақстан-Британ техникалық университетінде Компьютерлік жүйелер және бағдарламалық қамтамасыз ету (CSS) мамандығы бойынша оқимын. Бұған дейін Kotebe University of Education Menelik I Science Shared Campus мектебінде білім алдым.",
+    "ru": "Я учусь в Казахстанско-Британском техническом университете по специальности Компьютерные системы и программное обеспечение (CSS). Ранее я учился в Kotebe University of Education Menelik I Science Shared Campus.",
     "am": "በካዛክስታን–ብሪቲሽ ቴክኒክ ዩኒቨርሲቲ የኮምፒውተር ስርዓቶች እና ሶፍትዌር (CSS) እማራለሁ። የቀድሞ ትምህርት ቤቴ የኮተቤ ትምህርት ዩኒቨርሲቲ ምኒልክ አንደኛ ሳይንስ የጋራ ካምፓስ ነው።",
     "am_review": "Draft; personal Amharic review by student pending (CR-01)"
   },
   "subjects": {
-    "status": "Approved by student 2026-12-06; translations require human review",
+    "status": "Selected course names previously verified from private transcript; general descriptions drafted by AI, not official syllabus extracts; human translation review pending.",
     "source": "Student clarification in Codex; school and completed subject names checked against private transcripts, which are not stored in this repository",
-    "en": "Selected completed subjects include Programming Principles I and II, Algorithms and Data Structures, Databases, Discrete Structures, Object-Oriented Programming and Design, Operating Systems and System Programming, Web Development, Statistics and Philosophy.",
-    "kk": "Аяқталған пәндер: Бағдарламалау негіздері I және II, Алгоритмдер және деректер құрылымдары, Дерекқорлар, Дискретті құрылымдар, Объектіге бағытталған бағдарламалау және жобалау, Операциялық жүйелер және жүйелік бағдарламалау, Веб-әзірлеу, Статистика, Философия.",
-    "ru": "Пройденные дисциплины: Основы программирования I и II, Алгоритмы и структуры данных, Базы данных, Дискретные структуры, Объектно-ориентированное программирование и проектирование, Операционные системы и системное программирование, Веб-разработка, Статистика, Философия.",
-    "am": "ካጠናቀቅኳቸው ኮርሶች መካከል የፕሮግራሚንግ መርሆች I እና II፣ አልጎሪዝሞች እና የውሂብ መዋቅሮች፣ የውሂብ ጎታዎች፣ ዲስክሪት መዋቅሮች፣ ነገር ተኮር ፕሮግራሚንግ እና ንድፍ፣ ኦፕሬቲንግ ሲስተሞች፣ የድር ልማት፣ ስታቲስቲክስ እና ፍልስፍና ይገኙበታል።",
+    "en": "Programming Principles I and II; Algorithms and Data Structures; Databases; Discrete Structures; Object-Oriented Programming and Design; Operating Systems and System Programming; Web Development; Statistics; Philosophy",
+    "kk": "Бағдарламалау негіздері I және II; Алгоритмдер және деректер құрылымдары; Дерекқорлар; Дискретті құрылымдар; Объектіге бағытталған бағдарламалау және жобалау; Операциялық жүйелер және жүйелік бағдарламалау; Веб-әзірлеу; Статистика; Философия",
+    "ru": "Основы программирования I и II; Алгоритмы и структуры данных; Базы данных; Дискретные структуры; Объектно-ориентированное программирование и проектирование; Операционные системы и системное программирование; Веб-разработка; Статистика; Философия",
+    "am": "የፕሮግራሚንግ መርሆች I እና II; አልጎሪዝሞች እና የውሂብ መዋቅሮች; የውሂብ ጎታዎች; ዲስክሪት መዋቅሮች; ነገር ተኮር ፕሮግራሚንግ እና ንድፍ; ኦፕሬቲንግ ሲስተሞች እና የስርዓት ፕሮግራሚንግ; የድር ልማት; ስታቲስቲክስ; ፍልስፍና",
     "am_review": "Draft; personal Amharic review by student pending (CR-01)"
   },
   "activities": {
@@ -36,20 +36,20 @@
     "am_review": "Draft; personal Amharic review by student pending (CR-01)"
   },
   "projects": {
-    "status": "Barii and Minigames verified; project descriptions are paraphrases; no copied code/assets",
-    "source": "https://github.com/abnzrdev/barii; https://github.com/abnzrdev/minigames/tree/story-4",
-    "en": "Barii: an offline-first EPUB and TXT reading workspace built with Flutter and Dart. Minigames: an RS School game-discovery project using TypeScript, Firebase and automated tests.",
-    "kk": "Barii — Flutter және Dart арқылы жасалған, EPUB және TXT кітаптарын офлайн оқуға арналған орта. Minigames — TypeScript, Firebase және автоматтандырылған тесттер қолданылған RS School ойын іздеу жобасы.",
-    "ru": "Barii — среда для офлайн-чтения EPUB и TXT на Flutter и Dart. Minigames — учебный проект RS School для поиска игр с TypeScript, Firebase и автоматизированными тестами.",
-    "am": "Barii በFlutter እና Dart የተገነባ፣ EPUB እና TXT መጻሕፍትን ከመስመር ውጭ ለማንበብ የሚያገለግል መተግበሪያ ነው። Minigames በTypeScript፣ Firebase እና አውቶማቲክ ሙከራዎች የተገነባ የRS School የጨዋታ ፍለጋ ፕሮጀክት ነው።",
+    "status": "CR-03: six selected projects; Limmud actual capture with playback content masked; SmartMotion full award and official KBTU announcement; external probes recorded; human review pending.",
+    "source": "src/content/profile.json; docs/evidence/t7-project-link-probes.json; student-supplied Limmud capture and certificate; https://www.kbtu.kz/en/news/5377-kbtu-hosts-annual-inter-university-sdg-impact-hackathon-2026",
+    "en": "Barii: An offline-first reading workspace for EPUB and TXT books. Built with Flutter and Dart.; Limmud: An offline study workspace with video lessons, notes, progress tracking and focus tools.; ZLearn / ZealRN: A local-first workspace for organizing learning and study activities.; Patch75: An offline app for practicing algorithms and solving problems.; SmartMotion: SmartMotion earned third place (bronze) at the SDG Impact Hackathon 2026 at KBTU on November 29, 2026.; English-Kazakh Speech Research: An early-stage English–Kazakh speech research prototype exploring pauses and language switching. The linked page is informational, not a public processing service.",
+    "kk": "Barii: EPUB және TXT кітаптарын офлайн оқуға арналған орта. Flutter және Dart арқылы жасалған.; Limmud: Бейнесабақтар, жазбалар, оқу барысын бақылау және зейін қою құралдары бар офлайн оқу ортасы.; ZLearn / ZealRN: Оқу мен тапсырмаларды ұйымдастыруға арналған жергілікті деректерге негізделген жұмыс ортасы.; Patch75: Алгоритмдер мен есеп шығаруды жаттықтыруға арналған офлайн қолданба.; SmartMotion: SmartMotion жобасы 2026 жылғы 29 қарашада ҚБТУ-да өткен SDG Impact Hackathon 2026 хакатонында үшінші орын алды.; English-Kazakh Speech Research: Ағылшын және қазақ тілдеріндегі сөйлеу кідірістері мен тіл ауыстыруды зерттейтін бастапқы прототип. Сілтеме жалпыға қолжетімді өңдеу қызметіне емес, ақпараттық бетке апарады.",
+    "ru": "Barii: Среда для офлайн-чтения книг EPUB и TXT. Создана на Flutter и Dart.; Limmud: Автономная учебная среда с видеоуроками, заметками, отслеживанием прогресса и инструментами концентрации.; ZLearn / ZealRN: Локальная рабочая среда для организации обучения и учебных задач.; Patch75: Автономное приложение для практики алгоритмов и решения задач.; SmartMotion: Проект SmartMotion занял третье место на хакатоне SDG Impact Hackathon 2026 в КБТУ 29 ноября 2026 года.; English-Kazakh Speech Research: Исследовательский прототип английско-казахских речевых технологий для изучения пауз и переключения языков. Ссылка ведёт на информационную страницу, а не на публичный сервис обработки речи.",
+    "am": "Barii: EPUB እና TXT መጻሕፍትን ከመስመር ውጭ ለማንበብ የሚያገለግል መተግበሪያ። በFlutter እና Dart የተገነባ።; Limmud: የቪዲዮ ትምህርቶች፣ ማስታወሻዎች፣ የእድገት ክትትል እና የትኩረት መሣሪያዎች ያሉት ከመስመር ውጭ የሚሠራ የመማሪያ መተግበሪያ።; ZLearn / ZealRN: የጥናት ሥራዎችን ለማደራጀት የሚረዳ፣ መረጃን በተጠቃሚው መሣሪያ ላይ የሚያስቀምጥ መተግበሪያ።; Patch75: አልጎሪዝሞችንና ችግር አፈታትን ያለ ኢንተርኔት ለመለማመድ የሚያገለግል መተግበሪያ።; SmartMotion: SmartMotion ፕሮጀክት ኖቬምበር 29፣ 2026 በKBTU በተካሄደው SDG Impact Hackathon 2026 ሦስተኛ ደረጃ አግኝቷል።; English-Kazakh Speech Research: በእንግሊዝኛና በካዛክኛ ንግግር ውስጥ የሚከሰቱ ቆይታዎችንና የቋንቋ መቀያየርን የሚያጠና የመጀመሪያ የምርምር ሙከራ። አገናኙ የመረጃ ገጽ እንጂ ለሕዝብ ክፍት የንግግር ትንተና አገልግሎት አይደለም።",
     "am_review": "Draft; personal Amharic review by student pending (CR-01)"
   },
   "plans": {
     "status": "Approved by student 2026-12-06; translations require human review",
     "source": "Student clarification in Codex 2026-12-06; SmartMotion placement is student-attested, no event details or publication outcomes inferred",
     "en": "I want to deepen my work in backend engineering, artificial intelligence and speech technology.",
-    "kk": "Мен бэкенд инженериясы, жасанды интеллект және сөйлеу технологиялары саласындағы жұмысымды тереңдеткім келеді.",
-    "ru": "Я хочу развивать свои навыки в бэкенд-инженерии, искусственном интеллекте и речевых технологиях.",
+    "kk": "Серверлік бағдарламалау, жасанды интеллект және сөйлеу технологиялары бойынша дағдыларымды дамытқым келеді.",
+    "ru": "Я хочу развивать свои навыки в серверной разработке, искусственном интеллекте и речевых технологиях.",
     "am": "በባክኤንድ ምህንድስና፣ በሰው ሰራሽ አእምሮ እና በንግግር ቴክኖሎጂ ያለኝን እውቀት እና ሥራ ማጎልበት እፈልጋለሁ።",
     "am_review": "Draft; personal Amharic review by student pending (CR-01)"
   },
@@ -63,12 +63,38 @@
     "am_review": "Draft; personal Amharic review by student pending (CR-01)"
   },
   "privacy": {
-    "status": "proposed product policy; must match actual implementation",
-    "source": "Project requirements FR-13; no implementation yet",
-    "en": "This portfolio will use no analytics or contact collection form. Language and theme preferences may be stored locally; reviewer login will use an essential session cookie. External links have their own privacy policies.",
-    "kk": "Бұл портфолиода аналитика және байланыс деректерін жинау формасы қолданылмайды. Тіл мен тақырып баптаулары құрылғыда сақталуы мүмкін; рецензент жүйеге кіргенде қажетті сеанс cookie файлы қолданылады. Сыртқы сілтемелердің өз құпиялық саясаттары бар.",
-    "ru": "В портфолио не будет аналитики и формы сбора контактов. Язык и тема могут сохраняться на устройстве; для входа рецензента потребуется сеансовый cookie. У внешних сайтов свои политики конфиденциальности.",
-    "am": "ይህ ድረ ገጽ የጎብኚ እንቅስቃሴ ትንታኔ አይጠቀምም፤ የእውቂያ መረጃ መሰብሰቢያ ቅጽም የለውም። የቋንቋ እና የገጽታ ምርጫዎች በመሣሪያዎ ሊቀመጡ ይችላሉ። የገምጋሚ መግቢያ አስፈላጊ የክፍለ ጊዜ ኩኪ ይጠቀማል። የውጭ አገናኞች የራሳቸው የግላዊነት ፖሊሲ አላቸው።",
+    "status": "Implemented locally; hosted behavior not verified",
+    "source": "src/includes/content.php, auth.php, main.js and T7 browser results",
+    "en": "No analytics, tracking embeds or contact forms. Your language preference uses a cookie; theme preference stays in your browser. Reviewer access uses an essential session cookie and short-lived login rate limits. External websites have their own privacy policies.",
+    "kk": "Аналитика, бақылау виджеттері және байланыс пішіндері жоқ. Тіл таңдауы cookie файлында, тақырып таңдауы браузерде сақталады. Рецензентке кіру қажетті сеанс cookie файлын және қысқа мерзімді кіру шектеулерін қолданады. Сыртқы сайттардың өз құпиялық саясаттары бар.",
+    "ru": "Без аналитики, отслеживающих виджетов и контактных форм. Язык сохраняется в cookie, тема — в браузере. Для входа рецензента используются сеансовый cookie и краткосрочные ограничения попыток входа. У внешних сайтов свои политики конфиденциальности.",
+    "am": "የጎብኚ ትንታኔ፣ የክትትል መሣሪያዎች ወይም የእውቂያ ቅጾች የሉም። የቋንቋ ምርጫዎ በኩኪ፣ የገጽታ ምርጫዎ በአሳሽዎ ይቀመጣል። የገምጋሚ መግቢያ አስፈላጊ የክፍለ ጊዜ ኩኪ እና የአጭር ጊዜ የመግቢያ ሙከራ ገደቦችን ይጠቀማል። የውጭ ድረ ገጾች የራሳቸው የግላዊነት ፖሊሲ አላቸው።",
     "am_review": "Draft; personal Amharic review by student pending (CR-01)"
+  },
+  "t7_assets": {
+    "status": "Stakeholder requested reuse of approved personal CV assets; third-party rights and final visual/privacy review remain explicit",
+    "source": "https://github.com/abnzrdev/cv/tree/gh-pages/images",
+    "files": [
+      {
+        "path": "src/assets/images/barii-reader.webp",
+        "bytes": 24142
+      },
+      {
+        "path": "src/assets/images/patch75-workspace.png",
+        "bytes": 88612
+      },
+      {
+        "path": "src/assets/images/portrait.png",
+        "bytes": 189411
+      },
+      {
+        "path": "src/assets/images/zlearn-workspace.png",
+        "bytes": 265306
+      },
+      {
+        "path": "src/assets/images/smartmotion-award.webp",
+        "bytes": 115442
+      }
+    ]
   }
 }

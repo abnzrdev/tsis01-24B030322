@@ -51,3 +51,16 @@ FR-15,FR,,"Provide complete Amharic alongside the three mandatory languages, wit
 NFR-11,NFR,,"Serve UTF-8 Amharic with locally hosted licensed Ethiopic font support, readable wrapping and the same keyboard, contrast, mobile and failure behavior as other languages; student fluency review remains explicit.",high,2
 US-13,US,FR-15,As an Amharic-speaking visitor I want the entire portfolio and reviewer flow in Amharic so I can use every essential feature in my language.,high,1
 AC-13,AC,US-13,"Given any public or reviewer page, When I select lang-am, Then html lang is am and essential content, navigation, metadata, forms and validation use Amharic with Ethiopic glyphs and the same persistence/context behavior as mandatory languages.",high,2
+"FR-16","FR","","Present a responsive compact hero with the approved portrait and visible primary actions in the initial standard desktop viewport.","high","2"
+"FR-17","FR","","Provide a localized skippable introduction animation and complete static text when scripting or motion is disabled.","high","2"
+"FR-18","FR","","Show nine verified course titles with general explanations, three key concepts and practical relevance in each locale; provide a reusable accessible modal and native details fallback.","high","2"
+"FR-19","FR","","Present six sourced portfolio projects, approved local screenshots where available, localized descriptions and safe HTTPS destinations.","high","2"
+"NFR-12","NFR","","Preserve tokenized responsive styling, image dimensions, accessible keyboard focus, reduced motion, no-JavaScript behavior and the existing compressed HTML/CSS/JS budget.","high","2"
+"US-14","US","FR-16","As a desktop visitor I want to see the complete introduction and primary actions immediately.","high","2"
+"US-15","US","FR-17","As a visitor I want to read or skip the animated introduction without layout changes or repeated announcements.","high","2"
+"US-16","US","FR-18","As a reviewer I want to inspect the selected course explanations using keyboard or pointer even if scripting is unavailable.","high","2"
+"US-17","US","FR-19","As a recruiter I want to inspect sourced projects and readable local screenshots on desktop or mobile.","high","2"
+"AC-14","AC","US-14","Given any locale and either theme, When I open the homepage at 1366x768 or 1440x900, Then the header, hero, portrait, introduction and actions fit the viewport without horizontal overflow.","high","2"
+"AC-15","AC","US-15","Given any locale, When I run, skip or disable the introduction motion, Then complete text is available and skip does not shift the actions or add live announcements.","high","2"
+"AC-16","AC","US-16","Given any locale, When I activate each course, Then the correct title, three concepts and relevance are available in a keyboard-operable dialog with restored focus, or native details without JavaScript.","high","2"
+"AC-17","AC","US-17","Given any locale at 375 or 768 CSS pixels, When I inspect projects and course content, Then six projects render, local images load with alternatives and dimensions, and the dialog fits without horizontal overflow.","high","2"

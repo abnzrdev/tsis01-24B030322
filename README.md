@@ -8,7 +8,7 @@ Repository: https://github.com/abnzrdev/tsis01-24B030322
 
 T4–T6 implement the approved public portfolio and real PHP reviewer authentication. CR-01 adds Amharic after Checkpoint 1, preserving mandatory Kazakh/Russian/English and all original requirement IDs. Four complete locale dictionaries, semantic sections, local Ethiopic fonts, theme controls, purposeful reduced-motion-aware feedback and private case-study rendering are implemented. See docs/evidence/checkpoint-02.md for verified results and limitations.
 
-No deployment, v1.0 release or submission has occurred. Stop at Checkpoint 2 before T7 or deployment. Teacher supervision and another-person manual testing remain pending; automated checks do not replace them. Amharic is a draft awaiting the student's review, as are human fluency checks for Kazakh/Russian. Deadline: 6 December 2026, 23:59 UTC+5; no assignment edits afterward.
+No deployment, v1.0 release or submission has occurred. Checkpoint 2 conditionally authorized T7 only. T8 requires separate approval. Teacher supervision and another-person manual testing remain pending; automated checks do not replace them. Amharic is a draft awaiting the student's review, as are human fluency checks for Kazakh/Russian. Deadline: 6 December 2026, 23:59 UTC+5; no assignment edits afterward.
 
 ## Run locally
 
@@ -56,3 +56,11 @@ Upload only src to hosting after approval; Node, SCSS sources, tests, credential
 Both private transcripts remain in the student's original private locations. Only approved school/subject names were extracted. No grades, GPA, phone, address, documents or private photos appear in the site. No runtime dependencies, database, external auth, analytics, contact collection form or remote font requests are used. LinkedIn's automated HTTP probe returned 999; manual verification remains pending, while GitHub/project probes passed.
 
 See AGENTS.md for conventions, docs/requirements.csv for the live baseline, docs/04_testing.md and tests.csv for executed evidence, docs/03_design.md and threat-model.md for architecture, LICENSES.md for ownership, and docs/evidence/iteration-01.md / iteration-02.md for genuine development history.
+
+## T7 change and verification
+
+CR-02 adds a compact portrait hero, multilingual skippable introduction, nine interactive course explanations and eight project entries. Local final regression: 117 browser tests and 10 Node tests passed. See docs/evidence/change-02-portfolio.md and docs/evidence/t7-browser-results.json. Human review and remote CI remain pending; no live website is claimed.
+
+## CR-03 - project curation
+
+Stakeholder requested removal of Minigames and Alchemist's Cauldron from public selected projects, a minimal two-column desktop project layout with one column on mobile, and SmartMotion award evidence. FR-19 and AC-17 now specify six projects; stable IDs retained. The earlier eight-project results remain historical. No authorization or production hosting logic was changed. See docs/evidence/change-03-curation.md. Earlier CR-02 project counts and results are historical.

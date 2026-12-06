@@ -26,11 +26,9 @@
   "privacy_heading": "A note on privacy",
   "light_theme": "Use light theme",
   "dark_theme": "Use dark theme",
-  "project_source": "View source",
+  "project_source": "View project",
   "barii_description": "An offline-first reading workspace for EPUB and TXT books. Built with Flutter and Dart.",
-  "minigames_description": "A game-discovery project for RS School. TypeScript, Firebase and automated testing.",
   "barii_context": "Reading / Flutter / Dart",
-  "minigames_context": "Games / TypeScript / Firebase",
   "footer": "Made with curiosity and care.",
   "return_sections": "Back to the portfolio sections",
   "login_title": "Reviewer access — Abenezer Lemma",
@@ -63,5 +61,87 @@
     "Philosophy"
   ],
   "intro_nav": "About",
-  "sections_navigation": "On this page"
+  "sections_navigation": "On this page",
+  "skip_intro": "Skip intro",
+  "course_concepts": "Key concepts",
+  "course_relevance": "Practical relevance",
+  "course_close": "Close",
+  "course_details": [
+    {
+      "summary": "Learn fundamental programming and solve problems with code.",
+      "concepts": ["Variables and types", "Control flow", "Functions"],
+      "relevance": "Build reliable programs and break problems into smaller steps."
+    },
+    {
+      "summary": "Study ways to organize data and solve computational problems efficiently.",
+      "concepts": [
+        "Arrays and lists",
+        "Trees and graphs",
+        "Complexity analysis"
+      ],
+      "relevance": "Choose efficient approaches for real software."
+    },
+    {
+      "summary": "Learn how structured data is stored, queried and managed.",
+      "concepts": ["Relational models", "SQL queries", "Normalization"],
+      "relevance": "Design reliable application data storage."
+    },
+    {
+      "summary": "Study mathematical structures used in computing.",
+      "concepts": ["Logic", "Sets and relations", "Combinatorics"],
+      "relevance": "Reason about algorithms and correctness."
+    },
+    {
+      "summary": "Organize programs around objects and their responsibilities.",
+      "concepts": ["Encapsulation", "Inheritance", "Polymorphism"],
+      "relevance": "Build modular, maintainable applications."
+    },
+    {
+      "summary": "Study how operating systems manage resources and how programs interact with them.",
+      "concepts": [
+        "Processes and threads",
+        "Memory management",
+        "System calls"
+      ],
+      "relevance": "Understand low-level behavior and resource use."
+    },
+    {
+      "summary": "Learn how websites and web applications are built.",
+      "concepts": ["HTML and CSS", "JavaScript", "HTTP"],
+      "relevance": "Create accessible interfaces and connect them to services."
+    },
+    {
+      "summary": "Learn to summarize data and reason about uncertainty.",
+      "concepts": [
+        "Descriptive statistics",
+        "Probability",
+        "Statistical inference"
+      ],
+      "relevance": "Evaluate measurements and make evidence-based decisions."
+    },
+    {
+      "summary": "Examine questions about knowledge, reasoning and values.",
+      "concepts": ["Logic and arguments", "Epistemology", "Ethics"],
+      "relevance": "Think critically about engineering decisions and their consequences."
+    }
+  ],
+  "barii_alt": "Barii reader displaying a chapter",
+  "limmud_description": "An offline study workspace with video lessons, notes, progress tracking and focus tools.",
+  "limmud_context": "Study tools / Tauri / Rust",
+  "zealrn_description": "A local-first workspace for organizing learning and study activities.",
+  "zealrn_context": "Learning workspace / Local-first",
+  "zealrn_alt": "ZealRN learning workspace interface",
+  "patch75_description": "An offline app for practicing algorithms and solving problems.",
+  "patch75_context": "Algorithms / Practice",
+  "patch75_alt": "Patch75 algorithm practice workspace",
+  "smartmotion_description": "SmartMotion earned third place (bronze) at the SDG Impact Hackathon 2026 at KBTU on November 29, 2026.",
+  "smartmotion_context": "Hackathon / Bronze award",
+  "speech_description": "An early-stage English–Kazakh speech research prototype exploring pauses and language switching. The linked page is informational, not a public processing service.",
+  "speech_context": "Speech research / Prototype",
+  "smartmotion_alt": "Full certificate of achievement: third place bronze winner, SDG Impact Hackathon 2026",
+  "limmud_alt": "Limmud course outline, video player and focus timer; third-party video content withheld",
+  "speech_alt": "English–Kazakh speech research public information page",
+  "project_website": "Project website",
+  "project_code": "View source code",
+  "project_award": "Award announcement"
 }

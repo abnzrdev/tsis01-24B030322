@@ -1,4 +1,6 @@
-# Content, privacy and ethics — T2
+# Content, privacy and ethics — T2 historical baseline
+
+The original T2 statements below are preserved as historical planning evidence. The CR-02 current implementation snapshot at the end supersedes earlier omissions, future-tense descriptions and asset restrictions where explicitly approved.
 
 Inspected 2026-12-06. Public facts are sourced claims by the student, not independently certified employment or qualifications. Only necessary public information is proposed for publication. No website content has been deployed.
 
@@ -81,3 +83,19 @@ Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 
 ## Live content after T4–T6
 
 The four src/content locale dictionaries are now the independently editable live source, including UI, metadata and auth/validation text. src/content/profile.json holds project/contact facts separately from rendering logic. docs/content retains inventory and provenance; its eight-section paragraphs are planning summaries rather than unused production keys. The two actual technical demonstration case studies and their four translations are outside Git in the private local directory; their public-source subjects are Barii local-first trade-offs and Minigames engineering gates, with no invented measurements or private reader data. Only schema examples, not actual protected text, appear in setup documentation. Noto Sans Ethiopic is self-hosted under OFL; visitors make no font-CDN request. Human translation approval remains pending. LinkedIn blocks automated probes (HTTP 999); project/GitHub URLs returned HTTP 200.
+
+## CR-02 - current content and privacy snapshot
+
+The school and nine subject titles are student-approved and previously checked against private transcripts; only names are public. Course descriptions are general educational summaries, not official KBTU syllabus claims. Hobbies and SmartMotion third place are student-attested. Teaching, mentoring, grades, private transcripts and sensitive photos remain excluded.
+
+All eight sections, locale dictionaries and reviewer messages are implemented locally. Local tests verify authentication and protected content; production private-directory and HTTPS checks remain pending. The public policy describes locale cookie, local theme preference and reviewer session/rate limits. No analytics or third-party asset requests were detected by the regression test.
+
+Current public projects: Barii, Minigames, Limmud, Alchemist's Cauldron, ZLearn / ZealRN, Patch75, SmartMotion, English-Kazakh Speech Research. SmartMotion award is student-attested; the speech research link is an information page, not a public processing service. Only three genuine project captures are used, with no invented placeholder images. No unpublished recordings or case-study files are copied. See inventory.json and LICENSES.md for provenance. Human language, asset permission, live-link and visual checks remain open.
+
+## CR-03 - project curation
+
+Stakeholder requested removal of Minigames and Alchemist's Cauldron from public selected projects, a minimal two-column desktop project layout with one column on mobile, and SmartMotion award evidence. FR-19 and AC-17 now specify six projects; stable IDs retained. The earlier eight-project results remain historical. No authorization or production hosting logic was changed. See docs/evidence/change-03-curation.md. Earlier CR-02 project counts and results are historical.
+
+## CR-03 link and Limmud image correction
+
+Public project destination correction within CR-03: four confirmed public source repositories (Barii, Limmud, ZealRN desktop, Patch75) are primary links. Separate project website links are included only after successful local HTTP probes. SmartMotion links to the official KBTU award announcement; the demo is optional after a successful probe. Speech research uses the public information page or its verified public HTML source, never private processing code. See t7-project-link-probes.json for actual HTTP results. HTTP status is not proof of full functionality. Limmud uses the student-supplied screenshot; the third-party playback frame alone was masked, with no invented application features. Other UI elements remain from the actual capture. Full SmartMotion certificate remains unchanged. Human rights/fluency review remains outstanding.

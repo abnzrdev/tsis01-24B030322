@@ -1,3 +1,6 @@
+import { initializeCourses } from './courses.js';
+import { initializeIntro } from './intro.js';
+
 const themeControl = document.querySelector('[data-theme-toggle]');
 
 document.addEventListener('keydown', () => {
@@ -63,3 +66,7 @@ if (
     observer.observe(section);
   }
 }
+
+void initializeIntro();
+
+initializeCourses();

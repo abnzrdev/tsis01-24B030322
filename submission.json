@@ -14,6 +14,7 @@
     "Amharic is a draft awaiting the student’s personal review; Kazakh and Russian fluency review is also pending.",
     "Manual user testing with another person and teacher supervision have not occurred.",
     "LinkedIn returned HTTP 999 to the automated probe; manual verification remains pending.",
-    "T7 independent review, final AI evidence exports and submission/release remain approval-gated."
+    "T7 local regression passed; CI, final genuine AI exports, visual acceptance and release remain pending.",
+    "CR-02 asset rights, metadata and new external link verification remain pending."
   ]
 }

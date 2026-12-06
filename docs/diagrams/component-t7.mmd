@@ -1,0 +1,17 @@
+flowchart TB
+  Browser[Browser] --> Public[PHP public renderer]
+  Public --> Locale[Allowlisted locale and escaped content]
+  Locale --> Dictionaries[Four locale JSON dictionaries]
+  Locale --> Profile[Public project and image metadata]
+  Browser --> Assets[Local portrait and project images]
+  Browser --> Modules[Vanilla ES module main]
+  Modules --> Intro[Skippable typewriter]
+  Modules --> Courses[Native course dialog enhancement]
+  Public --> Fallback[Native details fallback]
+  Tokens[SCSS tokens and modules] --> CSS[Compiled CSS]
+  CSS --> Browser
+  Browser --> Auth[PHP reviewer endpoints]
+  Auth --> Guard[Session CSRF throttle authorization]
+  Guard --> Private[External private storage]
+  Tests[Playwright and Node checks] -. verify .-> Public
+  Tests -. verify .-> Auth

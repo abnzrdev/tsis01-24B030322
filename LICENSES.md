@@ -24,3 +24,24 @@ No third-party website code, photographs, certificates, project images, font fil
 Before adding any asset, record its exact source URL, creator, license/version, permission evidence if needed and deployed path. Permission for third-party people/photos is not currently supplied.
 
 Mermaid 12.4.1 (MIT, Mermaid contributors) rendered the original diagram sources into the SVG/PNG evidence files. Mermaid is a temporary rendering tool loaded from its documented jsDelivr distribution; it is not a website runtime dependency. System fonts are referenced through platform font names; no font files are redistributed.
+
+## CR-02 - current public asset register
+
+The no-image statements above describe the earlier baseline. Stakeholder requested reuse of approved assets from the personal CV; that does not establish an independent third-party license.
+
+| Deployed file         | Source                                                                             | Owner/provenance and permission status                                                           |
+| --------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| portrait.png          | https://github.com/abnzrdev/cv/blob/gh-pages/images/github-avatar.png              | Student portrait; student requested reuse. Photographer/license not independently established.   |
+| barii-reader.webp     | https://github.com/abnzrdev/cv/blob/gh-pages/images/projects/barii-reader.webp     | CV asset register: existing reader capture cropped from release assets; student requested reuse. |
+| zlearn-workspace.png  | https://github.com/abnzrdev/cv/blob/gh-pages/images/projects/zlearn-workspace.png  | CV register: ZealRN contributor asset; third-party rights require confirmation.                  |
+| patch75-workspace.png | https://github.com/abnzrdev/cv/blob/gh-pages/images/projects/patch75-workspace.png | CV register: abnzrdev/Patch75 documentation capture; student requested reuse.                    |
+
+No license grant is invented. Review image content, metadata and permissions before public release. No Melha image is attributed to Limmud.
+
+## CR-03 - additional asset provenance
+
+Full SmartMotion certificate: supplied by the student, who explicitly requested publication of the complete image, including the issuer signature and logos. No cropping or alteration. The date is November 29, 2026, as printed on the original. No claim about SmartMotion functionality beyond the supplied evidence. Optional Limmud/speech images are student-reviewed captures; use neutral sample data, no third-party course footage or private recordings. Added: smartmotion-award.webp. Original artwork remains the issuer's property; the student requested publication of the full certificate. Review rights before release.
+
+## Limmud screenshot and project destination correction
+
+src/assets/images/limmud-workspace.webp: student-supplied actual Limmud capture; third-party playback content masked before publication. UI capture used at student request; no third-party video redistributed. Limmud source is MIT, see https://github.com/abnzrdev/limmud. SmartMotion award also corroborated by https://www.kbtu.kz/en/news/5377-kbtu-hosts-annual-inter-university-sdg-impact-hackathon-2026. No permission to redistribute other course materials is inferred.
