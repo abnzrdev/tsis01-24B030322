@@ -11,7 +11,7 @@ sequenceDiagram
     P-->>B: Generic unavailable response, no private content
   else Valid configuration
     P->>S: Strict cookie session and generate CSRF
-    P-->>B: Localized form + CSRF
+    P-->>B: Localized form + CSRF in four languages
     B->>P: POST bounded credentials + CSRF
     P->>S: Check CSRF and lock/check throttle counters
     alt Invalid token or throttled

@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task after Checkpoint 1 approval. Steps use checkbox syntax for tracking. Independent T7 review is authorized by the initial prompt.
 
-**Goal:** Implement and verify the approved original three-language portfolio, then stop at each user review gate.
+**Goal:** Implement and verify the approved original four-language portfolio, then stop at each user review gate.
 
 **Architecture:** PHP renders public locale dictionaries and a guarded reviewer area. SCSS generates semantic theme tokens and production CSS; vanilla JavaScript progressively enhances preferences and motion. Node tooling stays outside src.
 
@@ -15,7 +15,7 @@
 - No T4 website code until explicit Checkpoint 1 approval. No T8, v1.0 or form submission until explicit permission.
 - No assignment edits after 2026-12-06 23:59 UTC+5. Preserve genuine evidence and all task branches; no backdating or hook bypass.
 - Deploy only src; no runtime dependencies, framework, database or external auth.
-- Three locales kk, ru, en. Exact language and eight section markers from the guide.
+- Four locales kk, ru, en, am. Exact language and eight section markers from the guide.
 - Private transcripts, grades, GPA, private identifiers, teaching and mentoring are excluded from publication. School and selected subject names are the only transcript-derived facts approved for content.
 - Keep actual protected content, config, hash and state outside Git; verify the physical/server access boundary before enabling authentication.
 
@@ -29,13 +29,13 @@
 
 ## Task 4 — Iteration 1 public implementation
 
-Files: src/index.php, src/includes/content.php, src/content/{en,kk,ru}.json, src/assets/js/main.js, styles/ modules, tests/public.spec.js, playwright.config.js and docs/evidence/iteration-01.md.
+Files: src/index.php, src/includes/content.php, src/content/{en,kk,ru,am}.json, src/assets/js/main.js, styles/ modules, tests/public.spec.js, playwright.config.js and docs/evidence/iteration-01.md.
 
-Interfaces: the locale loader accepts only kk/ru/en and returns a dictionary; the renderer escapes all text and attributes. The JS module consumes existing semantic controls and never controls authorization. CSS is built to src/assets/css/main.css.
+Interfaces: the locale loader accepts only kk/ru/en/am and returns a dictionary; the renderer escapes all text and attributes. The JS module consumes existing semantic controls and never controls authorization. CSS is built to src/assets/css/main.css.
 
 - [ ] Write failing Playwright tests for eight sections, meaningful title, UTF-8/viewport, locale link IDs and readable public content with JS disabled. Assert invalid ?lang falls back safely.
 - [ ] Run `npm run test:e2e`; preserve the initial failure caused by absent website files, not missing test tooling.
-- [ ] Implement the approved PHP public page and complete three-language dictionaries from reviewed content; include exact data-section values and semantic landmarks.
+- [ ] Implement the approved PHP public page and complete four-language dictionaries from reviewed content; include exact data-section values and semantic landmarks.
 - [ ] Implement centralized token maps, theme overrides and modular SCSS @use/@forward. No copied layout/assets or raw reusable constants outside _tokens.scss.
 - [ ] Run `npm run check` and relevant browser tests. Save actual first usable source SHA and desktop/mobile screenshots; record iteration 1 scope and remaining defects.
 - [ ] Commit atomically on task/04-implementation, push, open a meaningful PR, verify checks and merge without deleting the branch.
@@ -87,4 +87,8 @@ Files: docs/06_deployment.md, 07_reflection.md, submission.json, submission/ fin
 
 ## Plan review
 
-This plan is proposed, not approved. T1–T3 preparation and tooling do not count as development iterations or website tests. The independent builder's fragment issue has been incorporated into FR-08/AC-04. Remaining human reviews: Checkpoint 1 design and hosting fallback, Kazakh/Russian translations, later manual user test and final hosted compatibility.
+Checkpoint 1 and T4–T6 execution approved by student; CR-01 adds Amharic. T1–T3 preparation and tooling do not count as development iterations or website tests. The independent builder's fragment issue has been incorporated into FR-08/AC-04. Remaining human reviews: Checkpoint 1 design and hosting fallback, Kazakh/Russian translations, later manual user test and final hosted compatibility.
+
+## CR-01 — Amharic after Checkpoint 1
+
+Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 1. Preserve every existing requirement ID and mandatory grading marker; add FR-15, NFR-11, US-13 and AC-13. The live baseline now has 15 FR, 11 NFR, 13 US and 13 AC. Include am.json, lang="am" and data-testid="lang-am" throughout public/authentication/validation/metadata; UTF-8 and locally hosted licensed Ethiopic fonts. Student will personally review Amharic; fluency review is pending. Iteration 1 adds public Amharic, iteration 2 verifies all four languages including authentication, responsiveness and font rendering. The original Checkpoint 1 report remains historical. T4–T6 are approved; stop at Checkpoint 2 before T7 or deployment.

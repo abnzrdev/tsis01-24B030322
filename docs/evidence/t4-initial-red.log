@@ -1,0 +1,42 @@
+
+> tsis01-24b030322@0.1.0 test:e2e
+> playwright test --grep T-01
+
+[WebServer] [Sun Dec  6 18:07:23 2026] PHP 8.3.37 Development Server (http://127.0.0.1:8094) started
+[WebServer] [Sun Dec  6 18:07:23 2026] 127.0.0.1:63202 Accepted
+[WebServer] [Sun Dec  6 18:07:23 2026] 127.0.0.1:63202 Closed without sending a request; it was probably just an unused speculative preconnection
+[WebServer] [Sun Dec  6 18:07:23 2026] 127.0.0.1:63202 Closing
+
+Running 1 test using 1 worker
+
+(node:25912) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [Sun Dec  6 18:07:24 2026] 127.0.0.1:63205 Accepted
+[WebServer] [Sun Dec  6 18:07:24 2026] 127.0.0.1:63205 [404]: GET /?lang=en - No such file or directory
+[WebServer] [Sun Dec  6 18:07:24 2026] 127.0.0.1:63205 Closing
+[WebServer] [Sun Dec  6 18:07:24 2026] 127.0.0.1:63206 Accepted
+[WebServer] [Sun Dec  6 18:07:24 2026] 127.0.0.1:63206 [404]: GET /favicon.ico - No such file or directory
+[WebServer] [Sun Dec  6 18:07:24 2026] 127.0.0.1:63206 Closing
+  x  1 [chromium] › tests\e2e\public.spec.js:6:1 › T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections (263ms)
+
+
+  1) [chromium] › tests\e2e\public.spec.js:6:1 › T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 404
+
+       6 | test('T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections', async ({ page }) => {
+       7 |   const response = await page.goto('/?lang=en');
+    >  8 |   expect(response.status()).toBe(200);
+         |                             ^
+       9 |   await expect(page.locator('h1')).toContainText('Abenezer');
+      10 |   for (const section of sections) await expect(page.locator(`[data-section="${section}"]`)).toBeVisible();
+      11 |   await expect(page.locator('[data-section="education"]')).toContainText('Computer Systems and Software');
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\public.spec.js:8:29
+
+    Error Context: test-results\public-T-01-AC-01-AC-02-ho-67b62-tity-and-all-eight-sections-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\e2e\public.spec.js:6:1 › T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections 

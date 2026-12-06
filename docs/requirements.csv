@@ -5,8 +5,8 @@ FR-03,FR,,Present verified completed subjects or selected learning portfolio wit
 FR-04,FR,,"Present student-approved SmartMotion hackathon third place, NLP research, competitive programming, software development, philosophy and language learning; exclude teaching and mentoring.",high,1
 FR-05,FR,,Present verified projects with safe HTTPS professional links and clear contribution/status descriptions.,high,1
 FR-06,FR,,Present truthful future study/career plans and professional contact links without unnecessary personal data.,high,1
-FR-07,FR,,"Provide all essential content, navigation, controls, titles and metadata in kk, ru and en on every main page.",high,1
-FR-08,FR,,"Language links use lang-kk/lang-ru/lang-en test IDs, update html lang and persist preference with graceful storage failure. JavaScript preserves the current section; without JavaScript, preserve the page and language query with a return-to-sections link.",high,1
+FR-07,FR,,"Provide all essential content, navigation, controls, titles and metadata in kk, ru, en and am on every main page.",high,1
+FR-08,FR,,"Language links use lang-kk/lang-ru/lang-en/lang-am test IDs, update html lang and persist preference with graceful storage failure. JavaScript preserves the current section; without JavaScript, preserve the page and language query with a return-to-sections link.",high,1
 FR-09,FR,,Provide semantic navigation to all eight exact data-section markers and accessible mobile navigation when needed.,high,1
 FR-10,FR,,Provide light/dark themes with semantic token overrides and a resilient preference control.,high,1
 FR-11,FR,,"Provide PHP reviewer login, authorized case-study page and POST logout using external private configuration and content.",high,2
@@ -47,3 +47,7 @@ US-11,US,FR-13,As a privacy-conscious visitor I want to understand data use so I
 AC-11,AC,US-11,"Given the privacy section, When I read it, Then preferences, essential session cookies and third-party links are explained without publishing private identifiers.",high,1
 US-12,US,FR-14,As a visitor with JavaScript disabled I want readable content so enhancements never block access.,high,2
 AC-12,AC,US-12,"Given JavaScript is disabled or fails, When I open the homepage and switch language using links, Then essential public content and navigation remain usable.",high,2
+FR-15,FR,,"Provide complete Amharic alongside the three mandatory languages, with am.json, lang=""am"", lang-am control, translated content/navigation/metadata/authentication/validation and preserved page context.",high,1
+NFR-11,NFR,,"Serve UTF-8 Amharic with locally hosted licensed Ethiopic font support, readable wrapping and the same keyboard, contrast, mobile and failure behavior as other languages; student fluency review remains explicit.",high,2
+US-13,US,FR-15,As an Amharic-speaking visitor I want the entire portfolio and reviewer flow in Amharic so I can use every essential feature in my language.,high,1
+AC-13,AC,US-13,"Given any public or reviewer page, When I select lang-am, Then html lang is am and essential content, navigation, metadata, forms and validation use Amharic with Ethiopic glyphs and the same persistence/context behavior as mandatory languages.",high,2

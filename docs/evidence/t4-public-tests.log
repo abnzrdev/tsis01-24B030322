@@ -1,0 +1,194 @@
+
+> tsis01-24b030322@0.1.0 test:e2e
+> playwright test
+
+[WebServer] [Sun Dec  6 18:12:10 2026] PHP 8.3.37 Development Server (http://127.0.0.1:8094) started
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49933 Accepted
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49933 Closed without sending a request; it was probably just an unused speculative preconnection
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49933 Closing
+
+Running 11 tests using 1 worker
+
+(node:29864) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49936 Accepted
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49936 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49936 Closing
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49937 Accepted
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49937 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:11 2026] 127.0.0.1:49938 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49938 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49937 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49938 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49939 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49939 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49939 Closing
+  ok  1 [chromium] › tests\e2e\public.spec.js:6:1 › T-01 AC-01 AC-02: homepage presents truthful identity and all eight sections (454ms)
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49940 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49940 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49940 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49941 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49941 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49941 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49942 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49942 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49942 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49943 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49943 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49943 Closing
+  ok  2 [chromium] › tests\e2e\public.spec.js:15:3 › T-02-en AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (251ms)
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49944 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49944 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49944 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49945 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49945 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49945 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49946 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49946 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49946 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49947 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49947 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49947 Closing
+  ok  3 [chromium] › tests\e2e\public.spec.js:25:3 › T-03-en AC-07: responsive mobile content has no overflow (260ms)
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49948 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49948 [200]: GET /?lang=kk
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49948 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49949 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49949 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49949 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49950 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49950 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49950 Closing
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49951 Accepted
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49951 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:12 2026] 127.0.0.1:49951 Closing
+  ok  4 [chromium] › tests\e2e\public.spec.js:15:3 › T-02-kk AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (286ms)
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49952 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49952 [200]: GET /?lang=kk
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49952 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49953 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49953 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49953 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49954 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49954 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49954 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49955 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49955 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49955 Closing
+  ok  5 [chromium] › tests\e2e\public.spec.js:25:3 › T-03-kk AC-07: responsive mobile content has no overflow (269ms)
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49956 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49956 [200]: GET /?lang=ru
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49956 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49957 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49957 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49957 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49958 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49958 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49958 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49959 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49959 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49959 Closing
+  ok  6 [chromium] › tests\e2e\public.spec.js:15:3 › T-02-ru AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (289ms)
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49960 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49960 [200]: GET /?lang=ru
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49960 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49961 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49961 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49961 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49962 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49962 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49962 Closing
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49963 Accepted
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49963 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:13 2026] 127.0.0.1:49963 Closing
+  ok  7 [chromium] › tests\e2e\public.spec.js:25:3 › T-03-ru AC-07: responsive mobile content has no overflow (289ms)
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49964 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49964 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49964 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49965 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49965 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49965 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49966 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49966 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49966 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49967 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49967 [200]: GET /assets/fonts/noto-ethiopic-bold.ttf
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49968 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49968 [200]: GET /assets/fonts/noto-ethiopic-regular.ttf
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49967 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49968 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49969 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49969 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49969 Closing
+  ok  8 [chromium] › tests\e2e\public.spec.js:15:3 › T-02-am AC-04 AC-05 AC-06 AC-13: public locale, metadata and grading markers (347ms)
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49970 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49970 [200]: GET /?lang=am
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49970 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49971 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49971 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49971 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49972 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49972 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49972 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49973 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49973 [200]: GET /assets/fonts/noto-ethiopic-bold.ttf
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49974 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49974 [200]: GET /assets/fonts/noto-ethiopic-regular.ttf
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49973 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49974 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49975 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49975 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49975 Closing
+  ok  9 [chromium] › tests\e2e\public.spec.js:25:3 › T-03-am AC-07: responsive mobile content has no overflow (282ms)
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49976 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49976 [200]: GET /?lang=en
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49976 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49977 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49977 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49977 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49978 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49978 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49978 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49979 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49979 [200]: GET /index.php?lang=am
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49979 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49980 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49980 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49980 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49981 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49981 [200]: GET /assets/fonts/noto-ethiopic-bold.ttf
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49982 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49981 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49982 [200]: GET /assets/fonts/noto-ethiopic-regular.ttf
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49982 Closing
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49983 Accepted
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49983 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:14 2026] 127.0.0.1:49983 Closing
+  ok 10 [chromium] › tests\e2e\public.spec.js:33:1 › T-04 AC-12: content and locale links work without JavaScript (378ms)
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49984 Accepted
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49984 [200]: GET /?lang=../../etc/passwd
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49984 Closing
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49985 Accepted
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49985 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49985 Closing
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49986 Accepted
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49986 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49986 Closing
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49988 Accepted
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49988 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49988 Closing
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49989 Accepted
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49989 [200]: GET /?lang[]=am
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49989 Closing
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49990 Accepted
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49990 [200]: GET /assets/css/main.css
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49990 Closing
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49991 Accepted
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49991 [200]: GET /assets/js/main.js
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49991 Closing
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49992 Accepted
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49992 [200]: GET /assets/favicon.svg
+[WebServer] [Sun Dec  6 18:12:15 2026] 127.0.0.1:49992 Closing
+  ok 11 [chromium] › tests\e2e\public.spec.js:43:1 › T-05: invalid and array locale input fall back safely (283ms)
+
+  11 passed (5.6s)

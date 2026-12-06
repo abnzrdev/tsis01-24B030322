@@ -1,0 +1,7 @@
+@use 'tokens' as *;
+
+@mixin desktop {
+  @media (width >= $breakpoint) {
+    @content;
+  }
+}
