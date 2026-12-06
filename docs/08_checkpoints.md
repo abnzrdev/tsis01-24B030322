@@ -1,6 +1,6 @@
 # Supervision and review checkpoints
 
-No teacher supervision, teacher approval or independent student verification has been supplied. Do not substitute AI review for teacher supervision.
+No formal teacher supervision or teacher approval has been supplied. Do not substitute AI review for teacher supervision.
 
 | Official checkpoint      | Status                 | Evidence                                                                                     |
 | ------------------------ | ---------------------- | -------------------------------------------------------------------------------------------- |
@@ -20,6 +20,12 @@ For each actual supervision event add date/time, teacher or reviewer, reviewed f
 
 ## T8 student review
 
-On 2026-12-06 the student requested deployment, uploaded the production ZIP and reported four public languages and a successful hosted login. GitHub PR #7 merged after CI 28 and 29 passed. The official teacher checkpoints and another-person testing remain unverified.
+On 2026-12-06 the student requested deployment, uploaded the production ZIP and reported four public languages and a successful hosted login. GitHub PR #7 merged after CI 28 and 29 passed. The official teacher checkpoints remain unverified.
 
-Final student review: English and Amharic personally reviewed; Kazakh and Russian fluency review remains pending. The student supplied the 8/8 hosted browser results. Independent-person testing and formal teacher checkpoints are not evidenced.
+Final student review: English and Amharic personally reviewed; Kazakh and Russian fluency review remains pending. The student supplied the 8/8 hosted browser results. Formal teacher checkpoints are not evidenced.
+
+## Independent peer usability feedback
+
+On 2026-12-06, an independent peer (initial K.) was asked to open the deployed portfolio on a phone, switch languages, explore projects, open a course description and try dark mode. At 22:33, the peer replied, “I did everything, no difficulties, nth is broken”. At 22:35, the peer described the color scheme as “Amazing 🔥”. Result: PASS (one aggregate, peer-reported usability check). Exact phone model and browser were not supplied. This is not an independent security audit, a fluent-speaker translation review or a per-link technical verification.
+
+Evidence: `docs/evidence/screenshots/peer-test-request.png`, `docs/evidence/screenshots/peer-test-feedback.png` and `docs/evidence/screenshots/peer-test-color.png`. Only the relevant message bubbles are retained; the original screenshots remain private.

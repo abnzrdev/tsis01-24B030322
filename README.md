@@ -8,7 +8,7 @@ Repository: https://github.com/abnzrdev/tsis01-24B030322
 
 T4–T6 implement the approved public portfolio and real PHP reviewer authentication. CR-01 adds Amharic after Checkpoint 1, preserving mandatory Kazakh/Russian/English and all original requirement IDs. Four complete locale dictionaries, semantic sections, local Ethiopic fonts, theme controls, purposeful reduced-motion-aware feedback and private case-study rendering are implemented. See docs/evidence/checkpoint-02.md for verified results and limitations.
 
-T7 is merged. The student authorized T8 and deployed the public website to InfinityFree: https://24b030322.freedev.app/. The student reports successful hosted reviewer login. The v1.0 release and final submission remain pending. Teacher supervision and another-person manual testing remain pending; automated checks do not replace them. Amharic is a draft awaiting the student's review, as are human fluency checks for Kazakh/Russian. Deadline: 6 December 2026, 23:59 UTC+5; no assignment edits afterward.
+T7 is merged. The student authorized T8 and deployed the public website to InfinityFree: https://24b030322.freedev.app/. The student reports successful hosted reviewer login. The v1.0 release and final submission remain pending. Formal teacher supervision remains pending. Independent peer testing was completed; English and Amharic were personally reviewed. Kazakh/Russian fluency review remains pending. Deadline: 6 December 2026, 23:59 UTC+5; no assignment edits afterward.
 
 ## Run locally
 
@@ -67,7 +67,7 @@ Stakeholder requested removal of Minigames and Alchemist's Cauldron from public 
 
 ## T8 launch status
 
-Public source deployed from commit `5ad3d30`; PR #7 merged after CI 28 and 29 passed. See docs/06_deployment.md and docs/evidence/t8-hosted-observations.md. Historical no-deployment statements in earlier iteration sections refer to their original execution dates. Hosted credentials and private content are excluded from Git. Further hosted checks, independent usability, human fluency and teacher supervision remain pending.
+Public source deployed from commit `5ad3d30`; PR #7 merged after CI 28 and 29 passed. See docs/06_deployment.md and docs/evidence/t8-hosted-observations.md. Historical no-deployment statements in earlier iteration sections refer to their original execution dates. Hosted credentials and private content are excluded from Git. At this historical point, further hosted checks, independent usability, human fluency and teacher supervision remained pending.
 
 ## T8 final verification
 
@@ -75,4 +75,10 @@ On 2026-12-06 at 22:04 UTC+5, the student ran the hosted browser check. All eigh
 
 English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers.
 
-See `submission/` for final artifacts, `docs/06_deployment.md` for hosting, and `docs/tests.csv` for 139 executed records (138 PASS, 1 historical FAIL). Final release and form submission remain operator steps.
+See `submission/` for final artifacts, `docs/06_deployment.md` for hosting, and `docs/tests.csv` for 140 executed records (139 PASS, 1 historical FAIL). Final release and form submission remain operator steps.
+
+## Independent manual usability check
+
+On 2026-12-06, an independent peer (initial K.) was asked to open the deployed portfolio on a phone, switch languages, explore projects, open a course description and try dark mode. At 22:33, the peer replied, “I did everything, no difficulties, nth is broken”. At 22:35, the peer described the color scheme as “Amazing 🔥”. Result: PASS (one aggregate, peer-reported usability check). Exact phone model and browser were not supplied. This is not an independent security audit, a fluent-speaker translation review or a per-link technical verification.
+
+Evidence: `docs/evidence/screenshots/peer-test-request.png`, `docs/evidence/screenshots/peer-test-feedback.png` and `docs/evidence/screenshots/peer-test-color.png`. Only the relevant message bubbles are retained; the original screenshots remain private.

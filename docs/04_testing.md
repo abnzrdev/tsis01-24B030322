@@ -62,7 +62,7 @@ The local reviewer account and case studies live outside the repository; credent
 
 ## Remaining limitations and manual testing
 
-No other person has completed manual user testing; no teacher supervision or independent T7 review is claimed. The student must personally review Amharic, and Kazakh/Russian fluency checks remain pending. Native assistive-technology testing, real HTTPS, InfinityFree filesystem/session/.htaccess behavior and deployed private-file denial remain pending. LinkedIn needs a manual visit. AI evidence still lacks a complete raw interim chat export and all six genuine lifecycle exchanges; placeholders do not count. No release, deployment or submission was performed.
+At the T6 snapshot, no other person had completed manual user testing; no teacher supervision or independent T7 review is claimed. The student must personally review Amharic, and Kazakh/Russian fluency checks remain pending. Native assistive-technology testing, real HTTPS, InfinityFree filesystem/session/.htaccess behavior and deployed private-file denial remain pending. LinkedIn needs a manual visit. AI evidence still lacks a complete raw interim chat export and all six genuine lifecycle exchanges; placeholders do not count. No release, deployment or submission was performed.
 
 ## CR-02 - final local regression
 
@@ -101,4 +101,12 @@ The earlier no-deployment statements describe historical local runs. On 2026-12-
 
 On 2026-12-06 at 22:04 UTC+5, the student ran the hosted browser check. All eight public-page cases passed: EN, KK, RU and AM at 1366×768 and 375×812. The recorded checks cover HTTPS, HTML lang, title, UTF-8, viewport, language markers, section markers, image loading and alt text, no horizontal overflow, secure assets and no browser errors. Eight screenshots and the structured result are stored in `docs/evidence/`. This does not establish independent-person testing, translation fluency or authenticated logout/security behavior.
 
-The ledger now contains 139 executed records: 138 PASS and one historical FAIL. English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers.
+After the hosted regression, the ledger contained 139 executed records: 138 PASS and one historical FAIL. English and Amharic content was personally reviewed by the student. Kazakh and Russian passed automated completeness and rendering checks; linguistic accuracy still requires review by fluent speakers.
+
+## Independent manual usability testing — T8
+
+On 2026-12-06, an independent peer (initial K.) was asked to open the deployed portfolio on a phone, switch languages, explore projects, open a course description and try dark mode. At 22:33, the peer replied, “I did everything, no difficulties, nth is broken”. At 22:35, the peer described the color scheme as “Amazing 🔥”. Result: PASS (one aggregate, peer-reported usability check). Exact phone model and browser were not supplied. This is not an independent security audit, a fluent-speaker translation review or a per-link technical verification.
+
+Evidence: `docs/evidence/screenshots/peer-test-request.png`, `docs/evidence/screenshots/peer-test-feedback.png` and `docs/evidence/screenshots/peer-test-color.png`. Only the relevant message bubbles are retained; the original screenshots remain private.
+
+The final ledger contains 140 executed records: 139 PASS and one historical FAIL. The independent manual check is recorded once as T-PEER-01.
