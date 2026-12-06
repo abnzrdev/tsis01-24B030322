@@ -2,6 +2,10 @@
 
 Executed on 2026-12-06 against the local PHP implementation. T7 independent review and deployment have not started.
 
+## Environment and strategy
+
+Local Windows execution uses Node 24.19.0, npm 11.17, PHP 8.3.37 and Playwright 1.65.2, with Chrome 158.0.8127.108, Firefox 159.0 and WebKit 27.2. Linux CI installs its own Playwright browsers and PHP 8.3. Security fixtures use isolated external storage and are removed afterward. Failing-first behavioral tests cover public content and actual PHP requests; regressions rerun after fixes. No raster content images exist, so image alternative text is not applicable; decorative artwork is hidden from assistive technology.
+
 ## Executed checks
 
 - 81 browser tests passed: Chromium 59, Firefox 11 and WebKit 11. Chromium exercises all four languages throughout public and authentication flows; Firefox/WebKit exercise the four-language public suite. Actual browser versions and measurements: evidence/visual-metrics.json. Source assertions and portable results: tests/e2e and evidence/browser-results.json.
