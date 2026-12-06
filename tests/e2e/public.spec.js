@@ -40,8 +40,13 @@ for (const language of languages) {
       'utf-8',
     );
     await expect(page.locator('meta[name="viewport"]')).toHaveCount(1);
-    for (const code of languages)
+    for (const code of languages) {
       await expect(page.getByTestId(`lang-${code}`)).toBeVisible();
+      await expect(page.getByTestId(`lang-${code}`)).toHaveAttribute(
+        'href',
+        new RegExp(`lang=${code}$`),
+      );
+    }
     if (language === 'am')
       expect(await page.locator('main').innerText()).toMatch(
         /[\u1200-\u137f]/u,

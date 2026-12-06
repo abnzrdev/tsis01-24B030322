@@ -23,4 +23,8 @@ References inspected 2026-12-06:
 - https://www.php.net/manual/en/session.security.ini.php — cookie and transport settings.
 - https://forum.infinityfree.com/t/how-do-i-edit-chmod-permissions/83701 — administrator documents htdocs-only PHP access.
 
-Implementation and all runtime/security tests are pending. No vulnerability has been claimed fixed without code and executed checks.
+Local implementation and executed security evidence now exist. See docs/04_testing.md, tests.csv and auth.spec.js. Production hosting/TLS denial tests remain pending; no deployed security success is claimed.
+
+## Actual verification additions
+
+T-15/24 deny unauthorized/direct files; T-16 exercises real four-language login and private content; T-18 verifies rotation/old-ID rejection; T-19 rejects CSRF; T-20 proves persistent account/peer limits and window recovery; T-21 checks idle/absolute expiry; T-22 enforces protected POST logout; T-23/30 fail closed on missing/corrupt config or state failures; T-25 escapes private text; T-26 rejects malformed/scalar/oversized fields; T-27 switches all four authorized locales at mobile width; T-28 checks production cookie policy/HTTP refusal through actual PHP; T-29 uses parallel PHP processes to verify shared file locking. The PHP development server is single-worker, so the concurrency assertion deliberately uses independent processes rather than mislabeling sequential network handling.

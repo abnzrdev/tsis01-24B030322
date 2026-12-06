@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "results": [
+    {
+      "url": "https://github.com/abnzrdev/barii",
+      "status": 200,
+      "final_url": "https://github.com/abnzrdev/barii"
+    },
+    {
+      "url": "https://github.com/abnzrdev/minigames/tree/story-4",
+      "status": 200,
+      "final_url": "https://github.com/abnzrdev/minigames/tree/story-4"
+    },
+    {
+      "url": "https://github.com/abnzrdev",
+      "status": 200,
+      "final_url": "https://github.com/abnzrdev"
+    },
+    {
+      "url": "https://www.linkedin.com/in/abnzrdev/",
+      "status": 999,
+      "final_url": "https://www.linkedin.com/in/abnzrdev"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+
+> tsis01-24b030322@0.1.0 test:e2e
+> playwright test --grep T-15
+
+
+Running 1 test using 1 worker
+
+(node:26912) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [chromium] › tests\e2e\auth.spec.js:29:1 › T-15 AC-09: direct unauthenticated access is denied before content is read (27ms)
+
+
+  1) [chromium] › tests\e2e\auth.spec.js:29:1 › T-15 AC-09: direct unauthenticated access is denied before content is read 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 303
+    Received: 404
+
+      29 | test('T-15 AC-09: direct unauthenticated access is denied before content is read', async ({ request }) => {
+      30 |   const response = await request.get(`${origin}/reviewer.php?lang=am`, { maxRedirects: 0 });
+    > 31 |   expect(response.status()).toBe(303);
+         |                             ^
+      32 |   expect(response.headers().location).toBe('/login.php?lang=am');
+      33 |   expect(response.headers()['cache-control']).toContain('no-store');
+      34 |   expect((await response.text()).includes(readAuthFixture().cases.am[0].body)).toBe(false);
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\auth.spec.js:31:29
+
+    Error Context: test-results\auth-T-15-AC-09-direct-una-c5d3a-nied-before-content-is-read-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\e2e\auth.spec.js:29:1 › T-15 AC-09: direct unauthenticated access is denied before content is read 

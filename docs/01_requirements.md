@@ -10,7 +10,7 @@ Recruiters and collaborators need a concise professional identity and verifiable
 
 Create a truthful multilingual personal portfolio with eight required content sections, accessible navigation, theme controls and, only when secure hosting is verified, a reviewer-only technical case-study area. Follow requirements through design, two development iterations, tests, critical review and approved InfinityFree launch. Public content must be independently editable without changing rendering or authentication code.
 
-Authoritative machine-readable requirements are in requirements.csv: 14 FR, 10 NFR, 12 US and 12 AC. IDs are stable; every story has a Given/When/Then acceptance criterion. Parent links connect AC → US → FR. Non-functional requirements are cross-cutting release gates, not optional labels.
+Authoritative machine-readable requirements are in requirements.csv: 15 FR, 11 NFR, 13 US and 13 AC. IDs are stable; every story has a Given/When/Then acceptance criterion. Parent links connect AC → US → FR. Non-functional requirements are cross-cutting release gates, not optional labels.
 
 ## Constraints and official differences
 
@@ -34,7 +34,7 @@ Authoritative machine-readable requirements are in requirements.csv: 14 FR, 10 N
 | 7     | Security, regression tests, independent review and fixes          | all AC, NFR-10      | 2         | high     |
 | 8     | Approved deployment and hosted checks, exports and reflection     | NFR-08/10           | 2         | high     |
 
-Both development iterations are planned, not executed. No implementation snapshots or iteration results exist yet. After each actual iteration record date, branch/commit SHA, changed requirement IDs, reason and affected tests in docs/evidence/iteration-NN.md. Do not equate planning branches with completed development iterations.
+Both development iterations have now occurred. Iteration 1 source aab5395b961d3e4b96e9488369654c09d4ce60af is preserved with genuine screenshots/tests; iteration 2 public refinement is commit 2741c83 and T6 adds secure authentication/security verification. See iteration-01.md and iteration-02.md under docs/evidence for actual changes and results. After each actual iteration record date, branch/commit SHA, changed requirement IDs, reason and affected tests in docs/evidence/iteration-NN.md. Do not equate planning branches with completed development iterations.
 
 ## Risks and mitigation
 
@@ -64,3 +64,7 @@ This is the initial pre-implementation baseline. Future changes retain IDs and r
 ## CR-01 — Amharic after Checkpoint 1
 
 Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 1. Preserve every existing requirement ID and mandatory grading marker; add FR-15, NFR-11, US-13 and AC-13. The live baseline now has 15 FR, 11 NFR, 13 US and 13 AC. Include am.json, lang="am" and data-testid="lang-am" throughout public/authentication/validation/metadata; UTF-8 and locally hosted licensed Ethiopic fonts. Student will personally review Amharic; fluency review is pending. Iteration 1 adds public Amharic, iteration 2 verifies all four languages including authentication, responsiveness and font rendering. The original Checkpoint 1 report remains historical. T4–T6 are approved; stop at Checkpoint 2 before T7 or deployment.
+
+## Checkpoint 2 baseline status
+
+The CR-01 baseline has 52 stable records. Runtime evidence maps all thirteen ACs to actual tests in docs/tests.csv; human fluency, another-person manual tests and hosted verification remain explicitly separate outstanding release checks. has_auth=true describes the implemented locally verified feature, not a deployed site. No final release/deployment or submission approval is implied.

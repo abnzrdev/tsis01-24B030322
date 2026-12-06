@@ -1,0 +1,44 @@
+
+> tsis01-24b030322@0.1.0 test:e2e
+> playwright test --project=chromium --grep T-39
+
+
+Running 1 test using 1 worker
+
+(node:30576) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [chromium] › tests\e2e\quality.spec.js:5:1 › T-39 AC-07: semantic section navigation links to every required content block (424ms)
+
+
+  1) [chromium] › tests\e2e\quality.spec.js:5:1 › T-39 AC-07: semantic section navigation links to every required content block 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 10
+    + Received  +  1
+
+    - Array [
+    -   "#activities",
+    -   "#contact",
+    -   "#education",
+    -   "#intro",
+    -   "#plans",
+    -   "#privacy",
+    -   "#projects",
+    -   "#subjects",
+    - ]
+    + Array []
+
+       7 |     await page.goto(`/?lang=${language}`);
+       8 |     const links = await page.locator('.section-index a').evaluateAll(nodes => nodes.map(node => node.getAttribute('href')));
+    >  9 |     expect(links.sort()).toEqual(['#intro', '#education', '#subjects', '#activities', '#projects', '#plans', '#contact', '#privacy'].sort());
+         |                          ^
+      10 |   }
+      11 | });
+      12 |
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\quality.spec.js:9:26
+
+    Error Context: test-results\quality-T-39-AC-07-semanti-4d99c-very-required-content-block-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\e2e\quality.spec.js:5:1 › T-39 AC-07: semantic section navigation links to every required content block 

@@ -1,5 +1,7 @@
 <?php
 declare(strict_types=1);
+ini_set('display_errors', '0');
+ob_start();
 
 const LANGUAGES = ['kk' => 'ҚАЗ', 'ru' => 'РУС', 'en' => 'ENG', 'am' => 'አማርኛ'];
 
@@ -14,8 +16,14 @@ function locale(): string
     return is_string($candidate) && array_key_exists($candidate, LANGUAGES) ? $candidate : 'en';
 }
 
+function https_url(string $value): string
+{
+    return filter_var($value, FILTER_VALIDATE_URL) && str_starts_with($value, 'https://') ? $value : '/';
+}
+
 $language = locale();
 $text = json_decode(file_get_contents(__DIR__ . '/../content/' . $language . '.json'), true, 512, JSON_THROW_ON_ERROR);
+$profile = json_decode(file_get_contents(__DIR__ . '/../content/profile.json'), true, 32, JSON_THROW_ON_ERROR);
 header('Content-Type: text/html; charset=utf-8');
 header("Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'");
 header('X-Content-Type-Options: nosniff');
@@ -27,9 +35,9 @@ if (isset($_GET['lang'])) {
 
 function render_header(string $titleKey = 'title'): void
 {
-    global $language, $text;
+    global $language, $text, $profile;
     $page = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
-    if (!in_array($page, ['index.php', 'login.php', 'reviewer.php'], true)) $page = 'index.php';
+    if (!in_array($page, ['index.php', 'login.php', 'reviewer.php', '404.php'], true)) $page = 'index.php';
     ?>
 <!doctype html>
 <html lang="<?= escape($language) ?>">
@@ -45,7 +53,7 @@ function render_header(string $titleKey = 'title'): void
 <body>
 <a class="skip-link" href="#main"><?= escape($text['skip']) ?></a>
 <header class="site-header page-width">
-    <a class="wordmark" href="/index.php?lang=<?= escape($language) ?>" aria-label="abnzrdev"><span class="monogram" aria-hidden="true">a.</span> abnzrdev</a>
+    <a class="wordmark" href="/index.php?lang=<?= escape($language) ?>" aria-label="<?= escape($profile['handle']) ?>"><span class="monogram" aria-hidden="true"><?= escape($profile['monogram']) ?></span> <?= escape($profile['handle']) ?></a>
     <nav class="main-nav" aria-label="<?= escape($text['navigation']) ?>">
         <a href="/index.php?lang=<?= escape($language) ?>#projects"><?= escape($text['projects_heading']) ?></a>
         <a href="/index.php?lang=<?= escape($language) ?>#education"><?= escape($text['education_heading']) ?></a>
@@ -65,10 +73,14 @@ function render_header(string $titleKey = 'title'): void
 
 function render_footer(): void
 {
-    global $text, $language;
+    global $text, $language, $profile;
     ?>
-<footer class="site-footer page-width"><a href="/index.php?lang=<?= escape($language) ?>#intro">abnzrdev <span aria-hidden="true">↑</span></a><p><?= escape($text['footer']) ?></p></footer>
+<footer class="site-footer page-width"><a href="/index.php?lang=<?= escape($language) ?>#intro"><?= escape($profile['handle']) ?> <span aria-hidden="true">↑</span></a><p><?= escape($text['footer']) ?></p></footer>
 </body>
 </html>
 <?php
+    // Send one complete response; Windows CLI-server lost small streamed fragments.
+    $body = ob_get_clean();
+    if (PHP_SAPI === 'cli-server') header('Content-Length: ' . strlen($body));
+    echo $body;
 }

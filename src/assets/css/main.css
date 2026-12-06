@@ -33,6 +33,7 @@
   --width-reading: 65ch;
   --width-intro: 48ch;
   --width-auth: 36rem;
+  --viewport-height: 100vh;
   --control-height: 2.75rem;
   --control-width: 2.75rem;
   --border-width: 1px;
@@ -49,9 +50,6 @@
   --reveal-distance: 0.5rem;
   --hover-lift: -0.25rem;
   --skip-offset: calc(-100% - 2rem);
-  --opacity-full: 1;
-  --opacity-hidden: 0;
-  --opacity-entrance: 0.75;
   --icon-note: 4rem;
   --color-bg: #f6f4ed;
   --color-surface: #ecefe5;
@@ -131,6 +129,7 @@ html:lang(am) {
   --font-body: var(--font-am);
   --font-display: var(--font-am);
   --tracking-heading: var(--tracking-am);
+  --tracking-label: var(--tracking-am);
 }
 
 body,
@@ -244,6 +243,7 @@ button {
 }
 
 .button {
+  border: var(--border-width) solid transparent;
   background: var(--color-accent);
   color: var(--color-on-accent);
   padding: var(--space-3) var(--space-5);
@@ -333,11 +333,9 @@ button {
 }
 @keyframes entrance {
   from {
-    opacity: var(--opacity-entrance);
     transform: translateY(var(--reveal-distance));
   }
   to {
-    opacity: var(--opacity-full);
     transform: none;
   }
 }
@@ -595,4 +593,88 @@ button {
   .privacy-section {
     grid-template-columns: 1fr 3fr;
   }
+}
+.section-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  padding-block: var(--space-4);
+  border-top: var(--border-width) solid var(--color-line);
+}
+
+.section-index a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-height);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.auth-page {
+  max-width: var(--width-auth);
+  padding-block: var(--space-8);
+  min-height: calc(var(--viewport-height) - var(--space-9));
+}
+
+.auth-page h1 {
+  font-size: var(--text-contact);
+  margin-block: var(--space-5);
+}
+
+.auth-page > p {
+  color: var(--color-muted);
+}
+
+.auth-form {
+  margin-block: var(--space-6);
+  display: grid;
+  gap: var(--space-5);
+}
+
+.form-field {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.form-field label {
+  font-weight: var(--weight-bold);
+}
+
+.form-field input {
+  width: 100%;
+  min-height: var(--control-height);
+  padding: var(--space-3);
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: var(--border-width) solid var(--color-control);
+  border-radius: var(--radius-control);
+}
+
+.auth-form .button {
+  justify-self: start;
+  border: var(--border-width) solid transparent;
+}
+
+.auth-page .form-message {
+  color: var(--color-error);
+  border-left: var(--focus-width) solid currentcolor;
+  padding-left: var(--space-4);
+}
+
+.case-study {
+  padding-block: var(--space-6);
+  margin-top: var(--space-5);
+  border-top: var(--border-width) solid var(--color-line);
+}
+
+.case-study h2 {
+  margin-bottom: var(--space-4);
+}
+
+.case-study p {
+  white-space: pre-line;
+}
+
+.auth-page > .text-link {
+  margin-top: var(--space-5);
 }

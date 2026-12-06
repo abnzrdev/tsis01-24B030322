@@ -1,0 +1,52 @@
+
+> tsis01-24b030322@0.1.0 test:e2e
+> playwright test --grep T-1[5-9]|T-2[0-6]
+
+
+Running 19 tests using 1 worker
+
+(node:10420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\e2e\auth.spec.js:29:1 › T-15 AC-09: direct unauthenticated access is denied before content is read (42ms)
+  ok  2 [chromium] › tests\e2e\auth.spec.js:38:3 › T-16-en AC-08 AC-13: localized reviewer login and protected content (733ms)
+  ok  3 [chromium] › tests\e2e\auth.spec.js:50:3 › T-17-en AC-09 AC-13: failed login and validation are localized (278ms)
+  ok  4 [chromium] › tests\e2e\auth.spec.js:38:3 › T-16-kk AC-08 AC-13: localized reviewer login and protected content (449ms)
+  ok  5 [chromium] › tests\e2e\auth.spec.js:50:3 › T-17-kk AC-09 AC-13: failed login and validation are localized (289ms)
+  ok  6 [chromium] › tests\e2e\auth.spec.js:38:3 › T-16-ru AC-08 AC-13: localized reviewer login and protected content (404ms)
+  ok  7 [chromium] › tests\e2e\auth.spec.js:50:3 › T-17-ru AC-09 AC-13: failed login and validation are localized (295ms)
+  ok  8 [chromium] › tests\e2e\auth.spec.js:38:3 › T-16-am AC-08 AC-13: localized reviewer login and protected content (427ms)
+  ok  9 [chromium] › tests\e2e\auth.spec.js:50:3 › T-17-am AC-09 AC-13: failed login and validation are localized (289ms)
+  ok 10 [chromium] › tests\e2e\auth.spec.js:63:1 › T-18 AC-08 AC-09: login rotates the session and rejects replay of the old ID (438ms)
+  ok 11 [chromium] › tests\e2e\auth.spec.js:76:1 › T-19 AC-09: missing or invalid CSRF never grants access (243ms)
+  ok 12 [chromium] › tests\e2e\auth.spec.js:86:1 › T-20 AC-09: brute-force limits survive new sessions and recover after the window (606ms)
+  ok 13 [chromium] › tests\e2e\auth.spec.js:107:3 › T-21-idle AC-09: expired session is rejected server-side (381ms)
+  ok 14 [chromium] › tests\e2e\auth.spec.js:107:3 › T-21-absolute AC-09: expired session is rejected server-side (384ms)
+  ok 15 [chromium] › tests\e2e\auth.spec.js:120:1 › T-22 AC-08 AC-09: logout is CSRF-protected POST and removes access (466ms)
+  ok 16 [chromium] › tests\e2e\auth.spec.js:131:1 › T-23 AC-09: missing/corrupt configuration and failed state writes fail closed (225ms)
+  x  17 [chromium] › tests\e2e\auth.spec.js:151:1 › T-24 AC-09: private files and credential configuration are not web resources (27ms)
+  -  18 [chromium] › tests\e2e\auth.spec.js:159:1 › T-25 AC-09: protected text is escaped rather than executed as HTML
+  -  19 [chromium] › tests\e2e\auth.spec.js:173:1 › T-26: scalar and size validation rejects malformed input without PHP errors
+
+
+  1) [chromium] › tests\e2e\auth.spec.js:151:1 › T-24 AC-09: private files and credential configuration are not web resources 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      152 |   for (const path of ['/private/config.json', '/case-studies.json', '/sessions/sess_unknown', '/state/login.json', '/config.local.php']) {
+      153 |     const response = await request.get(origin + path);
+    > 154 |     expect([403, 404].includes(response.status())).toBe(true);
+          |                                                    ^
+      155 |     expect((await response.text()).includes(readAuthFixture().password)).toBe(false);
+      156 |   }
+      157 | });
+        at C:\Users\abnzr\Documents\Codex\2026-12-06\new-chat\outputs\tsis01-24B030322\tests\e2e\auth.spec.js:154:52
+
+    Error Context: test-results\auth-T-24-AC-09-private-fi-a2231-ation-are-not-web-resources-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\e2e\auth.spec.js:151:1 › T-24 AC-09: private files and credential configuration are not web resources 
+  2 did not run
+  16 passed (9.6s)

@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-06",
+  "browser_versions": {
+    "chromium": "158.0.8127.108",
+    "firefox": "159.0",
+    "webkit": "27.2"
+  },
+  "captured": [
+    "checkpoint-02-en-desktop.png",
+    "checkpoint-02-en-mobile.png",
+    "checkpoint-02-kk-desktop.png",
+    "checkpoint-02-kk-mobile.png",
+    "checkpoint-02-ru-desktop.png",
+    "checkpoint-02-ru-mobile.png",
+    "checkpoint-02-am-desktop.png",
+    "checkpoint-02-am-mobile.png",
+    "checkpoint-02-en-desktop-dark.png",
+    "checkpoint-02-en-mobile-dark.png",
+    "checkpoint-02-login-en.png",
+    "checkpoint-02-login-kk.png",
+    "checkpoint-02-login-ru.png",
+    "checkpoint-02-login-am.png"
+  ],
+  "capture_reduced_motion": true,
+  "contrast": {
+    "light": {
+      "colors": {
+        "bg": "rgb(246, 244, 237)",
+        "text": "rgb(32, 37, 33)",
+        "muted": "rgb(83, 94, 85)",
+        "accent": "rgb(40, 89, 67)",
+        "control": "rgb(104, 118, 102)",
+        "onAccent": "rgb(255, 255, 255)"
+      },
+      "ratios": {
+        "text": 14.16,
+        "muted": 6.16,
+        "accent": 7.34,
+        "control": 4.36,
+        "button": 8.08
+      }
+    },
+    "dark": {
+      "colors": {
+        "bg": "rgb(23, 28, 25)",
+        "text": "rgb(241, 243, 235)",
+        "muted": "rgb(181, 193, 183)",
+        "accent": "rgb(162, 210, 179)",
+        "control": "rgb(143, 162, 143)",
+        "onAccent": "rgb(23, 37, 28)"
+      },
+      "ratios": {
+        "text": 15.42,
+        "muted": 9.27,
+        "accent": 10.2,
+        "control": 6.36,
+        "button": 9.41
+      }
+    }
+  },
+  "gzip_bytes": {
+    "html": 2845,
+    "css": 2975,
+    "js": 730,
+    "total": 6550
+  },
+  "fonts": {
+    "regular": 90724,
+    "bold": 90916
+  },
+  "private_content_screenshots_saved": false
+}

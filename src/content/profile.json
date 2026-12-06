@@ -1,0 +1,20 @@
+{
+  "handle": "abnzrdev",
+  "monogram": "a.",
+  "projects": [
+    {
+      "id": "barii",
+      "label": "Barii",
+      "url": "https://github.com/abnzrdev/barii"
+    },
+    {
+      "id": "minigames",
+      "label": "Minigames",
+      "url": "https://github.com/abnzrdev/minigames/tree/story-4"
+    }
+  ],
+  "contacts": [
+    { "label": "GitHub", "url": "https://github.com/abnzrdev" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/abnzrdev/" }
+  ]
+}

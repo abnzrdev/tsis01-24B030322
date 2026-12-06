@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { parse } from 'csv-parse/sync';
+import { validateTestRecords } from './test-records.mjs';
 
 const keys = [
   'student_id',
@@ -64,6 +65,20 @@ assert.equal(
   readFileSync('docs/tests.csv', 'utf8').split(/\r?\n/)[0],
   'test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix',
 );
+const testRows = parse(readFileSync('docs/tests.csv', 'utf8'), {
+  columns: true,
+  skip_empty_lines: true,
+});
+if (testRows.length) {
+  assert.ok(testRows.length >= 12, 'At least twelve executed test records');
+  validateTestRecords(
+    testRows,
+    rows.filter((row) => row.type === 'AC').map((row) => row.id),
+  );
+  process.stdout.write(
+    `Test ledger: ${testRows.length} executed records, ${testRows.filter((row) => row.result === 'FAIL').length} FAIL results (see limitations).\n`,
+  );
+}
 for (const path of [
   'README.md',
   'AGENTS.md',

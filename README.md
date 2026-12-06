@@ -1,40 +1,58 @@
-# TSIS 01 — Abenezer Alemayehu Lemma
+# Abenezer Lemma — software, language and learning
 
-KBTU Computer Systems and Software (CSS) portfolio. Student 24B030322, group Thu, 14 - 17.
+Original KBTU TSIS 01 portfolio for Abenezer Alemayehu Lemma, Computer Systems and Software (CSS). Assessment metadata: student 24B030322, group Thu, 14 - 17. These identifiers are excluded from the website.
 
-Public repository: https://github.com/abnzrdev/tsis01-24B030322
+Repository: https://github.com/abnzrdev/tsis01-24B030322
 
-## Scope
+## Current state and approval gates
 
-T1–T3 preparation only. No website implementation before Checkpoint 1 approval. No deployment, release or form submission yet. Future-stage documents are template stubs, not completion evidence.
+T4–T6 implement the approved public portfolio and real PHP reviewer authentication. CR-01 adds Amharic after Checkpoint 1, preserving mandatory Kazakh/Russian/English and all original requirement IDs. Four complete locale dictionaries, semantic sections, local Ethiopic fonts, theme controls, purposeful reduced-motion-aware feedback and private case-study rendering are implemented. See docs/evidence/checkpoint-02.md for verified results and limitations.
 
-## How to run
+No deployment, v1.0 release or submission has occurred. Stop at Checkpoint 2 before T7 or deployment. Teacher supervision and another-person manual testing remain pending; automated checks do not replace them. Amharic is a draft awaiting the student's review, as are human fluency checks for Kazakh/Russian. Deadline: 6 December 2026, 23:59 UTC+5; no assignment edits afterward.
 
-Node 24, npm and PHP 8.3+ on PATH or PHP_BINARY. Run `npm ci` to install tooling and Husky. This workstation also has verified portable PHP at ../../work/php, outside Git.
+## Run locally
 
-- `npm run dev`: PHP server at http://127.0.0.1:8080; needs T4 website files.
-- `npm run build`: Dart Sass to src/assets/css; no website SCSS before approval.
-- `npm run lint`: ESLint, Stylelint, PHP syntax, tokens and dependency policy.
-- `npm run format` / `npm run format:check`: supported files only; PHP and verbatim evidence excluded.
-- `npm test`: assert-based tooling tests.
-- `npm run test:e2e`: Playwright, with website tests added during T4–T6.
-- `npm run validate`: preparation schemas and requirements; not final submission certification.
-- `npm run scan:secrets`: limited local patterns; CI adds full-history Gitleaks.
-- `npm run check`: lint, formatting, build, unit tests and preparation schemas.
+Requires Node 24, npm and PHP 8.3+ on PATH or PHP_BINARY. This workstation can also use the verified portable PHP outside the repository under ../../work/php.
 
-No runtime packages are approved. approved-dependencies.json lists permitted development packages, package-lock.json locks versions.
+```sh
+npm ci
+npm run build
+npm run dev -- 8094
+```
 
-## Repository map
+Open http://127.0.0.1:8094/. Port 8080 was already occupied during development; no unrelated service was stopped. Public pages work without authentication configuration. Reviewer pages return a localized 503 unavailable message until secure private configuration and case studies exist. This is deliberate fail-closed behavior, not a working login claim without access control.
 
-src/ is the future deployment root. styles/, scripts/ and tests/ stay outside it. docs/ contains assessment working sources and evidence, ai/ genuine exchanges, submission/ final exports after verification. AGENTS.md specifies conventions and acceptance criteria; .husky/ enforces commit and push checks; .github/workflows/quality.yml runs CI.
+For private reviewer setup and the local review account, read docs/auth-setup.md. Actual account details and case-study files are outside Git and outside src. Do not copy them into evidence or the public repository.
 
-Official deadline: 6 December 2026, 23:59 UTC+5. The supplied PDFs and ZIP were read before changes. Official formatting and privacy rules take priority over conflicting assumptions. Teacher supervision and manual user testing remain pending until actually performed.
+## Edit content without changing application logic
 
-> This repository is public. Never commit passwords, tokens, test logins or private data.
-> Every hosting platform and public URL used in this project must work over HTTPS.
+- src/content/en.json, kk.json, ru.json, am.json: translated personal text, course lists, controls, form/errors and metadata. Keep identical keys and value types.
+- src/content/profile.json: public project labels/HTTPS URLs, professional contact links and wordmark. Invalid non-HTTPS URLs are safely rejected by rendering and caught by data checks.
+- Private case-studies.json: localized restricted notes, outside Git. Keep en/kk/ru/am arrays containing title/body strings. No private transcript or identifier belongs here either.
+- docs/content/: planning inventory/provenance and baseline drafts; these are not the live rendering files. Update provenance when facts change.
+- styles/abstracts/_tokens.scss: sole raw reusable visual constants. SCSS @use/@forward modules compile to src/assets/css/main.css. Theme maps override semantic colors, not duplicated components.
 
-> In submission.json, `group` must be exactly one of: `Tue, 13 - 16`, `Tue, 16 - 19`, `Thu, 14 - 17`.
+## Real quality commands
 
-## CR-01 — Amharic after Checkpoint 1
+| Command                       | Checks                                                                                        |
+| ----------------------------- | --------------------------------------------------------------------------------------------- |
+| npm run prepare               | Install Husky hooks                                                                           |
+| npm run build                 | Dart Sass production CSS inside src                                                           |
+| npm run lint                  | JavaScript, SCSS, every application/development PHP source, tokens and dependency allowlist   |
+| npm run format / format:check | Prettier-supported files; PHP and verbatim AI evidence excluded                               |
+| npm test                      | Node checks for tooling, locale/data contracts, safe provisioning and traceability validation |
+| npm run test:e2e              | Real PHP servers on 8094/8095; full Chromium suite plus Firefox/WebKit public compatibility   |
+| npm run validate              | Exact submission/CSV schemas, stable parents, executed test/evidence records and AC coverage  |
+| npm run scan:secrets          | Limited local secret patterns; required CI also runs full-history Gitleaks                    |
+| npm run check                 | Lint, format, build, Node tests and schema/traceability validation                            |
+| node scripts/verify-gates.mjs | Isolated rejection/acceptance probes for actual quality gates and hooks; automatic cleanup    |
 
-Stakeholder requested complete Amharic on 2026-12-06 after approving Checkpoint 1. Preserve every existing requirement ID and mandatory grading marker; add FR-15, NFR-11, US-13 and AC-13. The live baseline now has 15 FR, 11 NFR, 13 US and 13 AC. Include am.json, lang="am" and data-testid="lang-am" throughout public/authentication/validation/metadata; UTF-8 and locally hosted licensed Ethiopic fonts. Student will personally review Amharic; fluency review is pending. Iteration 1 adds public Amharic, iteration 2 verifies all four languages including authentication, responsiveness and font rendering. The original Checkpoint 1 report remains historical. T4–T6 are approved; stop at Checkpoint 2 before T7 or deployment.
+Before browser tests, stop this project's preview on 8094/8095 so the suite can create isolated servers with ephemeral private accounts. Install browsers with `npx playwright install chromium firefox webkit` (Linux CI also uses --with-deps). Installed Chrome is used locally after a downloaded Windows headless screenshot timed out; CI uses bundled Chromium. Do not use --no-verify or HUSKY=0.
+
+## Repository and privacy boundaries
+
+Upload only src to hosting after approval; Node, SCSS sources, tests, credentials, sessions and logs are not deployment assets. scripts/server-router.php is a development-only router that gives correct 404/denial behavior rather than PHP CLI-server's index fallback. Apache uses src/.htaccess and a localized 404 page instead.
+
+Both private transcripts remain in the student's original private locations. Only approved school/subject names were extracted. No grades, GPA, phone, address, documents or private photos appear in the site. No runtime dependencies, database, external auth, analytics, contact collection form or remote font requests are used. LinkedIn's automated HTTP probe returned 999; manual verification remains pending, while GitHub/project probes passed.
+
+See AGENTS.md for conventions, docs/requirements.csv for the live baseline, docs/04_testing.md and tests.csv for executed evidence, docs/03_design.md and threat-model.md for architecture, LICENSES.md for ownership, and docs/evidence/iteration-01.md / iteration-02.md for genuine development history.
